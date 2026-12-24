@@ -6,7 +6,7 @@ from datetime import UTC, datetime
 from typing import TextIO
 
 # Extra fields that may be written; anything else is ignored.
-FIELDS = ('command', 'reason')
+FIELDS = ('action', 'reason')
 
 
 class JsonFormatter(logging.Formatter):

@@ -1,13 +1,15 @@
 [project]
 name = "virtual-assis"
-version = "0.1.0a1"
-description = "Experimental voice assistant: opens sites and tells the time by voice command."
+version = "0.1.0a2"
+description = "VOX: offline voice assistant in Portuguese and English."
 authors = [{ name = "Rene Pessoto" }]
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "pyttsx3 (>=2.99,<3.0)",
     "SpeechRecognition[audio] (>=3.18,<4.0)",
+    "sherpa-onnx (>=2.0.4,<3.0)",
+    "numpy (>=2.3,<3.0)",
 ]
 
 [project.scripts]

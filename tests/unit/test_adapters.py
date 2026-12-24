@@ -1,64 +1,116 @@
-"""Adapters translate library errors and settings into what the core expects."""
+"""Adapters translate devices, files and libraries into what the core expects."""
 
 import io
 import json
 import logging
+import wave
+from types import SimpleNamespace
 
 import pytest
 import speech_recognition as sr
 
-from virtual_assis.adapters import devices
-from virtual_assis.adapters.google_recognizer import GoogleRecognizer
+from virtual_assis.adapters import pyttsx3_speaker
 from virtual_assis.adapters.json_logging import configure_logging
+from virtual_assis.adapters.microphone import MicrophoneListener
+from virtual_assis.adapters.pyttsx3_speaker import Pyttsx3Speaker
+from virtual_assis.adapters.text import TextListener, VoiceOffSpeaker
+from virtual_assis.adapters.wav_files import WavListener
 from virtual_assis.core.ports import (
+    InputEndedError,
     MicrophoneUnavailableError,
+    NothingHeardError,
     NotUnderstoodError,
-    RecognitionUnavailableError,
+    SpeechError,
 )
 
 
-@pytest.mark.parametrize(
-    ('library_error', 'expected'),
-    [
-        (sr.UnknownValueError, NotUnderstoodError),
-        (sr.RequestError, RecognitionUnavailableError),
-    ],
-)
-def test_google_errors_become_core_errors(monkeypatch, library_error, expected):
-    def fail(self, audio, language, endpoint):
-        raise library_error
-
-    monkeypatch.setattr(sr.Recognizer, 'recognize_google', fail, raising=False)
-
-    with pytest.raises(expected):
-        GoogleRecognizer().transcribe(audio=None)
+def nothing():
+    return None
 
 
-def test_audio_is_sent_encrypted(monkeypatch):
-    endpoints = []
-    monkeypatch.setattr(
-        sr.Recognizer,
-        'recognize_google',
-        lambda self, audio, language, endpoint: endpoints.append(endpoint),
-        raising=False,
-    )
-
-    GoogleRecognizer().transcribe(audio=None)
-
-    assert endpoints[0].startswith('https://')
+# Microphone. No real device is used.
 
 
-def test_missing_microphone_becomes_a_core_error(monkeypatch):
+@pytest.fixture
+def microphone(monkeypatch):
+    """A fake microphone; set ``result`` to what recording returns or raises."""
+    fake = SimpleNamespace(result=None, limits=[], calibrations=0, open=False)
+
+    class Source(sr.AudioSource):
+        def __init__(self):
+            self.stream = object()
+
+        def __enter__(self):
+            fake.open = True
+            return self
+
+        def __exit__(self, *_):
+            fake.open = False
+
+    def calibrate(self, source, duration):
+        fake.calibrations += 1
+
+    def listen(self, source, timeout, phrase_time_limit):
+        fake.limits.append((timeout, phrase_time_limit))
+        if isinstance(fake.result, Exception):
+            raise fake.result
+        return fake.result
+
+    monkeypatch.setattr(sr, 'Microphone', Source)
+    monkeypatch.setattr(sr.Recognizer, 'adjust_for_ambient_noise', calibrate)
+    monkeypatch.setattr(sr.Recognizer, 'listen', listen)
+    return fake
+
+
+def test_recording_has_time_limits_and_calibrates_once(microphone):
+    microphone.result = sr.AudioData(bytes(32000), 16000, 2)
+    listener = MicrophoneListener(lambda samples: 'VOX, hello')
+
+    assert listener.listen(nothing) == ('VOX, hello',)
+    listener.listen(nothing)
+
+    assert microphone.limits == [(10, 10), (10, 10)]
+    assert microphone.calibrations == 1
+
+
+def test_microphone_is_closed_before_recognition(microphone):
+    microphone.result = sr.AudioData(bytes(32000), 16000, 2)
+    states = []
+
+    def transcribe(samples):
+        states.append(microphone.open)
+        return 'VOX'
+
+    MicrophoneListener(transcribe).listen(nothing)
+
+    assert states == [False]
+
+
+def test_silence_is_not_an_error_of_recognition(microphone):
+    microphone.result = sr.WaitTimeoutError()
+
+    with pytest.raises(NothingHeardError):
+        MicrophoneListener(lambda samples: 'unused').listen(nothing)
+
+
+def test_audio_without_words(microphone):
+    microphone.result = sr.AudioData(bytes(32000), 16000, 2)
+
+    with pytest.raises(NotUnderstoodError):
+        MicrophoneListener(lambda samples: '').listen(nothing)
+
+
+def test_missing_microphone(monkeypatch):
     def no_device():
         raise OSError('No Default Input Device Available')
 
     monkeypatch.setattr(sr, 'Microphone', no_device)
 
     with pytest.raises(MicrophoneUnavailableError):
-        GoogleRecognizer().listen(on_ready=lambda: None)
+        MicrophoneListener(lambda samples: '').listen(nothing)
 
 
-def test_blocked_microphone_becomes_a_core_error(monkeypatch):
+def test_blocked_microphone(monkeypatch):
     class Blocked(sr.AudioSource):
         """What the library does when Windows denies access: no stream, no error."""
 
@@ -76,27 +128,112 @@ def test_blocked_microphone_becomes_a_core_error(monkeypatch):
     monkeypatch.setattr(sr, 'Microphone', Blocked)
 
     with pytest.raises(MicrophoneUnavailableError, match='privacy settings'):
-        GoogleRecognizer().listen(on_ready=lambda: None)
+        MicrophoneListener(lambda samples: '').listen(nothing)
 
 
-def test_check_reports_each_part_and_the_failures(monkeypatch):
-    def broken():
-        raise OSError('missing')
+# Text and files, used to try VOX without a microphone.
 
-    monkeypatch.setattr(
-        devices, 'CHECKS', (('Microphone', broken), ('Voices', lambda: 'one'))
+
+def test_typed_text(monkeypatch):
+    lines = iter(['VOX, hello', '   '])
+
+    def read(prompt):
+        try:
+            return next(lines)
+        except StopIteration:
+            raise EOFError from None
+
+    monkeypatch.setattr('builtins.input', read)
+    listener = TextListener()
+
+    assert listener.listen(nothing) == ('VOX, hello',)
+    with pytest.raises(NothingHeardError):
+        listener.listen(nothing)
+    with pytest.raises(InputEndedError):
+        listener.listen(nothing)
+
+
+def test_wav_files_are_played_in_order(tmp_path):
+    path = tmp_path / 'fala.wav'
+    with wave.open(str(path), 'wb') as file:
+        file.setparams((1, 2, 16000, 0, 'NONE', ''))
+        file.writeframes(bytes(3200))
+    received = []
+
+    def transcribe(samples):
+        received.append((len(samples), str(samples.dtype)))
+        return 'VOX'
+
+    listener = WavListener([path], transcribe)
+
+    assert listener.listen(nothing) == ('VOX',)
+    assert received == [(1600, 'float32')]
+    with pytest.raises(InputEndedError):
+        listener.listen(nothing)
+
+
+# Voice.
+
+
+@pytest.fixture
+def engine(monkeypatch):
+    """A fake pyttsx3 engine with the voices of a Brazilian Windows."""
+    fake = SimpleNamespace(
+        voices=[
+            SimpleNamespace(id='maria', name='Maria', languages=['pt-BR']),
+            SimpleNamespace(id='helena', name='Helena', languages=['es-ES']),
+            SimpleNamespace(id='zira', name='Zira', languages=['en-US']),
+        ],
+        used=[],
+        said=[],
     )
-    shown = []
+    fake.getProperty = lambda name: fake.voices
+    fake.setProperty = lambda name, value: fake.used.append((name, value))
+    fake.say = fake.said.append
+    fake.runAndWait = nothing
+    monkeypatch.setattr(pyttsx3_speaker.pyttsx3, 'init', lambda: fake)
+    return fake
 
-    assert devices.check_devices(shown.append) is False
-    assert shown == ['Microphone: FAILED (OSError: missing)', 'Voices: ok (one)']
+
+@pytest.mark.parametrize(('language', 'voice'), [('pt', 'maria'), ('en', 'zira')])
+def test_voice_matches_the_language(engine, language, voice):
+    Pyttsx3Speaker().speak('text', language)
+
+    assert ('voice', voice) in engine.used
+    assert engine.said == ['text']
+
+
+def test_no_voice_for_the_language_is_a_failure(engine):
+    engine.voices = engine.voices[1:]
+
+    with pytest.raises(SpeechError, match='pt'):
+        Pyttsx3Speaker().speak('texto', 'pt')
+    assert engine.said == []
+
+
+def test_engine_error_becomes_a_speech_error(monkeypatch):
+    def broken():
+        raise OSError('no audio device')
+
+    monkeypatch.setattr(pyttsx3_speaker.pyttsx3, 'init', broken)
+
+    with pytest.raises(SpeechError, match='no audio device'):
+        Pyttsx3Speaker().speak('text', 'en')
+
+
+def test_voice_off_is_never_reported_as_spoken():
+    with pytest.raises(SpeechError):
+        VoiceOffSpeaker().speak('text', 'en')
+
+
+# Logs.
 
 
 def test_logs_are_one_json_object_per_line(package_logger):
     stream = io.StringIO()
     configure_logging('INFO', stream)
 
-    package_logger.info('command.executed', extra={'command': 'time'})
+    package_logger.info('action.executed', extra={'action': 'tell_time'})
     package_logger.debug('hidden')
 
     (line,) = stream.getvalue().splitlines()
@@ -104,8 +241,8 @@ def test_logs_are_one_json_object_per_line(package_logger):
     assert entry.pop('timestamp').endswith('+00:00')
     assert entry == {
         'level': 'INFO',
-        'event': 'command.executed',
-        'command': 'time',
+        'event': 'action.executed',
+        'action': 'tell_time',
     }
 
 

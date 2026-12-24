@@ -1,5 +1,5 @@
 VSVersionInfo(
-    ffi=FixedFileInfo(filevers=(0, 1, 0, 1), prodvers=(0, 1, 0, 1)),
+    ffi=FixedFileInfo(filevers=(0, 1, 0, 2), prodvers=(0, 1, 0, 2)),
     kids=[
         StringFileInfo(
             [
@@ -7,11 +7,11 @@ VSVersionInfo(
                     '040904B0',
                     [
                         StringStruct('FileDescription', 'VOX - Voice Orchestration eXchange'),
-                        StringStruct('FileVersion', '0.1.0-alpha.1'),
+                        StringStruct('FileVersion', '0.1.0-alpha.2'),
                         StringStruct('InternalName', 'VOX'),
                         StringStruct('OriginalFilename', 'VOX.exe'),
                         StringStruct('ProductName', 'VOX'),
-                        StringStruct('ProductVersion', '0.1.0-alpha.1'),
+                        StringStruct('ProductVersion', '0.1.0-alpha.2'),
                     ],
                 )
             ]

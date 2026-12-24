@@ -10,72 +10,110 @@ import virtual_assis
 from virtual_assis import app
 from virtual_assis.core.ports import MicrophoneUnavailableError
 
+ROOT = Path(__file__).parents[2]
+
 
 @pytest.fixture
 def start(monkeypatch, capsys):
-    """Run main() with a recognizer that raises; return the exit code and output."""
+    """Run main() with arguments and a fake microphone listener."""
 
-    def _start(error):
-        class Recognizer:
+    def _start(listen, *arguments):
+        class Listener:
+            def __init__(self, transcribe):
+                pass
+
             def listen(self, on_ready):
-                raise error
+                return listen()
 
-        monkeypatch.setattr(app, 'GoogleRecognizer', Recognizer)
-        monkeypatch.setattr(app.sys, 'argv', ['VOX.exe'])
-        return app.main(), capsys.readouterr()
+        monkeypatch.setattr(app, 'MicrophoneListener', Listener)
+        monkeypatch.setattr(app, 'load_recognizer', lambda: lambda samples: '')
+        code = app.main([*arguments])
+        return code, capsys.readouterr()
 
     return _start
 
 
-def test_privacy_notice_comes_before_the_microphone(monkeypatch, capsys):
-    class Recognizer:
-        def listen(self, on_ready):
-            shown = capsys.readouterr().out
-            assert 'sent to Google' in shown
-            assert 'enviado ao Google' in shown
-            return 'Stop'
+def failing(error):
+    def listen():
+        raise error
 
-    monkeypatch.setattr(app, 'GoogleRecognizer', Recognizer)
-    monkeypatch.setattr(app.sys, 'argv', ['VOX.exe'])
+    return listen
 
-    assert app.main() == 0
+
+def test_says_that_recognition_is_local(start):
+    code, output = start(lambda: ('VOX, exit',), '--no-voice')
+
+    assert code == 0
+    assert 'No audio leaves this computer' in output.out
+    assert 'Nenhum áudio sai deste computador' in output.out
 
 
 def test_missing_microphone_is_explained(start):
-    code, output = start(MicrophoneUnavailableError('no device'))
+    code, output = start(failing(MicrophoneUnavailableError('no device')))
 
     assert code == 1
     assert 'No microphone is available' in output.out
     assert 'Traceback' not in output.err
 
 
+def test_missing_model_is_explained(monkeypatch, capsys):
+    monkeypatch.setattr(app, 'model_folder', lambda: ROOT / 'does-not-exist')
+
+    assert app.main([]) == 1
+    output = capsys.readouterr()
+    assert 'speech model' in output.out
+    assert 'Traceback' not in output.err
+
+
 def test_ctrl_c_stops_without_a_traceback(start):
-    code, output = start(KeyboardInterrupt())
+    code, output = start(failing(KeyboardInterrupt()))
 
     assert code == 0
     assert 'Traceback' not in output.err
 
 
 def test_unexpected_error_keeps_its_details(start):
-    code, output = start(ValueError('broken'))
+    code, output = start(failing(ValueError('broken')))
 
     assert code == 1
     assert 'VOX stopped because of an unexpected error.' in output.out
     assert 'ValueError: broken' in output.err
 
 
-def test_check_does_not_start_listening(monkeypatch):
-    monkeypatch.setattr(app.sys, 'argv', ['VOX.exe', '--check'])
-    monkeypatch.setattr(app, 'check_devices', lambda show: True)
-    monkeypatch.setattr(app, 'GoogleRecognizer', lambda: pytest.fail('listened'))
+def test_text_mode_needs_no_microphone_or_model(monkeypatch, capsys):
+    lines = iter(['VOX, what day is today?', 'VOX, exit'])
+    monkeypatch.setattr('builtins.input', lambda prompt: next(lines))
+    monkeypatch.setattr(app, 'load_recognizer', lambda: pytest.fail('loaded'))
+    monkeypatch.setattr(app, 'MicrophoneListener', lambda _: pytest.fail('opened'))
 
-    assert app.main() == 0
+    assert app.main(['--text', '--no-voice']) == 0
+    assert 'VOX: Goodbye!' in capsys.readouterr().out
+
+
+def test_check_does_not_listen(monkeypatch):
+    monkeypatch.setattr(app, 'check_devices', lambda show, folder: True)
+    monkeypatch.setattr(app, 'MicrophoneListener', lambda _: pytest.fail('opened'))
+
+    assert app.main(['--check']) == 0
+
+
+def test_voice_test_speaks_both_languages(monkeypatch, capsys):
+    said = []
+
+    class Speaker:
+        def speak(self, text, language):
+            said.append(language)
+
+    monkeypatch.setattr(app, 'Pyttsx3Speaker', Speaker)
+
+    assert app.main(['--test-voice']) == 0
+    assert said == ['pt', 'en']
 
 
 def test_shown_and_packaged_versions_match():
-    project = Path(__file__).parents[2] / 'pyproject.toml'
-    packaged = tomllib.loads(project.read_text(encoding='utf-8'))['project']['version']
+    project = tomllib.loads((ROOT / 'pyproject.toml').read_text(encoding='utf-8'))
+    executable = ROOT / 'distribution' / 'version_info.txt'
 
-    assert Version(virtual_assis.__version__) == Version(packaged)
-    executable = project.parent / 'distribution' / 'version_info.txt'
-    assert executable.read_text(encoding='utf-8').count(virtual_assis.__version__) == 2
+    shown = virtual_assis.__version__
+    assert Version(shown) == Version(project['project']['version'])
+    assert executable.read_text(encoding='utf-8').count(shown) == 2
