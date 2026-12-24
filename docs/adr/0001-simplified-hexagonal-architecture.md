@@ -1,6 +1,6 @@
 # ADR 0001 — Simplified hexagonal architecture · Arquitetura hexagonal simplificada
 
-**Status:** direction set by the owner; implementation awaiting review · diretriz do proprietário; implementação aguarda revisão
+**Status:** direction set by the owner; implementation reviewed independently at `7c87132` · diretriz do proprietário; implementação revisada de forma independente em `7c87132`
 
 ## Context · Contexto
 

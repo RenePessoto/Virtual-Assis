@@ -4,6 +4,10 @@ How a small 2023 learning prototype is being turned into a testable application,
 
 Como um pequeno protótipo de aprendizado de 2023 está sendo transformado em uma aplicação testável, com auxílio de IA e direção humana.
 
+The product is now called VOX. "Virtual-Assis" remains the name of the repository, of the package and of this history.
+
+O produto agora se chama VOX. "Virtual-Assis" continua sendo o nome do repositório, do pacote e desta história.
+
 - - -
 
 ## Original state · Estado original
@@ -44,8 +48,8 @@ O número de linhas mostra tamanho, não qualidade. Não houve comparação de d
 | Stage · Etapa | Status · Situação |
 | --- | --- |
 | 1. [Engineering foundation](ENGINEERING_FOUNDATION.md) · Fundação | Awaiting independent review · Aguarda revisão independente |
-| 2. Architecture, injection and logging · Arquitetura, injeção e logging ([ADRs](adr/)) | Awaiting independent review · Aguarda revisão independente |
-| 3. Windows executable, `0.1.0-alpha` · Executável Windows, `0.1.0-alpha` | Not started · Não iniciada |
+| 2. Architecture, injection and logging · Arquitetura, injeção e logging ([ADRs](adr/)) | Independent review completed at `7c87132`; remarks in the [backlog](BACKLOG.md) · Revisão independente concluída em `7c87132`; ressalvas no [backlog](BACKLOG.md) |
+| 3. [VOX executable](DISTRIBUTION.md), `0.1.0-alpha.1` · [Executável VOX](DISTRIBUTION.md), `0.1.0-alpha.1` | Awaiting human homologation · Aguarda homologação humana |
 | 4. [Offline voice proof of concept](VOICE_DEPENDENCIES.md) · Prova de conceito de voz offline | Not started · Não iniciada |
 
 - - -

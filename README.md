@@ -1,4 +1,10 @@
-# Virtual-Assis
+# VOX
+
+**Voice Orchestration eXchange** · Listen. Interpret. Express.
+
+VOX is the product born from the modernization of Virtual-Assis, a 2023 learning prototype. The repository and the Python package keep the original name for now.
+
+O VOX é o produto que nasce da modernização do Virtual-Assis, um protótipo de aprendizado de 2023. O repositório e o pacote Python mantêm o nome original por enquanto.
 
 Experimental Python voice assistant exploring speech recognition, speech synthesis and simple desktop automation.
 
@@ -36,6 +42,10 @@ poetry install
 poetry run virtual-assis
 ```
 
+To build the Windows executable, see [Distribution](docs/DISTRIBUTION.md). There is no public download yet.
+
+Para gerar o executável para Windows, veja [Distribuição](docs/DISTRIBUTION.md). Ainda não há download público.
+
 Set `ASSIS_USER_NAME` to choose the name used in greetings. The default is `User`.
 
 Defina `ASSIS_USER_NAME` para escolher o nome usado nas saudações. O padrão é `User`.
@@ -44,9 +54,9 @@ Defina `ASSIS_USER_NAME` para escolher o nome usado nas saudações. O padrão �
 
 ## Privacy · Privacidade
 
-While running, the assistant records each phrase from the microphone and sends the audio to Google's speech recognition service. Recognized phrases are printed in the terminal; the assistant does not save them.
+While running, the assistant records each phrase from the microphone and sends the audio, encrypted, to Google's speech recognition service. Recognized phrases are printed in the terminal; the assistant does not save them.
 
-Durante o uso, o assistente grava cada frase do microfone e envia o áudio ao serviço de reconhecimento de fala do Google. As frases reconhecidas aparecem no terminal; o assistente não as salva.
+Durante o uso, o assistente grava cada frase do microfone e envia o áudio, criptografado, ao serviço de reconhecimento de fala do Google. As frases reconhecidas aparecem no terminal; o assistente não as salva.
 
 - - -
 
@@ -74,9 +84,9 @@ Os testes simulam áudio, navegador e relógio e comparam o assistente com regis
 
 ## Status · Situação
 
-Learning prototype under modernization. Installation was checked on Windows with Python 3.12 and 3.13; Python 3.11, Linux and macOS have not been checked. See the [case study](docs/CASE_STUDY.md) for the comparison with the original.
+Alpha under development, not yet approved in a real conversation. Known issues are in the [backlog](docs/BACKLOG.md). Installation was checked on Windows with Python 3.12 and 3.13; Python 3.11, Linux and macOS have not been checked. See the [case study](docs/CASE_STUDY.md) for the comparison with the original.
 
-Protótipo de aprendizado em modernização. A instalação foi verificada no Windows com Python 3.12 e 3.13; Python 3.11, Linux e macOS não foram verificados. Veja no [estudo de caso](docs/CASE_STUDY.md) a comparação com o original.
+Versão alfa em desenvolvimento, ainda não homologada em conversa real. Os problemas conhecidos estão no [backlog](docs/BACKLOG.md). A instalação foi verificada no Windows com Python 3.12 e 3.13; Python 3.11, Linux e macOS não foram verificados. Veja no [estudo de caso](docs/CASE_STUDY.md) a comparação com o original.
 
 The original project was developed with learning assistance from ChatGPT, and the modernization is AI-assisted. See [Use of AI](docs/AI_USAGE.md).
 
