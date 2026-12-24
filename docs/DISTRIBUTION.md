@@ -1,8 +1,8 @@
-# VOX 0.1.0-alpha.1 · Distribution · Distribuição
+# VOX 0.1.0-alpha.2 · Distribution · Distribuição
 
-Experimental build for human homologation. Not released and not approved.
+Experimental build for independent review and human homologation. Not released and not approved.
 
-Versão experimental para homologação humana. Não publicada e não homologada.
+Versão experimental para revisão independente e homologação humana. Não publicada e não homologada.
 
 - - -
 
@@ -10,66 +10,73 @@ Versão experimental para homologação humana. Não publicada e não homologada
 
 ```bash
 poetry install
+poetry run python distribution/fetch_model.py
 poetry run python distribution/build.py
 ```
 
-The result is `dist/VOX-0.1.0-alpha.1-win-x64/VOX.exe`, with a SHA-256 manifest beside the folder. An existing folder is never overwritten.
+The first script downloads the speech model and checks its hashes. The result is the folder `dist/VOX-0.1.0-alpha.2-win-x64`, with a SHA-256 manifest beside it. An existing folder is never overwritten.
 
-O resultado é `dist/VOX-0.1.0-alpha.1-win-x64/VOX.exe`, com um manifesto SHA-256 ao lado da pasta. Uma pasta existente nunca é sobrescrita.
+O primeiro script baixa o modelo de fala e confere os hashes. O resultado é a pasta `dist/VOX-0.1.0-alpha.2-win-x64`, com um manifesto SHA-256 ao lado. Uma pasta existente nunca é sobrescrita.
 
 | Evaluated build · Versão avaliada | |
 | --- | --- |
-| Source commit · Commit de origem | `ceeb7dd` |
+| Source commit · Commit de origem | `f5e996d` |
 | Tools · Ferramentas | Python 3.13.5, PyInstaller 6.22.3 |
-| SHA-256, `VOX.exe` | `aae1b368019db7085ea431ea50a60cc36d20d5af7b9ac66cd6cef4ea42bd0d55` |
-| SHA-256, manifest · manifesto | `15bafa71258a3da851afd708f35573c55298dbf80011f723c8f1ca7328aee645` |
+| Size · Tamanho | 746 MB, 79 files; 672 MB are the model · 746 MB, 79 arquivos; 672 MB são o modelo |
+| SHA-256, `VOX.exe` | `26a0cac89a877a726610f2c7b24a9a72af51705e4b78e564c348782421c94ad0` |
+| SHA-256, manifest · manifesto | `83b5a023f1c0ff88adb84240c194990d291a74cb545fb28fa384b861dab5ba30` |
 
-- - -
+To check the files, in Git Bash inside `dist`: · Para conferir os arquivos, no Git Bash dentro de `dist`:
 
-## Changes made for safe use · Alterações para uso seguro
-
-- Audio now goes to Google over HTTPS. The library default was HTTP, without encryption. · O áudio agora vai ao Google por HTTPS. O padrão da biblioteca era HTTP, sem criptografia.
-- A notice says that audio is sent to Google before the microphone is opened. · Um aviso informa que o áudio é enviado ao Google antes de abrir o microfone.
-- A missing or blocked microphone, and any unexpected error, produce an explanation instead of closing the window. · Microfone ausente ou bloqueado, e qualquer erro inesperado, geram uma explicação em vez de fechar a janela.
-- Ctrl+C stops the program cleanly. · Ctrl+C encerra o programa corretamente.
-- `VOX.exe --check` checks microphone, voices and audio encoder without recording or speaking. · `VOX.exe --check` confere microfone, vozes e codificador de áudio sem gravar nem falar.
+```bash
+sha256sum -c --quiet VOX-0.1.0-alpha.2-win-x64.sha256
+```
 
 - - -
 
 ## Measurements · Medições
 
-One Windows 11 x64 notebook, 24 December 2026. They are references, not guarantees. · Um notebook com Windows 11 x64, em 24/12/2026. São referências, não garantias.
+One Windows 11 x64 notebook, Intel i7-1255U, 24 December 2026. They are references, not guarantees. · Um notebook com Windows 11 x64, Intel i7-1255U, em 24/12/2026. São referências, não garantias.
 
 | Measure · Medida | Result · Resultado |
 | --- | --- |
-| Folder size · Tamanho da pasta | 21.2 MB, 32 files · 21,2 MB, 32 arquivos |
-| Start to privacy notice · Início até o aviso de privacidade | 0.14–0.16 s (4 runs · 4 execuções) |
-| Start to listening · Início até começar a ouvir | 1.55–1.57 s, including 1 s of noise calibration · incluindo 1 s de calibração de ruído |
-| Memory while listening, 24 s · Memória enquanto ouve, 24 s | 35–39 MB resident, 19–21 MB private · 35–39 MB residente, 19–21 MB privada |
-| Processor in those 24 s · Processador nesses 24 s | about 0.25 s in total · cerca de 0,25 s no total |
-| Stop with Ctrl+C · Encerrar com Ctrl+C | under 0.1 s, code 0 · menos de 0,1 s, código 0 |
+| Start until ready, with the model · Início até ficar pronto, com o modelo | 2.0–2.4 s |
+| End of the audio until understood · Fim do áudio até entender | 0.3–0.4 s per phrase · por frase |
+| Peak memory · Memória máxima | 822 MB |
+| Processor, 9 phrases and loading · Processador, 9 frases e carga | 38 s, spread over several cores · distribuídos em vários núcleos |
 
-The files had been read recently; a first start after turning on the computer was not measured. · Os arquivos tinham sido lidos havia pouco; o primeiro início após ligar o computador não foi medido.
+The files had been read recently; the first start after turning on the computer may be slower. Consumption while waiting for speech was not measured, because it needs the microphone. · Os arquivos tinham sido lidos havia pouco; o primeiro início após ligar o computador pode ser mais lento. O consumo enquanto espera a fala não foi medido, porque exige o microfone.
 
 - - -
 
 ## Validation · Validação
 
-**`VOX.exe`, without Python in the PATH, in a folder with spaces and accents** · **sem Python no PATH, em pasta com espaço e acento**
+**`VOX.exe`, without Python in the PATH, in a folder with accents** · **sem Python no PATH, em pasta com acento**
 
+- Nine computer-generated phrases in Portuguese and English: every command, unknown command and ignored phrase had the expected result. The browser was replaced by a program that only records the address. · Nove frases geradas por computador, em português e inglês: cada comando, comando desconhecido e frase ignorada teve o resultado esperado. O navegador foi substituído por um programa que só registra o endereço.
+- No network connection was open during recognition, in samples about every 0.05 s. · Nenhuma conexão de rede estava aberta durante o reconhecimento, em amostras a cada 0,05 s aproximadamente.
+- Both voices produced sound, measured at the loudspeaker output. · As duas vozes produziram som, medido na saída do alto-falante.
 - Every loaded module came from the VOX folder or Windows. · Todos os módulos carregados vieram da pasta do VOX ou do Windows.
-- Microphone, voices and audio encoder worked. · Microfone, vozes e codificador de áudio funcionaram.
-- With the network blocked, the failure was reported and listening continued. · Com a rede bloqueada, a falha foi informada e a escuta continuou.
+- Without the model, the program explains the problem and ends with code 1. · Sem o modelo, o programa explica o problema e termina com código 1.
 - No process remained after Ctrl+C or closing the window. · Nenhum processo restou após Ctrl+C ou fechar a janela.
 
-**Separate test executable with the same modules** · **Executável de teste separado, com os mesmos módulos**
+The loudspeaker measurement was made on the previous build, from `5df7a69`; the later change does not touch the voice. · A medição no alto-falante foi feita na geração anterior, de `5df7a69`; a mudança posterior não altera a voz.
 
-- Four computer-generated phrases were recognized by Google over HTTPS. · Quatro frases geradas por computador foram reconhecidas pelo Google por HTTPS.
-- The speech adapter ran three times in a row with the volume at zero. · O adaptador de fala funcionou três vezes seguidas com o volume em zero.
+**Found and fixed during validation** · **Encontrado e corrigido durante a validação**
+
+- The first build ended without explanation in folders with accents. · A primeira geração terminava sem explicação em pastas com acento.
+
+**Source code** · **Código-fonte**
+
+- 110 tests and Ruff passed on Python 3.13.5; the same tests passed on 3.12.11 in a new clone, where the model was also downloaded and verified. · 110 testes e o Ruff aprovados no Python 3.13.5; os mesmos testes aprovados no 3.12.11 em um clone novo, onde o modelo também foi baixado e verificado.
 
 **Not validated** · **Não validado**
 
-- A live conversation: see the [manual test](MANUAL_TEST.md). · Uma conversa real: veja o [teste manual](MANUAL_TEST.md).
+- The real microphone, which was not opened in this stage: see the [manual test](MANUAL_TEST.md). · O microfone real, que não foi aberto nesta etapa: veja o [teste manual](MANUAL_TEST.md).
+- Speaking right after using the microphone, including Bluetooth headsets. · Falar logo após usar o microfone, inclusive com fones Bluetooth.
+- The real browser opened by the executable. · O navegador real aberto pelo executável.
 - A computer that never had Python, other Windows versions and long sessions. · Um computador que nunca teve Python, outras versões do Windows e sessões longas.
 
-Known issues are in the [backlog](BACKLOG.md). · Os problemas conhecidos estão no [backlog](BACKLOG.md).
+Accuracy is in the [voice evaluation](VOICE_EVALUATION.md) and known issues in the [backlog](BACKLOG.md). · A precisão está na [avaliação de voz](VOICE_EVALUATION.md) e os problemas conhecidos no [backlog](BACKLOG.md).
+
+The previous build is described in this file at commit `5cc65d2`. · A geração anterior está descrita neste arquivo no commit `5cc65d2`.
