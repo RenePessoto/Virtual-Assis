@@ -1,0 +1,24 @@
+VOX - third-party components in this folder
+===========================================
+
+Speech model (folder "models")
+  Parakeet TDT 0.6B v3, by NVIDIA
+  https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: converted to ONNX and quantized to int8 by the sherpa-onnx project
+  https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8
+
+Libraries (folder "_internal")
+  sherpa-onnx         Apache-2.0
+  ONNX Runtime        MIT
+  NumPy               BSD-3-Clause and others
+  SpeechRecognition   BSD-3-Clause
+  PyAudio, PortAudio  MIT
+  pyttsx3             MPL-2.0   https://github.com/nateshmbhat/pyttsx3
+  comtypes            MIT
+  pywin32             PSF
+  Python              PSF
+
+This list is a summary for evaluation. The full license texts must be added before
+any public release.
