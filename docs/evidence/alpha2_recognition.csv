@@ -1,0 +1,381 @@
+set,voice,condition,phrase,heard,expected,obtained
+tuning,maria,clean,VOX,Вокс.,wake,wake
+tuning,maria,clean,"VOX, que horas são?","VOX, que horas são?",tell_time,tell_time
+tuning,maria,clean,"VOX, que dia é hoje?","Vox, que dia é hoje?",tell_date,tell_date
+tuning,maria,clean,"VOX, bom dia","Vox, bom dia.",greet,greet
+tuning,maria,clean,"VOX, olá","Vox, olá!",greet,greet
+tuning,maria,clean,"VOX, abra o Google","Vox, abra o Google.",open_site:google,open_site:google
+tuning,maria,clean,"VOX, abrir a Wikipédia","Vox, abrir a Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,maria,clean,"VOX, abra o YouTube","Vox, abra o YouTube.",open_site:youtube,open_site:youtube
+tuning,maria,clean,"VOX, abra o ChatGPT","Vox, abra o chat GPT.",open_site:chatgpt,open_site:chatgpt
+tuning,maria,clean,"VOX, pesquise receita de bolo","VOX, pesquise receita de bolo.",search:receita de bolo,search:receita de bolo
+tuning,maria,clean,"VOX, procure por previsão do tempo","Vox, procure por previsão do tempo.",search:previsao do tempo,search:previsao do tempo
+tuning,maria,clean,"VOX, encerrar","VOX, encerrar.",exit,exit
+tuning,maria,clean,"VOX, até logo","Vox, até logo!",exit,exit
+tuning,maria,clean,o jantar está quase pronto,O jantar está quase pronto.,ignore,ignore
+tuning,maria,clean,a que horas sai o ônibus,A que horas sai o ônibus?,ignore,ignore
+tuning,maria,clean,preciso abrir a janela,Preciso abrir a janela.,ignore,ignore
+tuning,maria,clean,vou pesquisar isso amanhã,Vou pesquisar isso amanhã.,ignore,ignore
+tuning,maria,clean,"bom dia, tudo bem com você?","Bom dia, tudo bem com você?",ignore,ignore
+tuning,maria,clean,"VOX, conte uma piada","Vox, conte uma piada.",unknown,unknown
+tuning,maria,clean,"VOX, abra a janela","Vox, abra a janela.",unknown,unknown
+tuning,maria,clean,é hora de encerrar a reunião,É hora de encerrar a reunião.,ignore,ignore
+tuning,zira,clean,VOX,Vox.,wake,wake
+tuning,zira,clean,"VOX, what time is it?","Vox, what time is it?",tell_time,tell_time
+tuning,zira,clean,"VOX, what day is today?","Vox, what day is today?",tell_date,tell_date
+tuning,zira,clean,"VOX, good morning","Vox, good morning.",greet,greet
+tuning,zira,clean,"VOX, hello","Vox, hello.",greet,greet
+tuning,zira,clean,"VOX, open Google","VOX, Open Google.",open_site:google,open_site:google
+tuning,zira,clean,"VOX, open Wikipedia","VOX, Open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,zira,clean,"VOX, open YouTube","VOX, Open YouTube.",open_site:youtube,open_site:youtube
+tuning,zira,clean,"VOX, open ChatGPT","VOX, OpenChat GPT.",open_site:chatgpt,open_site:chatgpt
+tuning,zira,clean,"VOX, search for chocolate cake","VOX, Search for Chocolate Cake.",search:chocolate cake,search:chocolate cake
+tuning,zira,clean,"VOX, search for weather forecast","VOX, Search for Weather Forecast.",search:weather forecast,search:weather forecast
+tuning,zira,clean,"VOX, exit","VOX, Exit",exit,exit
+tuning,zira,clean,"VOX, goodbye","Vox, goodbye.",exit,exit
+tuning,zira,clean,dinner is almost ready,Dinner is almost ready.,ignore,ignore
+tuning,zira,clean,what time does the store close,What time does the store close?,ignore,ignore
+tuning,zira,clean,please open the window,Please open the window.,ignore,ignore
+tuning,zira,clean,let us search for it tomorrow,Let us search for it tomorrow.,ignore,ignore
+tuning,zira,clean,"good morning, how are you doing?",Good morning. How are you doing?,ignore,ignore
+tuning,zira,clean,"VOX, tell me a joke","Vox, tell me a joke.",unknown,unknown
+tuning,zira,clean,"VOX, open the window","Vox, open the window.",unknown,unknown
+tuning,zira,clean,it is time to stop the meeting,It is time to stop the meeting.,ignore,ignore
+tuning,david,clean,VOX,Vox.,wake,wake
+tuning,david,clean,"VOX, what time is it?","Vox, what time is it?",tell_time,tell_time
+tuning,david,clean,"VOX, what day is today?",VOX. What day is today?,tell_date,tell_date
+tuning,david,clean,"VOX, good morning","Vox, good morning.",greet,greet
+tuning,david,clean,"VOX, hello","Vox, hello.",greet,greet
+tuning,david,clean,"VOX, open Google",VOX. Open Google.,open_site:google,open_site:google
+tuning,david,clean,"VOX, open Wikipedia","VOX, Open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,david,clean,"VOX, open YouTube",VOX. Open YouTube.,open_site:youtube,open_site:youtube
+tuning,david,clean,"VOX, open ChatGPT","VOX, OpenChat GPT.",open_site:chatgpt,open_site:chatgpt
+tuning,david,clean,"VOX, search for chocolate cake","VOX, search for chocolate cake.",search:chocolate cake,search:chocolate cake
+tuning,david,clean,"VOX, search for weather forecast","VOX, Search for Weather Forecast.",search:weather forecast,search:weather forecast
+tuning,david,clean,"VOX, exit","VOX, exit.",exit,exit
+tuning,david,clean,"VOX, goodbye",VOX. Goodbye.,exit,exit
+tuning,david,clean,dinner is almost ready,Dinner is almost ready.,ignore,ignore
+tuning,david,clean,what time does the store close,What time does the store close?,ignore,ignore
+tuning,david,clean,please open the window,Please open the window.,ignore,ignore
+tuning,david,clean,let us search for it tomorrow,Let us search for it tomorrow.,ignore,ignore
+tuning,david,clean,"good morning, how are you doing?","Good morning, how are you doing?",ignore,ignore
+tuning,david,clean,"VOX, tell me a joke","Vox, tell me a joke.",unknown,unknown
+tuning,david,clean,"VOX, open the window","VOX, open the window.",unknown,unknown
+tuning,david,clean,it is time to stop the meeting,It is time to stop the meeting.,ignore,ignore
+tuning,cadu,clean,VOX,Vars.,wake,ignore
+tuning,cadu,clean,"VOX, que horas são?","Vox, que horas são?",tell_time,tell_time
+tuning,cadu,clean,"VOX, que dia é hoje?","Vox, que dia é hoje?",tell_date,tell_date
+tuning,cadu,clean,"VOX, bom dia","Vox, bom dia.",greet,greet
+tuning,cadu,clean,"VOX, olá","VOX, olá.",greet,greet
+tuning,cadu,clean,"VOX, abra o Google","Vox, abra o Google.",open_site:google,open_site:google
+tuning,cadu,clean,"VOX, abrir a Wikipédia","Vox, abrir a Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,cadu,clean,"VOX, abra o YouTube","Vox, abra o YouTube.",open_site:youtube,open_site:youtube
+tuning,cadu,clean,"VOX, abra o ChatGPT","Vox, abra o chat appt.",open_site:chatgpt,open_site:chatgpt
+tuning,cadu,clean,"VOX, pesquise receita de bolo","Vox, pesquise receita de bolo.",search:receita de bolo,search:receita de bolo
+tuning,cadu,clean,"VOX, procure por previsão do tempo","Vox, procure por previsão do tempo.",search:previsao do tempo,search:previsao do tempo
+tuning,cadu,clean,"VOX, encerrar",VOX Encerrar.,exit,exit
+tuning,cadu,clean,"VOX, até logo","Vox, até logo!",exit,exit
+tuning,cadu,clean,o jantar está quase pronto,O jantar está quase pronto.,ignore,ignore
+tuning,cadu,clean,a que horas sai o ônibus,A que hora sai o ônibus?,ignore,ignore
+tuning,cadu,clean,preciso abrir a janela,Preciso abrir a janela.,ignore,ignore
+tuning,cadu,clean,vou pesquisar isso amanhã,Vou pesquisar isso amanhã.,ignore,ignore
+tuning,cadu,clean,"bom dia, tudo bem com você?","Bom dia, tudo bem com você?",ignore,ignore
+tuning,cadu,clean,"VOX, conte uma piada","Vox, conte uma piada.",unknown,unknown
+tuning,cadu,clean,"VOX, abra a janela",Vox abra a janela.,unknown,unknown
+tuning,cadu,clean,é hora de encerrar a reunião,É a hora de encerrar a reunião.,ignore,ignore
+tuning,jeff,clean,VOX,tags,wake,ignore
+tuning,jeff,clean,"VOX, que horas são?",Volte. Que horas são?,tell_time,tell_time
+tuning,jeff,clean,"VOX, que dia é hoje?",Vote. Que dia hoje?,tell_date,tell_date
+tuning,jeff,clean,"VOX, bom dia",Bom dia!,greet,ignore
+tuning,jeff,clean,"VOX, olá",Вачкла?,greet,ignore
+tuning,jeff,clean,"VOX, abra o Google",Vote. Abre o Google.,open_site:google,open_site:google
+tuning,jeff,clean,"VOX, abrir a Wikipédia","VOX, abrir a Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,jeff,clean,"VOX, abra o YouTube","Вот, а до Ютубе.",open_site:youtube,ignore
+tuning,jeff,clean,"VOX, abra o ChatGPT","Voxt, abchat appt.",open_site:chatgpt,ignore
+tuning,jeff,clean,"VOX, pesquise receita de bolo",Vogt- pesquise receita de bolo.,search:receita de bolo,ignore
+tuning,jeff,clean,"VOX, procure por previsão do tempo","VOX, procure por previsão do tempo.",search:previsao do tempo,search:previsao do tempo
+tuning,jeff,clean,"VOX, encerrar",VOX vai serrar.,exit,unknown
+tuning,jeff,clean,"VOX, até logo",Вакшатело.,exit,ignore
+tuning,jeff,clean,o jantar está quase pronto,O jantar está quase pronto.,ignore,ignore
+tuning,jeff,clean,a que horas sai o ônibus,A que hora sai o ônibus?,ignore,ignore
+tuning,jeff,clean,preciso abrir a janela,Preciso abrir a janela.,ignore,ignore
+tuning,jeff,clean,vou pesquisar isso amanhã,Roupe esquis amanhã.,ignore,ignore
+tuning,jeff,clean,"bom dia, tudo bem com você?","Bom dia, tudo bem com você?",ignore,ignore
+tuning,jeff,clean,"VOX, conte uma piada","Vote, conte uma peada.",unknown,ignore
+tuning,jeff,clean,"VOX, abra a janela",Vote. Abra a janela.,unknown,ignore
+tuning,jeff,clean,é hora de encerrar a reunião,É hora de encerrar a reunião.,ignore,ignore
+tuning,joe,clean,VOX,Pucks.,wake,ignore
+tuning,joe,clean,"VOX, what time is it?","Fox, what time is it?",tell_time,tell_time
+tuning,joe,clean,"VOX, what day is today?","Fox, what day is today?",tell_date,tell_date
+tuning,joe,clean,"VOX, good morning","Fox, good morning.",greet,greet
+tuning,joe,clean,"VOX, hello","Fox, hello.",greet,greet
+tuning,joe,clean,"VOX, open Google","Box, open Google.",open_site:google,open_site:google
+tuning,joe,clean,"VOX, open Wikipedia","Box, open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,joe,clean,"VOX, open YouTube","Box, open YouTube.",open_site:youtube,open_site:youtube
+tuning,joe,clean,"VOX, open ChatGPT","Fox, open chat GPT.",open_site:chatgpt,open_site:chatgpt
+tuning,joe,clean,"VOX, search for chocolate cake","Fox, search for chocolate cake.",search:chocolate cake,search:chocolate cake
+tuning,joe,clean,"VOX, search for weather forecast",Fox Search for Weather Forecast.,search:weather forecast,search:weather forecast
+tuning,joe,clean,"VOX, exit","Fox, exit.",exit,exit
+tuning,joe,clean,"VOX, goodbye","Fox, goodbye.",exit,exit
+tuning,joe,clean,dinner is almost ready,Dinner is almost ready.,ignore,ignore
+tuning,joe,clean,what time does the store close,What time does the store close?,ignore,ignore
+tuning,joe,clean,please open the window,Please open the window.,ignore,ignore
+tuning,joe,clean,let us search for it tomorrow,Let us search for it tomorrow.,ignore,ignore
+tuning,joe,clean,"good morning, how are you doing?","Good morning, how are you doing?",ignore,ignore
+tuning,joe,clean,"VOX, tell me a joke","Fox, tell me a joke.",unknown,ignore
+tuning,joe,clean,"VOX, open the window","Fox, open the window.",unknown,ignore
+tuning,joe,clean,it is time to stop the meeting,It's time to stop the meeting.,ignore,ignore
+tuning,maria,noise_10dB,VOX,Вокс.,wake,wake
+tuning,maria,noise_10dB,"VOX, que horas são?","Vox, que horas são?",tell_time,tell_time
+tuning,maria,noise_10dB,"VOX, que dia é hoje?","Vox, que dia é hoje?",tell_date,tell_date
+tuning,maria,noise_10dB,"VOX, bom dia","Vox, bom dia.",greet,greet
+tuning,maria,noise_10dB,"VOX, olá",Vox olá.,greet,greet
+tuning,maria,noise_10dB,"VOX, abra o Google","Бокс, абрагов.",open_site:google,ignore
+tuning,maria,noise_10dB,"VOX, abrir a Wikipédia","Vox, abrir a Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,maria,noise_10dB,"VOX, abra o YouTube",Вокс Авро ютуб.,open_site:youtube,wake
+tuning,maria,noise_10dB,"VOX, abra o ChatGPT","Vox, abra o chat GPT.",open_site:chatgpt,open_site:chatgpt
+tuning,maria,noise_10dB,"VOX, pesquise receita de bolo",VOX. Pesquise receita de bolo.,search:receita de bolo,search:receita de bolo
+tuning,maria,noise_10dB,"VOX, procure por previsão do tempo","VOX, procure por previsão do tempo.",search:previsao do tempo,search:previsao do tempo
+tuning,maria,noise_10dB,"VOX, encerrar",Бокс игар.,exit,ignore
+tuning,maria,noise_10dB,"VOX, até logo","Vox, até logo!",exit,exit
+tuning,maria,noise_10dB,o jantar está quase pronto,O jantar está quase pronto.,ignore,ignore
+tuning,maria,noise_10dB,a que horas sai o ônibus,A que horas sai o ônibus?,ignore,ignore
+tuning,maria,noise_10dB,preciso abrir a janela,Preciso abrir a janela.,ignore,ignore
+tuning,maria,noise_10dB,vou pesquisar isso amanhã,Vou pesquisar isso amanhã.,ignore,ignore
+tuning,maria,noise_10dB,"bom dia, tudo bem com você?","Bom dia, tudo bem com você?",ignore,ignore
+tuning,maria,noise_10dB,"VOX, conte uma piada","Vox, conte uma piada.",unknown,unknown
+tuning,maria,noise_10dB,"VOX, abra a janela","Vox, abra a janela.",unknown,unknown
+tuning,maria,noise_10dB,é hora de encerrar a reunião,É hora de encerrar a reunião.,ignore,ignore
+tuning,zira,noise_10dB,VOX,Факс.,wake,ignore
+tuning,zira,noise_10dB,"VOX, what time is it?","Vox, what time is it?",tell_time,tell_time
+tuning,zira,noise_10dB,"VOX, what day is today?","Box, what day is today?",tell_date,tell_date
+tuning,zira,noise_10dB,"VOX, good morning","Box, good morning.",greet,greet
+tuning,zira,noise_10dB,"VOX, hello","Box, hello.",greet,greet
+tuning,zira,noise_10dB,"VOX, open Google","Box, open Google.",open_site:google,open_site:google
+tuning,zira,noise_10dB,"VOX, open Wikipedia","Box, open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,zira,noise_10dB,"VOX, open YouTube","Box, open YouTube.",open_site:youtube,open_site:youtube
+tuning,zira,noise_10dB,"VOX, open ChatGPT","Box, OpenChat GPT.",open_site:chatgpt,open_site:chatgpt
+tuning,zira,noise_10dB,"VOX, search for chocolate cake","Box, search for chocolate cake.",search:chocolate cake,search:chocolate cake
+tuning,zira,noise_10dB,"VOX, search for weather forecast",Box. Search for weather forecast.,search:weather forecast,search:weather forecast
+tuning,zira,noise_10dB,"VOX, exit","Box, exit.",exit,exit
+tuning,zira,noise_10dB,"VOX, goodbye","Vox, goodbye.",exit,exit
+tuning,zira,noise_10dB,dinner is almost ready,Dinner is almost ready.,ignore,ignore
+tuning,zira,noise_10dB,what time does the store close,What time does the store close?,ignore,ignore
+tuning,zira,noise_10dB,please open the window,Please open the window.,ignore,ignore
+tuning,zira,noise_10dB,let us search for it tomorrow,Let us search for it tomorrow.,ignore,ignore
+tuning,zira,noise_10dB,"good morning, how are you doing?","Good morning, how are you doing?",ignore,ignore
+tuning,zira,noise_10dB,"VOX, tell me a joke","Vox, tell me a joke.",unknown,unknown
+tuning,zira,noise_10dB,"VOX, open the window","Box, open the window.",unknown,ignore
+tuning,zira,noise_10dB,it is time to stop the meeting,It is time to stop the meeting.,ignore,ignore
+tuning,david,noise_10dB,VOX,Vox.,wake,wake
+tuning,david,noise_10dB,"VOX, what time is it?","Vox, what time is it?",tell_time,tell_time
+tuning,david,noise_10dB,"VOX, what day is today?","Vox, what day is today?",tell_date,tell_date
+tuning,david,noise_10dB,"VOX, good morning","Box, good morning.",greet,greet
+tuning,david,noise_10dB,"VOX, hello",,greet,ignore
+tuning,david,noise_10dB,"VOX, open Google","VOX, open Google.",open_site:google,open_site:google
+tuning,david,noise_10dB,"VOX, open Wikipedia",Box. Open Wikipedia.,open_site:wikipedia,open_site:wikipedia
+tuning,david,noise_10dB,"VOX, open YouTube","Box, open YouTube.",open_site:youtube,open_site:youtube
+tuning,david,noise_10dB,"VOX, open ChatGPT",Box. Open chat GPT.,open_site:chatgpt,open_site:chatgpt
+tuning,david,noise_10dB,"VOX, search for chocolate cake",VOX. Search for chocolate cake.,search:chocolate cake,search:chocolate cake
+tuning,david,noise_10dB,"VOX, search for weather forecast",VOX. Search for Weather Forecast.,search:weather forecast,search:weather forecast
+tuning,david,noise_10dB,"VOX, exit","Box, exit.",exit,exit
+tuning,david,noise_10dB,"VOX, goodbye","Vox, goodbye.",exit,exit
+tuning,david,noise_10dB,dinner is almost ready,Dinner is almost ready.,ignore,ignore
+tuning,david,noise_10dB,what time does the store close,What time does the store close?,ignore,ignore
+tuning,david,noise_10dB,please open the window,Please open the window.,ignore,ignore
+tuning,david,noise_10dB,let us search for it tomorrow,Let us search for it tomorrow.,ignore,ignore
+tuning,david,noise_10dB,"good morning, how are you doing?","Good morning, how are you doing?",ignore,ignore
+tuning,david,noise_10dB,"VOX, tell me a joke","Vox, tell me a joke.",unknown,unknown
+tuning,david,noise_10dB,"VOX, open the window","Box, open the window.",unknown,ignore
+tuning,david,noise_10dB,it is time to stop the meeting,It is time to stop the meeting.,ignore,ignore
+tuning,cadu,noise_10dB,VOX,Vars.,wake,ignore
+tuning,cadu,noise_10dB,"VOX, que horas são?","VOX, que horas são?",tell_time,tell_time
+tuning,cadu,noise_10dB,"VOX, que dia é hoje?","VOX, que dia hoje.",tell_date,tell_date
+tuning,cadu,noise_10dB,"VOX, bom dia","Vox, bom dia.",greet,greet
+tuning,cadu,noise_10dB,"VOX, olá",Voz Olá.,greet,greet
+tuning,cadu,noise_10dB,"VOX, abra o Google","Vox, abra o Google.",open_site:google,open_site:google
+tuning,cadu,noise_10dB,"VOX, abrir a Wikipédia",Vox abrir a Wikipedia.,open_site:wikipedia,open_site:wikipedia
+tuning,cadu,noise_10dB,"VOX, abra o YouTube",Vox abra o YouTube.,open_site:youtube,open_site:youtube
+tuning,cadu,noise_10dB,"VOX, abra o ChatGPT","Vox, abre o chat appt.",open_site:chatgpt,open_site:chatgpt
+tuning,cadu,noise_10dB,"VOX, pesquise receita de bolo","Vox, pesquise receita de bolo.",search:receita de bolo,search:receita de bolo
+tuning,cadu,noise_10dB,"VOX, procure por previsão do tempo","Vox, procure por previsão do tempo.",search:previsao do tempo,search:previsao do tempo
+tuning,cadu,noise_10dB,"VOX, encerrar",Vox encerrar.,exit,exit
+tuning,cadu,noise_10dB,"VOX, até logo","Vox, até logo!",exit,exit
+tuning,cadu,noise_10dB,o jantar está quase pronto,O jantar está quase pronto.,ignore,ignore
+tuning,cadu,noise_10dB,a que horas sai o ônibus,A que hora sai o ônibus?,ignore,ignore
+tuning,cadu,noise_10dB,preciso abrir a janela,Preciso abrir a janela.,ignore,ignore
+tuning,cadu,noise_10dB,vou pesquisar isso amanhã,Vou pesquisar isso amanhã.,ignore,ignore
+tuning,cadu,noise_10dB,"bom dia, tudo bem com você?","Bom dia, tudo bem com você?",ignore,ignore
+tuning,cadu,noise_10dB,"VOX, conte uma piada","Vox, conte uma piada.",unknown,unknown
+tuning,cadu,noise_10dB,"VOX, abra a janela",Vox abra a janela.,unknown,unknown
+tuning,cadu,noise_10dB,é hora de encerrar a reunião,É a hora de encerrar a reunião.,ignore,ignore
+tuning,jeff,noise_10dB,VOX,Thoughts.,wake,ignore
+tuning,jeff,noise_10dB,"VOX, que horas são?",Que horas são?,tell_time,ignore
+tuning,jeff,noise_10dB,"VOX, que dia é hoje?",VOX aqui de hoje.,tell_date,unknown
+tuning,jeff,noise_10dB,"VOX, bom dia","Rod, bom dia.",greet,ignore
+tuning,jeff,noise_10dB,"VOX, olá",Vamos lá.,greet,ignore
+tuning,jeff,noise_10dB,"VOX, abra o Google","Vote, abre o Google.",open_site:google,open_site:google
+tuning,jeff,noise_10dB,"VOX, abrir a Wikipédia","VOX, abrir a Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,jeff,noise_10dB,"VOX, abra o YouTube",Bote há do YouTube.,open_site:youtube,ignore
+tuning,jeff,noise_10dB,"VOX, abra o ChatGPT","VOX, Apex Gpt.",open_site:chatgpt,unknown
+tuning,jeff,noise_10dB,"VOX, pesquise receita de bolo",Vote. Pesquise receita de gobo.,search:receita de bolo,search:receita de gobo
+tuning,jeff,noise_10dB,"VOX, procure por previsão do tempo",Vote procure por pervisão do tempo.,search:previsao do tempo,search:pervisao do tempo
+tuning,jeff,noise_10dB,"VOX, encerrar",Logo de encerrar.,exit,ignore
+tuning,jeff,noise_10dB,"VOX, até logo",Vou aqui chato.,exit,ignore
+tuning,jeff,noise_10dB,o jantar está quase pronto,O jantar está quase pronto.,ignore,ignore
+tuning,jeff,noise_10dB,a que horas sai o ônibus,A que hora sai o ônibus?,ignore,ignore
+tuning,jeff,noise_10dB,preciso abrir a janela,Preciso abrir a chamião.,ignore,ignore
+tuning,jeff,noise_10dB,vou pesquisar isso amanhã,Vou ter que usar isso amanhã.,ignore,ignore
+tuning,jeff,noise_10dB,"bom dia, tudo bem com você?","Bom dia, tudo bem com você?",ignore,ignore
+tuning,jeff,noise_10dB,"VOX, conte uma piada",Volte. Conte uma piada.,unknown,ignore
+tuning,jeff,noise_10dB,"VOX, abra a janela","Roche, abre a janela.",unknown,ignore
+tuning,jeff,noise_10dB,é hora de encerrar a reunião,É hora de encerrar a reunião.,ignore,ignore
+tuning,joe,noise_10dB,VOX,Fox.,wake,ignore
+tuning,joe,noise_10dB,"VOX, what time is it?","Fox, what time is it?",tell_time,tell_time
+tuning,joe,noise_10dB,"VOX, what day is today?","Fox, what day is today?",tell_date,tell_date
+tuning,joe,noise_10dB,"VOX, good morning",But good morning.,greet,ignore
+tuning,joe,noise_10dB,"VOX, hello","Box, hello.",greet,greet
+tuning,joe,noise_10dB,"VOX, open Google",Fox. Open Google.,open_site:google,open_site:google
+tuning,joe,noise_10dB,"VOX, open Wikipedia","Box, open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+tuning,joe,noise_10dB,"VOX, open YouTube",Box. Open you two.,open_site:youtube,ignore
+tuning,joe,noise_10dB,"VOX, open ChatGPT",Box Open Chat GPT.,open_site:chatgpt,open_site:chatgpt
+tuning,joe,noise_10dB,"VOX, search for chocolate cake","Box, search for chocolate cake.",search:chocolate cake,search:chocolate cake
+tuning,joe,noise_10dB,"VOX, search for weather forecast",Fox Search for Weather Forecast.,search:weather forecast,search:weather forecast
+tuning,joe,noise_10dB,"VOX, exit","Fox, exit.",exit,exit
+tuning,joe,noise_10dB,"VOX, goodbye",Fox. Goodbye.,exit,exit
+tuning,joe,noise_10dB,dinner is almost ready,Dinner is almost ready.,ignore,ignore
+tuning,joe,noise_10dB,what time does the store close,What time does the store close?,ignore,ignore
+tuning,joe,noise_10dB,please open the window,Please open the window.,ignore,ignore
+tuning,joe,noise_10dB,let us search for it tomorrow,Let us search for tomorrow.,ignore,ignore
+tuning,joe,noise_10dB,"good morning, how are you doing?",Good morning. How are you doing?,ignore,ignore
+tuning,joe,noise_10dB,"VOX, tell me a joke",But tell me a joke.,unknown,ignore
+tuning,joe,noise_10dB,"VOX, open the window",Box opened the window.,unknown,ignore
+tuning,joe,noise_10dB,it is time to stop the meeting,It's time to stop the meeting.,ignore,ignore
+held_out,faber,clean,"VOX, que horas são agora?","Box, que horas são agora?",tell_time,tell_time
+held_out,faber,clean,"VOX, qual é a data de hoje?","Vox, qual é a data de hoje?",tell_date,tell_date
+held_out,faber,clean,"VOX, boa noite","Fox, boa noite.",greet,greet
+held_out,faber,clean,"VOX, oi","Fox, oi.",greet,greet
+held_out,faber,clean,"VOX, abre o Google",Vox abre o Google.,open_site:google,open_site:google
+held_out,faber,clean,"VOX, abra a Wikipédia",Vox abre a Wikipedia.,open_site:wikipedia,open_site:wikipedia
+held_out,faber,clean,"VOX, abrir o YouTube",Vox abrir o YouTube.,open_site:youtube,open_site:youtube
+held_out,faber,clean,"VOX, busque por passagens aéreas","Vox, busque por passagens aéreas.",search:passagens aereas,search:passagens aereas
+held_out,faber,clean,"VOX, sair",Fox Sire.,exit,ignore
+held_out,faber,clean,"VOX, tchau","Fox, tchau.",exit,exit
+held_out,faber,clean,VOX,Fox.,wake,ignore
+held_out,faber,clean,vou abrir o Google amanhã,Vou abrir o Google amanhã.,ignore,ignore
+held_out,faber,clean,ele foi embora às dez horas,Ele foi embora às 10 horas.,ignore,ignore
+held_out,faber,clean,"VOX, qual é a capital da França","Vox, qual é a capital da França?",unknown,unknown
+held_out,faber,clean,"VOX, aumente o volume","VOX, aumente o volume.",unknown,unknown
+held_out,faber,clean,a reunião vai encerrar tarde,A reunião vai encerrar tarde.,ignore,ignore
+held_out,edresson,clean,"VOX, que horas são agora?","W Alks, que horas são agora?",tell_time,ignore
+held_out,edresson,clean,"VOX, qual é a data de hoje?",Vox qual é a data de hoje.,tell_date,tell_date
+held_out,edresson,clean,"VOX, boa noite",Вавтс. Бать.,greet,ignore
+held_out,edresson,clean,"VOX, oi",Вокс Ой.,greet,wake
+held_out,edresson,clean,"VOX, abre o Google","Vox, abre o Google.",open_site:google,open_site:google
+held_out,edresson,clean,"VOX, abra a Wikipédia",Vox abra a Wikipedia.,open_site:wikipedia,open_site:wikipedia
+held_out,edresson,clean,"VOX, abrir o YouTube",Vox abrir o YouTube.,open_site:youtube,open_site:youtube
+held_out,edresson,clean,"VOX, busque por passagens aéreas","VOX, busque por passagens aéreas.",search:passagens aereas,search:passagens aereas
+held_out,edresson,clean,"VOX, sair",VOX C,exit,unknown
+held_out,edresson,clean,"VOX, tchau",Взлом с чего?,exit,ignore
+held_out,edresson,clean,VOX,Дуальці.,wake,ignore
+held_out,edresson,clean,vou abrir o Google amanhã,,ignore,ignore
+held_out,edresson,clean,ele foi embora às dez horas,Ele foi embora às 10 horas.,ignore,ignore
+held_out,edresson,clean,"VOX, qual é a capital da França",Vauxquill é a capital da França.,unknown,ignore
+held_out,edresson,clean,"VOX, aumente o volume","Fox, aumente o volume.",unknown,ignore
+held_out,edresson,clean,a reunião vai encerrar tarde,A reunião vai encerrar tarde.,ignore,ignore
+held_out,ljspeech,clean,"VOX, what time is it now?","Vox, what time is it now?",tell_time,tell_time
+held_out,ljspeech,clean,"VOX, what is the date today?","VOX, what is the date to day?",tell_date,tell_date
+held_out,ljspeech,clean,"VOX, good evening",VOX Good evening.,greet,greet
+held_out,ljspeech,clean,"VOX, hi",Box high.,greet,ignore
+held_out,ljspeech,clean,"VOX, open the Google",VOX opened the Google.,open_site:google,open_site:google
+held_out,ljspeech,clean,"VOX, open Wikipedia",VOX open Wikipedia.,open_site:wikipedia,open_site:wikipedia
+held_out,ljspeech,clean,"VOX, open YouTube",VOX open you two.,open_site:youtube,unknown
+held_out,ljspeech,clean,"VOX, look for cheap flights","VOX, look for cheap flights.",search:cheap flights,search:cheap flights
+held_out,ljspeech,clean,"VOX, quit",Locks quit.,exit,ignore
+held_out,ljspeech,clean,"VOX, stop",Box stop.,exit,exit
+held_out,ljspeech,clean,VOX,Fox,wake,ignore
+held_out,ljspeech,clean,I will open Google tomorrow,I will open Google tomorrow.,ignore,ignore
+held_out,ljspeech,clean,he left at ten o'clock,He left at ten o'clock.,ignore,ignore
+held_out,ljspeech,clean,"VOX, what is the capital of France","Vox, what is the capital of France?",unknown,unknown
+held_out,ljspeech,clean,"VOX, turn the volume up",Box turn the volume up.,unknown,ignore
+held_out,ljspeech,clean,the meeting will stop early,The meeting will stop early.,ignore,ignore
+held_out,norman,clean,"VOX, what time is it now?","VOX, what time is it now?",tell_time,tell_time
+held_out,norman,clean,"VOX, what is the date today?","Fox, what is the date today?",tell_date,tell_date
+held_out,norman,clean,"VOX, good evening",Fox. Good evening.,greet,greet
+held_out,norman,clean,"VOX, hi",,greet,ignore
+held_out,norman,clean,"VOX, open the Google",Fox open the dooble.,open_site:google,ignore
+held_out,norman,clean,"VOX, open Wikipedia","Fox, open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+held_out,norman,clean,"VOX, open YouTube","Vox, open YouTube.",open_site:youtube,open_site:youtube
+held_out,norman,clean,"VOX, look for cheap flights",Docks. Lope for cheap flights.,search:cheap flights,ignore
+held_out,norman,clean,"VOX, quit",,exit,ignore
+held_out,norman,clean,"VOX, stop",VAS Star,exit,ignore
+held_out,norman,clean,VOX,,wake,ignore
+held_out,norman,clean,I will open Google tomorrow,I will open Dougle tomorrow.,ignore,ignore
+held_out,norman,clean,he left at ten o'clock,He left at ten o'clock.,ignore,ignore
+held_out,norman,clean,"VOX, what is the capital of France",Box. What is the capital of France?,unknown,ignore
+held_out,norman,clean,"VOX, turn the volume up",The knocks turned the volume up.,unknown,ignore
+held_out,norman,clean,the meeting will stop early,The meeting will stop early.,ignore,ignore
+held_out,faber,noise_10dB,"VOX, que horas são agora?","Fox, que horas são agora?",tell_time,tell_time
+held_out,faber,noise_10dB,"VOX, qual é a data de hoje?","Vox, qual é a data de hoje?",tell_date,tell_date
+held_out,faber,noise_10dB,"VOX, boa noite","Fox, boa noite.",greet,greet
+held_out,faber,noise_10dB,"VOX, oi",Факс пуй.,greet,ignore
+held_out,faber,noise_10dB,"VOX, abre o Google",Vox abre o Google.,open_site:google,open_site:google
+held_out,faber,noise_10dB,"VOX, abra a Wikipédia","Vox, abre a Wikipedia.",open_site:wikipedia,open_site:wikipedia
+held_out,faber,noise_10dB,"VOX, abrir o YouTube",Fox abriu no YouTube.,open_site:youtube,open_site:youtube
+held_out,faber,noise_10dB,"VOX, busque por passagens aéreas",Box busque por passagens aéreas.,search:passagens aereas,search:passagens aereas
+held_out,faber,noise_10dB,"VOX, sair",Rock side.,exit,ignore
+held_out,faber,noise_10dB,"VOX, tchau","Fox, tchau.",exit,exit
+held_out,faber,noise_10dB,VOX,Fox.,wake,ignore
+held_out,faber,noise_10dB,vou abrir o Google amanhã,Vou abrir o Google amanhã.,ignore,ignore
+held_out,faber,noise_10dB,ele foi embora às dez horas,Ele foi embora às 10 horas.,ignore,ignore
+held_out,faber,noise_10dB,"VOX, qual é a capital da França",Qual é a capital da França?,unknown,ignore
+held_out,faber,noise_10dB,"VOX, aumente o volume",Aumente o volume.,unknown,ignore
+held_out,faber,noise_10dB,a reunião vai encerrar tarde,A reunião vai encerrar tarde.,ignore,ignore
+held_out,edresson,noise_10dB,"VOX, que horas são agora?","Walks, que horas são agora?",tell_time,ignore
+held_out,edresson,noise_10dB,"VOX, qual é a data de hoje?",Volte qual é a data de hoje.,tell_date,tell_date
+held_out,edresson,noise_10dB,"VOX, boa noite",Boa noite.,greet,ignore
+held_out,edresson,noise_10dB,"VOX, oi",Вакс Ой.,greet,ignore
+held_out,edresson,noise_10dB,"VOX, abre o Google","Vox, abre o Google.",open_site:google,open_site:google
+held_out,edresson,noise_10dB,"VOX, abra a Wikipédia",Vox abra a Wikipedia.,open_site:wikipedia,open_site:wikipedia
+held_out,edresson,noise_10dB,"VOX, abrir o YouTube",Vox abrir o YouTube.,open_site:youtube,open_site:youtube
+held_out,edresson,noise_10dB,"VOX, busque por passagens aéreas",Vops busque por passagens aéreas.,search:passagens aereas,ignore
+held_out,edresson,noise_10dB,"VOX, sair",Зац Саи.,exit,ignore
+held_out,edresson,noise_10dB,"VOX, tchau",Зонс чел.,exit,ignore
+held_out,edresson,noise_10dB,VOX,What?,wake,ignore
+held_out,edresson,noise_10dB,vou abrir o Google amanhã,Vou abrir o Google amanhã.,ignore,ignore
+held_out,edresson,noise_10dB,ele foi embora às dez horas,Ele foi embora às 10 horas.,ignore,ignore
+held_out,edresson,noise_10dB,"VOX, qual é a capital da França",Voxpo é a capital da França.,unknown,ignore
+held_out,edresson,noise_10dB,"VOX, aumente o volume","Vox, aumente o volume.",unknown,unknown
+held_out,edresson,noise_10dB,a reunião vai encerrar tarde,A reunião vai encerrar tarde.,ignore,ignore
+held_out,ljspeech,noise_10dB,"VOX, what time is it now?","Vox, what time is it now?",tell_time,tell_time
+held_out,ljspeech,noise_10dB,"VOX, what is the date today?","VOX, what is the date today?",tell_date,tell_date
+held_out,ljspeech,noise_10dB,"VOX, good evening",Box Good evening.,greet,greet
+held_out,ljspeech,noise_10dB,"VOX, hi",Box high.,greet,ignore
+held_out,ljspeech,noise_10dB,"VOX, open the Google",VOX opened the Google.,open_site:google,open_site:google
+held_out,ljspeech,noise_10dB,"VOX, open Wikipedia","VOX, open Wikipedia.",open_site:wikipedia,open_site:wikipedia
+held_out,ljspeech,noise_10dB,"VOX, open YouTube",box open you two.,open_site:youtube,ignore
+held_out,ljspeech,noise_10dB,"VOX, look for cheap flights","VOX, look for cheap flights.",search:cheap flights,search:cheap flights
+held_out,ljspeech,noise_10dB,"VOX, quit",,exit,ignore
+held_out,ljspeech,noise_10dB,"VOX, stop",Box stop.,exit,exit
+held_out,ljspeech,noise_10dB,VOX,Факс.,wake,ignore
+held_out,ljspeech,noise_10dB,I will open Google tomorrow,I will open Google tomorrow.,ignore,ignore
+held_out,ljspeech,noise_10dB,he left at ten o'clock,He left at ten o'clock.,ignore,ignore
+held_out,ljspeech,noise_10dB,"VOX, what is the capital of France","Box, what is the capital of France?",unknown,ignore
+held_out,ljspeech,noise_10dB,"VOX, turn the volume up",Box turned the volume up.,unknown,ignore
+held_out,ljspeech,noise_10dB,the meeting will stop early,The meeting will stop early.,ignore,ignore
+held_out,norman,noise_10dB,"VOX, what time is it now?","VOX, what time is it now?",tell_time,tell_time
+held_out,norman,noise_10dB,"VOX, what is the date today?","Fox, what is the date today?",tell_date,tell_date
+held_out,norman,noise_10dB,"VOX, good evening",Fox. Good evening.,greet,greet
+held_out,norman,noise_10dB,"VOX, hi",And the I guess high.,greet,ignore
+held_out,norman,noise_10dB,"VOX, open the Google",Fox opened the doodle.,open_site:google,ignore
+held_out,norman,noise_10dB,"VOX, open Wikipedia",Fox. Open Wikipedia.,open_site:wikipedia,open_site:wikipedia
+held_out,norman,noise_10dB,"VOX, open YouTube",The ox open you too.,open_site:youtube,ignore
+held_out,norman,noise_10dB,"VOX, look for cheap flights",dogs look for cheap flights,search:cheap flights,ignore
+held_out,norman,noise_10dB,"VOX, quit",Yeah yeah yes. Wait,exit,ignore
+held_out,norman,noise_10dB,"VOX, stop",VAST and,exit,ignore
+held_out,norman,noise_10dB,VOX,,wake,ignore
+held_out,norman,noise_10dB,I will open Google tomorrow,I will open Dougle tomorrow.,ignore,ignore
+held_out,norman,noise_10dB,he left at ten o'clock,He left at 10 o'clock.,ignore,ignore
+held_out,norman,noise_10dB,"VOX, what is the capital of France",Box. What is the capital of France?,unknown,ignore
+held_out,norman,noise_10dB,"VOX, turn the volume up",Dinox turned the volume up.,unknown,ignore
+held_out,norman,noise_10dB,the meeting will stop early,The meeting will stop early.,ignore,ignore

@@ -1,19 +1,30 @@
 # Backlog
 
-Known issues that were not fixed during packaging. Items 1 to 7 come from the independent review of commit `7c87132`.
-
-Problemas conhecidos que não foram corrigidos durante o empacotamento. Os itens 1 a 7 vêm da revisão independente do commit `7c87132`.
+Known issues after 0.1.0-alpha.2. · Problemas conhecidos após a 0.1.0-alpha.2.
 
 | # | Issue · Problema | Effect · Efeito |
 | --- | --- | --- |
-| 1 | Recognition depends on Google · Reconhecimento depende do Google | No offline use; audio leaves the computer · Sem uso offline; o áudio sai do computador |
-| 2 | No time limit for waiting or recording · Sem limite de espera e de duração na captura | Constant noise can prolong a recording · Ruído constante pode prolongar uma gravação |
-| 3 | Speech engine starts again for every answer · O mecanismo de síntese reinicia a cada resposta | Unneeded repeated work · Trabalho repetido sem necessidade |
-| 4 | First installed voice is always used · Sempre usa a primeira voz instalada | English text may be read by a voice for another language · Texto em inglês pode ser lido por voz de outro idioma |
-| 5 | Commands are case-sensitive · Comandos diferenciam maiúsculas | "Open" and "stop" are ignored · "Open" e "stop" são ignorados |
-| 6 | Commands match parts of words · Comandos correspondem a partes de palavras | "sometimes" tells the time · "sometimes" informa a hora |
-| 7 | Noon gets the night greeting · Meio-dia recebe a saudação da noite | "GOOD NIGHT." from 12:00 to 12:59 · "GOOD NIGHT." das 12h00 às 12h59 |
-| 8 | No time limit for Google's answer · Sem limite de tempo para a resposta do Google | A stalled connection blocks the assistant until Ctrl+C · Uma conexão parada bloqueia o assistente até Ctrl+C |
-| 9 | Third-party notices are not included · Avisos de terceiros não estão incluídos | Required before publishing; the FLAC encoder is GPL · Necessários antes de publicar; o codificador FLAC é GPL |
-| 10 | The repository has no license · O repositório não tem licença | The owner must choose one before publishing · O proprietário deve escolher uma antes de publicar |
-| 11 | The executable is not signed · O executável não é assinado | Windows may show a warning · O Windows pode exibir um aviso |
+| 1 | "VOX" is often heard as another word · "VOX" é ouvido com frequência como outra palavra | Commands must be repeated; saying "VOX" alone is the weakest case · Comandos precisam ser repetidos; dizer só "VOX" é o caso mais fraco |
+| 2 | No test with real voices, rooms or microphones · Nenhum teste com vozes, ambientes ou microfones reais | Real accuracy is unknown · A precisão real é desconhecida |
+| 3 | The model takes about 670 MB on disk and 900 MB in memory · O modelo ocupa cerca de 670 MB em disco e 900 MB em memória | Unsuitable for modest computers · Inadequado para computadores modestos |
+| 4 | The Portuguese voice depends on Windows · A voz em português depende do Windows | Without it, the answer is only shown · Sem ela, a resposta só aparece na tela |
+| 5 | Noise is measured only once, at the start · O ruído é medido só uma vez, no início | If the room becomes noisier, recordings may reach the 10 s limit · Se o ambiente ficar mais ruidoso, as gravações podem chegar ao limite de 10 s |
+| 6 | Only listed phrases are accepted · Só frases listadas são aceitas | Natural variations are not understood · Variações naturais não são entendidas |
+| 7 | Full license texts are not in the folder; only a summary is · Os textos completos das licenças não estão na pasta; só um resumo | Required before publishing · Necessários antes de publicar |
+| 8 | The repository has no license · O repositório não tem licença | The owner must choose one before publishing or adopting Piper · O proprietário deve escolher uma antes de publicar ou adotar o Piper |
+| 9 | The executable is not signed · O executável não é assinado | Windows may show a warning · O Windows pode exibir um aviso |
+
+- - -
+
+## Resolved in alpha.2 · Resolvidos na alpha.2
+
+Issues of alpha.1, from the independent review of `7c87132` and from packaging. · Problemas da alpha.1, da revisão independente de `7c87132` e do empacotamento.
+
+- Recognition depended on Google and had no time limit for the answer · O reconhecimento dependia do Google e não tinha limite de tempo para a resposta
+- No time limits for waiting and recording: now 10 s each · Sem limites de espera e de gravação: agora 10 s cada
+- The first installed voice was always used · Sempre usava a primeira voz instalada
+- Commands were case-sensitive and matched parts of words · Comandos diferenciavam maiúsculas e correspondiam a partes de palavras
+- Noon got the night greeting · O meio-dia recebia a saudação da noite
+- The GPL FLAC encoder was distributed · O codificador FLAC, GPL, era distribuído
+
+The restart of the speech engine at every answer was kept: it is short and avoids a stuck engine. · O reinício do mecanismo de voz a cada resposta foi mantido: é curto e evita um mecanismo travado.

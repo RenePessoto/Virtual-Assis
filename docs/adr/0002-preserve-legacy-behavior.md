@@ -1,6 +1,6 @@
 # ADR 0002 — Preserve legacy behavior · Preservar o comportamento legado
 
-**Status:** direction set by the owner; implementation reviewed independently at `7c87132` · diretriz do proprietário; implementação revisada de forma independente em `7c87132`
+**Status:** direction set by the owner; implementation reviewed independently at `7c87132` · diretriz do proprietário; implementação revisada de forma independente em `7c87132`. Superseded by · Substituído pelo [ADR 0007](0007-retire-legacy-comparison.md)
 
 ## Context · Contexto
 

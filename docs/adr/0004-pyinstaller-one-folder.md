@@ -14,7 +14,7 @@ O VOX deve funcionar no Windows x64 sem Python instalado, e os problemas devem s
 - Distribute a folder, not a single file: parts can be inspected and nothing is unpacked at each start. · Distribuir uma pasta, não um arquivo único: as partes podem ser inspecionadas e nada é extraído a cada início.
 - Keep the console window: the program talks to the user through it. · Manter a janela de console: o programa conversa com o usuário por ela.
 - No compression with UPX. · Sem compressão com UPX.
-- Leave out encoders for other systems and an unused offline model. · Deixar de fora codificadores de outros sistemas e um modelo offline não usado.
+- Leave out audio encoders and an offline model that are not used. · Deixar de fora codificadores de áudio e um modelo offline que não são usados.
 - Never track built files in Git; publish only their hashes. · Nunca versionar os arquivos gerados; registrar somente os hashes.
 
 No other packaging tool was tested. · Nenhuma outra ferramenta de empacotamento foi testada.

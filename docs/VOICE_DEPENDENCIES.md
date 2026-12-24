@@ -1,5 +1,9 @@
 # Voice Dependencies
 
+> Desk study made before the measurements. The results and the final choice are in the [voice evaluation](VOICE_EVALUATION.md).
+>
+> Estudo documental feito antes das medições. Os resultados e a escolha final estão na [avaliação de voz](VOICE_EVALUATION.md).
+
 **English summary.** Desk evaluation of voice libraries for an isolated proof of concept; nothing was installed or measured. First candidates: Faster Whisper for offline recognition (Sherpa-ONNX as the alternative) and Piper (`piper1-gpl`) for speech, with pyttsx3 as the reference. Vosk, the `silero-vad` package and gTTS stay out of the first round. Piper is GPL, so the repository licence must be chosen before adopting it. The full evaluation below is in Portuguese.
 
 - - -

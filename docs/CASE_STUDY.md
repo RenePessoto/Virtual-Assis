@@ -49,8 +49,8 @@ O número de linhas mostra tamanho, não qualidade. Não houve comparação de d
 | --- | --- |
 | 1. [Engineering foundation](ENGINEERING_FOUNDATION.md) · Fundação | Awaiting independent review · Aguarda revisão independente |
 | 2. Architecture, injection and logging · Arquitetura, injeção e logging ([ADRs](adr/)) | Independent review completed at `7c87132`; remarks in the [backlog](BACKLOG.md) · Revisão independente concluída em `7c87132`; ressalvas no [backlog](BACKLOG.md) |
-| 3. [VOX executable](DISTRIBUTION.md), `0.1.0-alpha.1` · [Executável VOX](DISTRIBUTION.md), `0.1.0-alpha.1` | Awaiting human homologation · Aguarda homologação humana |
-| 4. [Offline voice proof of concept](VOICE_DEPENDENCIES.md) · Prova de conceito de voz offline | Not started · Não iniciada |
+| 3. [VOX executable](DISTRIBUTION.md), `0.1.0-alpha.1` · [Executável VOX](DISTRIBUTION.md), `0.1.0-alpha.1` | [Partially satisfactory](HOMOLOGATION.md) · [Parcialmente satisfatória](HOMOLOGATION.md) |
+| 4. [Voice engineering](VOICE_EVALUATION.md), `0.1.0-alpha.2` · [Engenharia de voz](VOICE_EVALUATION.md), `0.1.0-alpha.2` | Awaiting independent review and human homologation · Aguarda revisão independente e homologação humana |
 
 - - -
 
