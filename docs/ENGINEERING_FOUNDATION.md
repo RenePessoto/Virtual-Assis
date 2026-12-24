@@ -1,5 +1,11 @@
 # Engineering Foundation
 
+**English summary.** Audit and modernization of the project base, starting from commit `e3d3ce6`. The original did not start or build a package, repeated its command logic in three files and tracked compiled files. Its behavior was recorded in 33 scenarios, and the code was rebuilt as an installable package that matches them, except for the listed differences. The full report below is in Portuguese.
+
+- - -
+
+> Retrato da etapa 1, no commit `910fc13`. A estrutura mudou na etapa 2: veja o [estudo de caso](CASE_STUDY.md) e os [ADRs](adr/).
+
 Auditoria e modernização da base do Virtual-Assis, a partir do commit `e3d3ce6`. Situação: aguardando revisão independente.
 
 ## Auditoria inicial

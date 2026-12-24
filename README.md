@@ -58,6 +58,14 @@ poetry run ruff check .
 poetry run ruff format .
 ```
 
+The behavior lives in `core`; recognition and speech are replaceable adapters, chosen in `app.py`. The reasons are in the [decision records](docs/adr/).
+
+O comportamento fica em `core`; reconhecimento e fala são adaptadores substituíveis, escolhidos em `app.py`. Os motivos estão nos [registros de decisão](docs/adr/).
+
+Set `ASSIS_LOG_LEVEL=INFO` to see structured logs in the terminal. They never include what was said.
+
+Defina `ASSIS_LOG_LEVEL=INFO` para ver logs estruturados no terminal. Eles nunca incluem o que foi dito.
+
 The tests use fake audio, browser and clock, and compare the assistant with recordings of the original prototype.
 
 Os testes simulam áudio, navegador e relógio e comparam o assistente com registros do protótipo original.
@@ -66,10 +74,10 @@ Os testes simulam áudio, navegador e relógio e comparam o assistente com regis
 
 ## Status · Situação
 
-Learning prototype under modernization. Installation was checked on Windows with Python 3.12 and 3.13; Python 3.11, Linux and macOS have not been checked. See the [engineering report](docs/ENGINEERING_FOUNDATION.md) (in Portuguese).
+Learning prototype under modernization. Installation was checked on Windows with Python 3.12 and 3.13; Python 3.11, Linux and macOS have not been checked. See the [case study](docs/CASE_STUDY.md) for the comparison with the original.
 
-Protótipo de aprendizado em modernização. A instalação foi verificada no Windows com Python 3.12 e 3.13; Python 3.11, Linux e macOS não foram verificados. Veja o [relatório de engenharia](docs/ENGINEERING_FOUNDATION.md).
+Protótipo de aprendizado em modernização. A instalação foi verificada no Windows com Python 3.12 e 3.13; Python 3.11, Linux e macOS não foram verificados. Veja no [estudo de caso](docs/CASE_STUDY.md) a comparação com o original.
 
-The original project was developed with learning assistance from ChatGPT.
+The original project was developed with learning assistance from ChatGPT, and the modernization is AI-assisted. See [Use of AI](docs/AI_USAGE.md).
 
-O projeto original foi desenvolvido com auxílio do ChatGPT no aprendizado.
+O projeto original foi desenvolvido com auxílio do ChatGPT no aprendizado, e a modernização é assistida por IA. Veja [Uso de IA](docs/AI_USAGE.md).
