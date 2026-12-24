@@ -117,3 +117,4 @@ Os testes emitem avisos de depreciação vindos do SpeechRecognition, sobre mód
 - **"Okay":** a documentação antiga dizia que encerrava o programa, mas o código nunca fez isso. O README foi corrigido.
 - **Histórico do Git:** os arquivos removidos continuam nos commits antigos. Reescrever o histórico exige decisão do proprietário.
 - **Licença:** o repositório não tem uma; a escolha cabe ao proprietário.
+- **Dependências de voz:** a avaliação para uma prova de conceito está em [VOICE_DEPENDENCIES.md](VOICE_DEPENDENCIES.md).
