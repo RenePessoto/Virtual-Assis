@@ -1,4 +1,4 @@
-from virtual_assis.assistant import main
+from virtual_assis.app import main
 
 if __name__ == '__main__':
     main()

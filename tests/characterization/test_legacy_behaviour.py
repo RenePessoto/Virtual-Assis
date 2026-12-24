@@ -9,7 +9,8 @@ from types import SimpleNamespace
 import pytest
 import speech_recognition as sr
 
-from virtual_assis import assistant, commands, phrases, speech
+from virtual_assis import app
+from virtual_assis.adapters import google_recognizer, pyttsx3_speaker
 
 LEGACY = json.loads(
     (Path(__file__).parent / 'legacy_traces.json').read_text(encoding='utf-8')
@@ -60,6 +61,7 @@ def devices(monkeypatch):
                 assert duration == 1
 
             def listen(self, source):
+                assert self.pause_threshold == 1.0
                 try:
                     return next(queue)
                 except StopIteration:
@@ -67,7 +69,6 @@ def devices(monkeypatch):
 
             def recognize_google(self, audio, language):
                 assert language == 'en-US'
-                assert self.pause_threshold == 1.0
                 if audio == '!unknown':
                     raise sr.UnknownValueError
                 if audio == '!request':
@@ -94,22 +95,21 @@ def devices(monkeypatch):
                 return cls(2023, 2, 13, hour, 30, 5)
 
         monkeypatch.setenv('ASSIS_USER_NAME', 'Test User')
-        monkeypatch.setattr(speech.sr, 'Microphone', Microphone)
-        monkeypatch.setattr(speech.sr, 'Recognizer', Recognizer)
-        monkeypatch.setattr(speech.pyttsx3, 'init', Engine)
-        monkeypatch.setattr(phrases, 'datetime', Clock)
-        for opener in ('open', 'open_new_tab'):
-            monkeypatch.setattr(
-                commands.webbrowser, opener, lambda url: events.append(['browse', url])
-            )
+        monkeypatch.setattr(google_recognizer.sr, 'Microphone', Microphone)
+        monkeypatch.setattr(google_recognizer.sr, 'Recognizer', Recognizer)
+        monkeypatch.setattr(pyttsx3_speaker.pyttsx3, 'init', Engine)
+        monkeypatch.setattr(app, 'datetime', Clock)
+        monkeypatch.setattr(
+            app.webbrowser,
+            'open_new_tab',
+            lambda url: events.append(['browse', url]),
+        )
         random.seed(7)
         try:
-            assistant.main()
+            app.main()
         except EndOfScriptError:
             return events, 'running'
-        except SystemExit:
-            return events, 'exited'
-        raise AssertionError('the assistant returned without being told to stop')
+        return events, 'exited'
 
     return play
 

@@ -1,7 +1,9 @@
 """What the assistant says."""
 
-import random
+from collections.abc import Callable, Sequence
 from datetime import datetime
+
+Choose = Callable[[Sequence[str]], str]
 
 MORNING = (
     'GOOD MORNING!!!!!',
@@ -50,30 +52,24 @@ FAREWELLS = (
 )
 
 
-def current_time():
-    """Return the current date and time as a sentence."""
-    return datetime.now().strftime('Today is: %A, %d %B %Y exactly at %H:%M:%S')
+def current_time(now: datetime) -> str:
+    """Return the date and time as a sentence."""
+    return now.strftime('Today is: %A, %d %B %Y exactly at %H:%M:%S')
 
 
-def greeting():
+def greeting(now: datetime, choose: Choose) -> str:
     """Return a greeting for the time of day."""
-    hour = datetime.now().hour
-    if hour < 12:
-        return random.choice(MORNING)
+    if now.hour < 12:
+        return choose(MORNING)
     # Noon itself falls through to the night greetings, as in the original prototype.
-    if 12 < hour < 18:
-        return random.choice(AFTERNOON)
-    return random.choice(NIGHT)
+    if 12 < now.hour < 18:
+        return choose(AFTERNOON)
+    return choose(NIGHT)
 
 
-def welcome(user_name):
+def welcome(user_name: str, now: datetime, choose: Choose) -> str:
     """Return the full welcome message."""
-    addressee = random.choice((*TITLES, user_name))
-    opening = random.choice(OPENINGS)
-    wish = random.choice(WISHES)
-    return f'\n{greeting()}\n{opening} {addressee}, {wish}!\n'
-
-
-def farewell():
-    """Return a goodbye message."""
-    return random.choice(FAREWELLS)
+    addressee = choose((*TITLES, user_name))
+    opening = choose(OPENINGS)
+    wish = choose(WISHES)
+    return f'\n{greeting(now, choose)}\n{opening} {addressee}, {wish}!\n'

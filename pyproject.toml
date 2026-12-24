@@ -11,7 +11,7 @@ dependencies = [
 ]
 
 [project.scripts]
-virtual-assis = "virtual_assis.assistant:main"
+virtual-assis = "virtual_assis.app:main"
 
 [tool.poetry]
 packages = [{ include = "virtual_assis", from = "src" }]
