@@ -1,22 +1,43 @@
-[tool.poetry]
-name = "vap-virtual-assistant-in-python"
+[project]
+name = "virtual-assis"
 version = "0.1.0"
-description = "a small aplication to make things easier by voice command"
-authors = ["RenePessoto <rene.pessoto@gmail.com>"]
+description = "Experimental voice assistant: opens sites and tells the time by voice command."
+authors = [{ name = "Rene Pessoto" }]
 readme = "README.md"
-packages = [{include = "vap_virtual_assistant_in_python"}]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "pyttsx3 (>=2.99,<3.0)",
+    "SpeechRecognition[audio] (>=3.18,<4.0)",
+]
 
-[tool.poetry.dependencies]
-python = "^3.11"
-pyttsx3 = "^2.90"
-gTTS = "^2.3.1"
-SpeechRecognition = "^3.9.0"
-bs4 = "^0.0.1"
+[project.scripts]
+virtual-assis = "virtual_assis.assistant:main"
+
+[tool.poetry]
+packages = [{ include = "virtual_assis", from = "src" }]
 
 [tool.poetry.group.dev.dependencies]
-blue = "^0.9.1"
-isort = "^5.12.0"
+pytest = "^9.2"
+ruff = "^0.17.8"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+src = ["src"]
+extend-exclude = ["tests/characterization/record_legacy.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "S"]
+ignore = ["S311"] # random only picks greetings
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.ruff.format]
+quote-style = "single"
 
 [build-system]
-requires = ["poetry-core"]
+requires = ["poetry-core>=2.0,<3.0"]
 build-backend = "poetry.core.masonry.api"
