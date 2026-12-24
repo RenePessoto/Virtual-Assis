@@ -2,6 +2,7 @@
 
 import tomllib
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 from packaging.version import Version
@@ -63,6 +64,20 @@ def test_missing_model_is_explained(monkeypatch, capsys):
     output = capsys.readouterr()
     assert 'speech model' in output.out
     assert 'Traceback' not in output.err
+
+
+def test_failure_without_a_keyboard_ends_without_a_traceback(start, monkeypatch):
+    def no_keyboard(prompt):
+        raise EOFError
+
+    monkeypatch.setattr(app.sys, 'frozen', True, raising=False)
+    monkeypatch.setattr(app.sys, 'stdin', SimpleNamespace(isatty=lambda: True))
+    monkeypatch.setattr('builtins.input', no_keyboard)
+
+    code, output = start(failing(MicrophoneUnavailableError('no device')))
+
+    assert code == 1
+    assert 'No microphone is available' in output.out
 
 
 def test_ctrl_c_stops_without_a_traceback(start):

@@ -15,7 +15,7 @@ Para o VOX 0.1.0-alpha.2. Leva cerca de dez minutos e exige microfone e alto-fal
 1. Keep the whole folder together; `VOX.exe` needs `_internal` and `models`. · Mantenha a pasta inteira; `VOX.exe` precisa de `_internal` e `models`.
 2. Open a terminal inside the folder. · Abra um terminal dentro da pasta.
 3. Run `.\VOX.exe --check`. The four lines must say `ok`. · Execute `.\VOX.exe --check`. As quatro linhas devem dizer `ok`.
-4. Run `.\VOX.exe --test-voice`. **You must hear one sentence in Portuguese and one in English.** If the screen says `spoken` and you hear nothing, stop here and check which sound output Windows is using. · Execute `.\VOX.exe --test-voice`. **Você deve ouvir uma frase em português e outra em inglês.** Se a tela disser `spoken` e você não ouvir nada, pare aqui e confira qual saída de som o Windows está usando.
+4. Run `.\VOX.exe --test-voice`. **You must hear one sentence in Portuguese and one in English.** If the screen says `spoken` and you hear nothing, stop here and check whether Windows is muted, the volume and which sound output is in use. VOX cannot tell that the sound is muted. · Execute `.\VOX.exe --test-voice`. **Você deve ouvir uma frase em português e outra em inglês.** Se a tela disser `spoken` e você não ouvir nada, pare aqui e confira se o Windows está mudo, o volume e qual saída de som está em uso. O VOX não percebe que o som está mudo.
 
 - - -
 

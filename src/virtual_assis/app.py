@@ -1,6 +1,7 @@
 """Choose the adapters and start VOX."""
 
 import argparse
+import contextlib
 import os
 import sys
 import traceback
@@ -128,4 +129,5 @@ def _test_voice() -> int:
 def _wait_before_closing() -> None:
     """Keep the message readable when the executable was opened with a double click."""
     if getattr(sys, 'frozen', False) and sys.stdin.isatty():
-        input('Press Enter to close.')
+        with contextlib.suppress(EOFError):
+            input('Press Enter to close.')
