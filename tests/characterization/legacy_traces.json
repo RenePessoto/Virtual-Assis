@@ -1,0 +1,478 @@
+{
+  "time": {
+    "phrases": [
+      "what time is it"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Today is: Monday, 13 February 2023 exactly at 09:30:05"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: what time is it\nSay something...\n",
+    "end": "running"
+  },
+  "hour": {
+    "phrases": [
+      "which hour"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Today is: Monday, 13 February 2023 exactly at 09:30:05"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: which hour\nSay something...\n",
+    "end": "running"
+  },
+  "today": {
+    "phrases": [
+      "what day is today"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Today is: Monday, 13 February 2023 exactly at 09:30:05"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: what day is today\nSay something...\n",
+    "end": "running"
+  },
+  "exit": {
+    "phrases": [
+      "exit"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "wish something else?"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: exit\nwish something else?\nfinalizing...\n",
+    "end": "exited"
+  },
+  "quit": {
+    "phrases": [
+      "please quit"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "wish something else?"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: please quit\nwish something else?\nfinalizing...\n",
+    "end": "exited"
+  },
+  "wake_lower": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "wake_upper": {
+    "phrases": [
+      "Assis"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: Assis\nKeyword \"Assis\" recognized, triggering assistant...\n\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: Assis\nSay something...\n",
+    "end": "running"
+  },
+  "stop": {
+    "phrases": [
+      "Stop"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nTest User said: Stop\n",
+    "end": "exited"
+  },
+  "google": {
+    "phrases": [
+      "open Google"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Opening Google for you."
+      ],
+      [
+        "browse",
+        "https://www.google.com"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open Google\nSuccessfully recognized user command: open Google\nSay something...\n",
+    "end": "running"
+  },
+  "wikipedia": {
+    "phrases": [
+      "open Wikipedia"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "The Wikipedia is open."
+      ],
+      [
+        "browse",
+        "https://en.wikipedia.org/wiki/"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open Wikipedia\nSuccessfully recognized user command: open Wikipedia\nSay something...\n",
+    "end": "running"
+  },
+  "youtube": {
+    "phrases": [
+      "open YouTube"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Here is your YouTube."
+      ],
+      [
+        "browse",
+        "https://www.youtube.com"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open YouTube\nSuccessfully recognized user command: open YouTube\nSay something...\n",
+    "end": "running"
+  },
+  "chat_gpt": {
+    "phrases": [
+      "open chat GPT"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "browse",
+        "https://chat.openai.com/chat"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open chat GPT\nSuccessfully recognized user command: open chat GPT\nSay something...\n",
+    "end": "running"
+  },
+  "search": {
+    "phrases": [
+      "open python tutorials"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Searching for  python tutorials."
+      ],
+      [
+        "browse",
+        "https://www.google.com/search?q= python tutorials"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open python tutorials\nSuccessfully recognized user command: open python tutorials\nSay something...\n",
+    "end": "running"
+  },
+  "open_capitalised": {
+    "phrases": [
+      "Open Google"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nTest User said: Open Google\nSuccessfully recognized user command: Open Google\nSay something...\n",
+    "end": "running"
+  },
+  "unknown_command": {
+    "phrases": [
+      "hello there"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nTest User said: hello there\nSuccessfully recognized user command: hello there\nSay something...\n",
+    "end": "running"
+  },
+  "okay": {
+    "phrases": [
+      "okay"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nTest User said: okay\nSuccessfully recognized user command: okay\nSay something...\n",
+    "end": "running"
+  },
+  "wake_and_open": {
+    "phrases": [
+      "Assis open Google"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Opening Google for you."
+      ],
+      [
+        "browse",
+        "https://www.google.com"
+      ],
+      [
+        "say",
+        "\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: Assis open Google\nKeyword \"Assis\" recognized, triggering assistant...\n\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: Assis open Google\nSay something...\n",
+    "end": "running"
+  },
+  "stop_and_time": {
+    "phrases": [
+      "Stop the time"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Today is: Monday, 13 February 2023 exactly at 09:30:05"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: Stop the time\nSay something...\n",
+    "end": "running"
+  },
+  "substring_time": {
+    "phrases": [
+      "sometimes"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Today is: Monday, 13 February 2023 exactly at 09:30:05"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: sometimes\nSay something...\n",
+    "end": "running"
+  },
+  "open_twice": {
+    "phrases": [
+      "open google open youtube"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Opening Google for you."
+      ],
+      [
+        "browse",
+        "https://www.google.com"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open google open youtube\nSuccessfully recognized user command: open google open youtube\nSay something...\n",
+    "end": "running"
+  },
+  "unintelligible": {
+    "phrases": [
+      "!unknown"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nDon't get it!Say again, please\nError: UnknownValueError\nSay something...\n",
+    "end": "running"
+  },
+  "service_down": {
+    "phrases": [
+      "!request"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\ncould not request results\nError: RequestError\nSay something...\n",
+    "end": "running"
+  },
+  "search_reserved": {
+    "phrases": [
+      "open cats & dogs #1"
+    ],
+    "hour": 9,
+    "events": [
+      [
+        "say",
+        "Searching for  cats & dogs #1."
+      ],
+      [
+        "browse",
+        "https://www.google.com/search?q= cats & dogs #1"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: open cats & dogs #1\nSuccessfully recognized user command: open cats & dogs #1\nSay something...\n",
+    "end": "running"
+  },
+  "says_error": {
+    "phrases": [
+      "Error"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nTest User said: Error\nError\nSay something...\n",
+    "end": "running"
+  },
+  "says_none": {
+    "phrases": [
+      "None"
+    ],
+    "hour": 9,
+    "events": [],
+    "stdout": "Say something...\nTest User said: None\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_00": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 0,
+    "events": [
+      [
+        "say",
+        "\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_11": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 11,
+    "events": [
+      [
+        "say",
+        "\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nDAY OFF?\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_12": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 12,
+    "events": [
+      [
+        "say",
+        "\nGOOD NIGHT.\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nGOOD NIGHT.\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_13": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 13,
+    "events": [
+      [
+        "say",
+        "\nGOOD AFTERNOON\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nGOOD AFTERNOON\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_17": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 17,
+    "events": [
+      [
+        "say",
+        "\nGOOD AFTERNOON\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nGOOD AFTERNOON\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_18": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 18,
+    "events": [
+      [
+        "say",
+        "\nGOOD NIGHT.\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nGOOD NIGHT.\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "greeting_at_23": {
+    "phrases": [
+      "assis"
+    ],
+    "hour": 23,
+    "events": [
+      [
+        "say",
+        "\nGOOD NIGHT.\nWhats up!  Creator, Hope you're doing good!\n"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: assis\n\nGOOD NIGHT.\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\n",
+    "end": "running"
+  },
+  "session": {
+    "phrases": [
+      "hello",
+      "assis",
+      "open google",
+      "!unknown",
+      "what time is it",
+      "quit",
+      "never heard"
+    ],
+    "hour": 15,
+    "events": [
+      [
+        "say",
+        "\nGOOD AFTERNOON\nWhats up!  Creator, Hope you're doing good!\n"
+      ],
+      [
+        "say",
+        "Opening Google for you."
+      ],
+      [
+        "browse",
+        "https://www.google.com"
+      ],
+      [
+        "say",
+        "Today is: Monday, 13 February 2023 exactly at 15:30:05"
+      ],
+      [
+        "say",
+        "OK dok"
+      ]
+    ],
+    "stdout": "Say something...\nTest User said: hello\nSuccessfully recognized user command: hello\nSay something...\nTest User said: assis\n\nGOOD AFTERNOON\nWhats up!  Creator, Hope you're doing good!\n\nSuccessfully recognized user command: assis\nSay something...\nTest User said: open google\nSuccessfully recognized user command: open google\nSay something...\nDon't get it!Say again, please\nError: UnknownValueError\nSay something...\nTest User said: what time is it\nSay something...\nTest User said: quit\nOK dok\nfinalizing...\n",
+    "end": "exited"
+  }
+}
