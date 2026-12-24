@@ -4,7 +4,14 @@ from collections.abc import Callable
 
 import speech_recognition as sr
 
-from virtual_assis.core.ports import NotUnderstoodError, RecognitionUnavailableError
+from virtual_assis.core.ports import (
+    MicrophoneUnavailableError,
+    NotUnderstoodError,
+    RecognitionUnavailableError,
+)
+
+# The library default is plain HTTP, which would expose the audio on the network.
+ENDPOINT = 'https://www.google.com/speech-api/v2/recognize'
 
 
 class GoogleRecognizer:
@@ -16,15 +23,25 @@ class GoogleRecognizer:
     def listen(self, on_ready: Callable[[], None]) -> str:
         recognizer = sr.Recognizer()
         recognizer.pause_threshold = 1.0
-        with sr.Microphone() as source:
-            recognizer.adjust_for_ambient_noise(source, duration=1)
-            on_ready()
-            audio = recognizer.listen(source)
+        try:
+            with sr.Microphone() as source:
+                recognizer.adjust_for_ambient_noise(source, duration=1)
+                on_ready()
+                audio = recognizer.listen(source)
+        except OSError as error:
+            raise MicrophoneUnavailableError(error) from error
+        except (AssertionError, AttributeError) as error:
+            # The library hides the reason when the device exists but does not open.
+            raise MicrophoneUnavailableError(
+                'it could not be opened. Check the connection and the privacy settings.'
+            ) from error
         return self.transcribe(audio)
 
     def transcribe(self, audio: sr.AudioData) -> str:
         try:
-            return sr.Recognizer().recognize_google(audio, language=self._language)
+            return sr.Recognizer().recognize_google(
+                audio, language=self._language, endpoint=ENDPOINT
+            )
         except sr.UnknownValueError as error:
             raise NotUnderstoodError from error
         except sr.RequestError as error:

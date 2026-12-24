@@ -31,7 +31,7 @@ CHANGED_OUTPUT = {
 }
 
 
-class EndOfScriptError(Exception):
+class EndOfScriptError(BaseException):
     """No phrases left: the assistant would keep listening."""
 
 
@@ -67,7 +67,7 @@ def devices(monkeypatch):
                 except StopIteration:
                     raise EndOfScriptError from None
 
-            def recognize_google(self, audio, language):
+            def recognize_google(self, audio, language, endpoint):
                 assert language == 'en-US'
                 if audio == '!unknown':
                     raise sr.UnknownValueError
@@ -94,6 +94,7 @@ def devices(monkeypatch):
             def now(cls):
                 return cls(2023, 2, 13, hour, 30, 5)
 
+        monkeypatch.setattr(app.sys, 'argv', ['VOX.exe'])
         monkeypatch.setenv('ASSIS_USER_NAME', 'Test User')
         monkeypatch.setattr(google_recognizer.sr, 'Microphone', Microphone)
         monkeypatch.setattr(google_recognizer.sr, 'Recognizer', Recognizer)
@@ -106,7 +107,7 @@ def devices(monkeypatch):
         )
         random.seed(7)
         try:
-            app.main()
+            assert app.main() == 0
         except EndOfScriptError:
             return events, 'running'
         return events, 'exited'
@@ -118,4 +119,8 @@ def devices(monkeypatch):
 def test_matches_prototype(name, devices, capsys):
     events, end = devices(LEGACY[name]['phrases'], LEGACY[name]['hour'])
 
-    assert (events, capsys.readouterr().out, end) == expected(name)
+    # The introduction, with the privacy notice, did not exist in the prototype.
+    stdout = capsys.readouterr().out
+    assert stdout.startswith(f'{app.INTRODUCTION}\n')
+    stdout = stdout.removeprefix(f'{app.INTRODUCTION}\n')
+    assert (events, stdout, end) == expected(name)

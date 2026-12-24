@@ -12,11 +12,16 @@ class RecognitionUnavailableError(Exception):
     """The recognizer could not be reached."""
 
 
+class MicrophoneUnavailableError(Exception):
+    """There is no microphone, or it could not be opened."""
+
+
 class SpeechRecognizer(Protocol):
     def listen(self, on_ready: Callable[[], None]) -> str:
         """Return the next phrase, calling ``on_ready`` when the user may speak.
 
-        Raises ``NotUnderstoodError`` or ``RecognitionUnavailableError``.
+        Raises ``NotUnderstoodError``, ``RecognitionUnavailableError`` or
+        ``MicrophoneUnavailableError``.
         """
 
 

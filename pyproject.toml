@@ -1,6 +1,6 @@
 [project]
 name = "virtual-assis"
-version = "0.1.0"
+version = "0.1.0a1"
 description = "Experimental voice assistant: opens sites and tells the time by voice command."
 authors = [{ name = "Rene Pessoto" }]
 readme = "README.md"
@@ -19,6 +19,7 @@ packages = [{ include = "virtual_assis", from = "src" }]
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2"
 ruff = "^0.17.8"
+pyinstaller = "^6.22.3"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
