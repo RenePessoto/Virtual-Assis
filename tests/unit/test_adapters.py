@@ -4,14 +4,19 @@ import io
 import json
 import logging
 import wave
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
 import speech_recognition as sr
 
-from virtual_assis.adapters import pyttsx3_speaker
+from virtual_assis.adapters import parakeet_recognizer, pyttsx3_speaker
 from virtual_assis.adapters.json_logging import configure_logging
 from virtual_assis.adapters.microphone import MicrophoneListener
+from virtual_assis.adapters.parakeet_recognizer import (
+    ModelMissingError,
+    ParakeetRecognizer,
+)
 from virtual_assis.adapters.pyttsx3_speaker import Pyttsx3Speaker
 from virtual_assis.adapters.text import TextListener, VoiceOffSpeaker
 from virtual_assis.adapters.wav_files import WavListener
@@ -129,6 +134,39 @@ def test_blocked_microphone(monkeypatch):
 
     with pytest.raises(MicrophoneUnavailableError, match='privacy settings'):
         MicrophoneListener(lambda samples: '').listen(nothing)
+
+
+# Offline model. The real one is too large for these tests.
+
+
+def test_model_opens_from_a_folder_with_accents(tmp_path, monkeypatch):
+    folder = tmp_path / 'Área de Trabalho'
+    folder.mkdir()
+    for name in parakeet_recognizer.MODEL_FILES:
+        (folder / name).touch()
+    loaded = {}
+
+    def load(**options):
+        names = ('encoder', 'decoder', 'joiner', 'tokens', 'bpe_vocab')
+        loaded.update({name: options[name] for name in names})
+        loaded['all exist'] = all(Path(options[name]).is_file() for name in names)
+
+    monkeypatch.setattr(
+        parakeet_recognizer.sherpa_onnx.OfflineRecognizer, 'from_transducer', load
+    )
+    before = Path.cwd()
+
+    ParakeetRecognizer(folder)
+
+    # The library stops the whole program if the path itself has an accent.
+    assert loaded.pop('all exist')
+    assert all(path.isascii() for path in loaded.values())
+    assert Path.cwd() == before
+
+
+def test_missing_model_files_are_named(tmp_path):
+    with pytest.raises(ModelMissingError, match='bpe.vocab'):
+        ParakeetRecognizer(tmp_path)
 
 
 # Text and files, used to try VOX without a microphone.

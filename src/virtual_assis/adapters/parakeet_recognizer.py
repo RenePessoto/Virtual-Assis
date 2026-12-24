@@ -1,5 +1,6 @@
 """Offline speech recognition with Sherpa-ONNX and the Parakeet TDT v3 model."""
 
+import contextlib
 from pathlib import Path
 
 import numpy as np
@@ -29,21 +30,22 @@ class ParakeetRecognizer:
         missing = [name for name in MODEL_FILES if not (folder / name).is_file()]
         if missing:
             raise ModelMissingError(f'{folder}: {", ".join(missing)}')
-        encoder, decoder, joiner, tokens, vocabulary = (
-            str(folder / name) for name in MODEL_FILES
-        )
-        self._recognizer = sherpa_onnx.OfflineRecognizer.from_transducer(
-            encoder=encoder,
-            decoder=decoder,
-            joiner=joiner,
-            tokens=tokens,
-            bpe_vocab=vocabulary,
-            modeling_unit='bpe',
-            model_type='nemo_transducer',
-            decoding_method='modified_beam_search',
-            hotwords_score=WAKE_WORD_BOOST,
-            num_threads=4,
-        )
+        encoder, decoder, joiner, tokens, vocabulary = MODEL_FILES
+        # Sherpa-ONNX cannot open the vocabulary, and ends the program, when its path
+        # has accents. Names relative to the folder avoid the problem.
+        with contextlib.chdir(folder):
+            self._recognizer = sherpa_onnx.OfflineRecognizer.from_transducer(
+                encoder=encoder,
+                decoder=decoder,
+                joiner=joiner,
+                tokens=tokens,
+                bpe_vocab=vocabulary,
+                modeling_unit='bpe',
+                model_type='nemo_transducer',
+                decoding_method='modified_beam_search',
+                hotwords_score=WAKE_WORD_BOOST,
+                num_threads=4,
+            )
 
     def __call__(self, samples: np.ndarray) -> str:
         """Return the words in the audio: mono, 16 kHz, from -1 to 1."""
