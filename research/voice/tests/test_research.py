@@ -21,6 +21,7 @@ from detectors import spaced  # noqa: E402
 from errors import classify  # noqa: E402
 from recognizers import after_wake  # noqa: E402
 from synthesize import VOICES  # noqa: E402
+from vad import join  # noqa: E402
 from virtual_assis.core.intents import Action, Intent  # noqa: E402
 
 
@@ -102,13 +103,30 @@ def test_repeated_detections_count_once():
 def test_experiments_cannot_listen_act_or_send_audio():
     forbidden = (
         r'PyAudio|sounddevice|speech_recognition|webbrowser|requests|urllib|socket'
+        r'|Microphone\b'
     )
     for path in HERE.glob('*.py'):
         text = path.read_text(encoding='utf-8')
         if path.name == 'fetch.py':  # downloads the public files, and nothing else
             text = text.replace('import urllib.request', '')
             text = text.replace('urllib.request.urlretrieve(', '')
+        if path.name == 'vad.py':  # the way alpha.2 cuts phrases, fed from memory
+            text = text.replace('import speech_recognition as sr', '')
         assert not re.search(forbidden, text), path.name
+
+
+def test_a_phrase_ends_after_the_chosen_silence():
+    second = round(1 / 0.032)
+    chances = [0.0] * second + [0.9] * second + [0.0] * second
+    ((start, end),) = join(chances, threshold=0.5, silence=0.5)
+    assert start == pytest.approx(0.7, abs=0.05)  # a little before the speech
+    assert end == pytest.approx(2.5, abs=0.05)
+    assert join([0.1] * 100, 0.5, 0.5) == []
+
+
+def test_a_phrase_never_exceeds_the_limit():
+    lengths = [end - start for start, end in join([0.9] * 1000, 0.5, 0.5)]
+    assert max(lengths) <= 10.4
 
 
 def test_ctc_grammar_agrees_with_listing_every_path():

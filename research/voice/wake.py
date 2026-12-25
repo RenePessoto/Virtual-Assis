@@ -127,7 +127,7 @@ def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
             ]
             add('real_words', folder, len(hits), len(chosen))
     total_events, total_hours = 0, 0.0
-    for folder in REAL[data]:
+    for folder in REAL.get(data, ()):
         events, seconds = 0, 0.0
         for path in files(folder):
             samples = load(path)
@@ -150,8 +150,8 @@ def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
         total_events,
         0,
         hours=f'{total_hours:.2f}',
-        per_hour=f'{total_events / total_hours:.2f}',
-        per_hour_limit95=f'{rate_limit(total_events, total_hours):.2f}',
+        per_hour=f'{total_events / max(total_hours, 1e-9):.2f}',
+        per_hour_limit95=f'{rate_limit(total_events, max(total_hours, 1e-9)):.2f}',
     )
     counts = {
         kind: sum(d['activated'] for d in detail if d['kind'] == kind)
@@ -160,7 +160,7 @@ def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
     rates = ' '.join(f'{row["part"]} {row["rate"]}' for row in summary[:3])
     print(
         f'{name:26} VOX {rates}, {counts},',
-        f'{total_events / total_hours:.2f} false/h in {total_hours:.1f} h',
+        f'{total_events / max(total_hours, 1e-9):.2f} false/h in {total_hours:.1f} h',
         flush=True,
     )
     return detail, summary

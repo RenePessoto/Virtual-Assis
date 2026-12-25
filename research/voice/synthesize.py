@@ -1,6 +1,9 @@
 """Generate the synthetic recordings of one set, from data/phrases.csv.
 
-Usage: python synthesize.py tune|validation
+Usage: python synthesize.py tune|validation|fresh
+
+"fresh" says the validation phrases with a third voice generator, for a second unseen
+test.
 
 No recording of a set shares a voice with another set. Every phrase is saved clean and
 in one other condition, chosen in rotation: white noise, babble or echo.
@@ -39,7 +42,14 @@ VOICES = {
         + [('en_US-libritts_r', n) for n in (760, 800, 840, 880)]
         + [('en_GB-vctk', n) for n in (95, 105)],
     },
+    'fresh': {  # Dora, Alex and Santa; four American and four British voices
+        'pt': [('kokoro', n) for n in (42, 43, 44)],
+        'en': [('kokoro', n) for n in (2, 9, 14, 16, 21, 22, 26, 27)],
+    },
 }
+# Kokoro writes some pairs of sounds of espeak-ng with one symbol.
+KOKORO_SYMBOLS = {'eɪ': 'A', 'aɪ': 'I', 'ɔɪ': 'Y', 'aʊ': 'W', 'oʊ': 'O', 'əʊ': 'Q'}
+KOKORO_SYMBOLS |= {'tʃ': 'ʧ', 'dʒ': 'ʤ', 'ɚ': 'əɹ', 'ɝ': 'ɜɹ'}
 CONDITIONS = ('white_10dB', 'babble_10dB', 'echo_15dB')
 
 
@@ -53,6 +63,8 @@ class Voices:
 
         if name == 'supertonic':
             samples, rate = self._supertonic(speaker, text, lang)
+        elif name == 'kokoro':
+            samples, rate = self._kokoro(speaker, text, lang)
         else:
             samples, rate = self._piper(name, speaker, text)
         return trim(soxr.resample(samples, rate, RATE)).astype(np.float32)
@@ -101,6 +113,41 @@ class Voices:
         audio = self._loaded['supertonic'].generate(text, options)
         return np.asarray(audio.samples, np.float32), audio.sample_rate
 
+    def _kokoro(self, speaker, text, lang):
+        """Run the model directly: Sherpa-ONNX skips Portuguese words with it."""
+        import onnxruntime as ort
+        from piper.phonemize_espeak import EspeakPhonemizer
+
+        folder = next(MODELS.glob('kokoro*'))
+        if 'kokoro' not in self._loaded:
+            tokens = {}
+            for line in (folder / 'tokens.txt').read_text(encoding='utf-8').split('\n'):
+                if line:
+                    symbol, number = line.rsplit(' ', 1)
+                    tokens[symbol] = int(number)
+            styles = np.fromfile(folder / 'voices.bin', np.float32)
+            self._loaded['kokoro'] = (
+                ort.InferenceSession(
+                    str(folder / 'model.int8.onnx'), providers=['CPUExecutionProvider']
+                ),
+                tokens,
+                styles.reshape(-1, 510, 256),
+                EspeakPhonemizer(),
+            )
+        session, tokens, styles, phonemizer = self._loaded['kokoro']
+        accent = {'pt': 'pt-br', 'en': 'en-gb-x-rp' if speaker >= 20 else 'en-us'}[lang]
+        said = ''.join(''.join(part) for part in phonemizer.phonemize(accent, text))
+        for old, new in KOKORO_SYMBOLS.items():
+            said = said.replace(old, new)
+        codes = [tokens[symbol] for symbol in said if symbol in tokens]
+        names = [item.name for item in session.get_inputs()]
+        inputs = {
+            names[0]: np.array([[0, *codes, 0]], np.int64),
+            names[1]: styles[speaker, len(codes)][None],
+            names[2]: np.array([1.0], np.float32),
+        }
+        return session.run(None, inputs)[0].ravel(), 24000
+
 
 def babble(rng: np.random.Generator, files: list, seconds: float = 12) -> np.ndarray:
     """Mix five people talking at the same time."""
@@ -117,9 +164,10 @@ def pad(speech: np.ndarray) -> np.ndarray:
 
 
 def main(name: str) -> None:
-    rng = np.random.default_rng({'tune': 1, 'validation': 2}[name])
+    rng = np.random.default_rng({'tune': 1, 'validation': 2, 'fresh': 3}[name])
     # Real people: FLEURS dev for tuning, LibriSpeech and MLS test for validation.
     folders = {'tune': ('fleurs_*_dev',), 'validation': ('ls_test', 'mls_pt_test')}
+    folders['fresh'] = folders['validation']
     files = [
         path
         for folder in folders[name]
@@ -130,8 +178,9 @@ def main(name: str) -> None:
     crowds = [babble(rng, files) for _ in range(8)]
     voices, rows, turn = Voices(), [], 0
     phrases = [row for row in read_csv(HERE / 'data' / 'phrases.csv')]
+    source = 'tune' if name == 'tune' else 'validation'
     for lang, speakers in VOICES[name].items():
-        chosen = [row for row in phrases if (row['set'], row['lang']) == (name, lang)]
+        chosen = [row for row in phrases if (row['set'], row['lang']) == (source, lang)]
         for voice, speaker in speakers:
             for index, phrase in enumerate(chosen):
                 clean = pad(voices.say(voice, speaker, phrase['text'], lang))

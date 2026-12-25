@@ -1,6 +1,6 @@
 """Compare ways of turning a recording into a command, without carrying it out.
 
-Usage: python commands.py tune|validation <pipeline>...
+Usage: python commands.py tune|validation|fresh <pipeline>...
 
 Every pipeline receives the same recordings and returns an action and its argument.
 The expected values come from data/*.csv, written by hand, not from the grammar.
@@ -88,6 +88,39 @@ class ClosedThenFree:
         return Intent(Action.UNKNOWN), heard
 
 
+class Hybrid:
+    """No wake word detector: the closed grammar itself tells VOX from its rivals.
+
+    Phrases that sound more like a rival than like VOX end here. Clear closed commands
+    are answered at once. Only the rest needs Parakeet, and only a search is accepted
+    from it: opening a site or telling the time never depends on free text.
+    """
+
+    def __init__(self) -> None:
+        from ctc_grammar import CtcGrammar
+
+        self._closed, self._free = CtcGrammar(), None
+
+    def __call__(self, samples: np.ndarray) -> tuple[Intent, str]:
+        found = self._closed.read(samples)
+        heard = f'{found.free} [{found.text}]'
+        if found.lead < SETTINGS['hybrid_lead']:
+            return Intent(Action.IGNORE), heard
+        if (
+            found.loss <= SETTINGS['hybrid_loss']
+            and found.margin >= SETTINGS['hybrid_margin']
+        ):
+            return found.intent, heard
+        self._free = self._free or Alpha2()  # loaded only when first needed
+        intent, text = self._free(samples)
+        heard = f'{heard} | {text}'
+        if intent.action is Action.SEARCH:
+            return intent, heard
+        if found.intent.action is Action.WAKE and found.loss <= SETTINGS['alone_loss']:
+            return found.intent, heard
+        return Intent(Action.UNKNOWN), heard
+
+
 # Commands said to be likely, in the two capitalizations the model writes.
 COMMANDS = '/'.join(
     form
@@ -103,6 +136,7 @@ PIPELINES = {
     'wake+parakeet-cut': lambda: WakeThen(ParakeetCut(0)),
     'wake+parakeet-retry': lambda: WakeThen(ParakeetRetry()),
     'closed-ctc+parakeet': ClosedThenFree,
+    'hybrid': Hybrid,
     'wake+vosk-grammar': lambda: WakeThen(VoskGrammar()),
     'wake+whisper-grammar': lambda: WakeThen(
         WhisperGrammar(SETTINGS['whisper_margin'])

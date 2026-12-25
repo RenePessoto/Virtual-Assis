@@ -1,1 +1,1 @@
-{"wake_threshold": 0.5, "whisper_margin": 6.0, "closed_wake": 0.1, "closed_loss": 1.3, "closed_margin": 5, "closed_lead": -8, "alone_loss": 3.0}
+{"wake_threshold": 0.5, "whisper_margin": 6.0, "closed_wake": 0.1, "closed_loss": 1.3, "closed_margin": 5, "closed_lead": -8, "alone_loss": 3.0, "hybrid_loss": 1.3, "hybrid_lead": -6, "hybrid_margin": 2}

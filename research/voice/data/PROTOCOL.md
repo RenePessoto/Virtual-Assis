@@ -36,3 +36,32 @@ the validation.
 **Note added after the validation.** The text above was not changed. One statement was
 wrong: most validation sentences are new, not repeated. Of its 71 sentences, 20 are also
 in the tuning set and 51 are not.
+
+---
+
+# Second round: open source research
+
+Written on 25 December 2026, before anything was run on the new set.
+
+**New set, "fresh":** the 71 validation phrases said by a third voice generator, Kokoro
+82M 1.0, with 3 Brazilian and 8 English voices: 792 recordings. No earlier step used
+these voices. The sentences are not new, and Portuguese has only 3 voices.
+
+**One single run of:**
+
+- pipelines `alpha2` (reference), `closed-ctc+parakeet` (best of the first round) and
+  `hybrid` (new: closed grammar first, Parakeet only for searches, no wake word detector);
+- delimiters `volume` (as in alpha.2) and `silero-500`, and `silero-500+hybrid`;
+- detectors `trained@0.5` and `kws-zh-en@0.05`.
+
+`hybrid` is also run over the 6.7 hours of real speech of the first validation. Its
+settings were chosen without looking at that speech.
+
+**How `hybrid` was set, on the tuning set:** the most correct commands among the rules
+with no more undue actions than alpha.2 (27 there). Silero waits 0.5 s of silence: it was
+the shortest wait that cut no phrase.
+
+**`enroll.py`** is an exploration, with voices already used in the first validation. It
+approves nothing.
+
+Targets and rules are those of the first round.
