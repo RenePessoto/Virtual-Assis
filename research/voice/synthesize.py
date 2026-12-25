@@ -10,6 +10,7 @@ import re
 import sys
 
 import numpy as np
+
 from common import (
     AUDIO,
     HERE,

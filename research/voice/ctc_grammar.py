@@ -14,6 +14,7 @@ is than the free reading, and ``lead`` how much better "vox" is than its rivals.
 from dataclasses import dataclass
 
 import numpy as np
+
 from common import MODELS
 from recognizers import CLOSED
 from virtual_assis.core.intents import Action, Intent, understand

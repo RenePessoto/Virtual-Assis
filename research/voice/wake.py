@@ -10,6 +10,7 @@ no microphone is opened and no command is carried out.
 import sys
 
 import numpy as np
+
 from common import (
     AUDIO,
     HERE,

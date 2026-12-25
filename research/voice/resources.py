@@ -20,6 +20,7 @@ import time
 
 import numpy as np
 import psutil
+
 from common import AUDIO, HERE, RATE, RESULTS, load, read_csv, write_csv
 
 SETTLE = 15  # loading leaves a few seconds of processor work behind; not counted

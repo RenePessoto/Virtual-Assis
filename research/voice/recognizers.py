@@ -5,6 +5,7 @@ import re
 from typing import Protocol
 
 import numpy as np
+
 from common import MODELS, RATE
 from virtual_assis.core.intents import Action, Intent, understand
 

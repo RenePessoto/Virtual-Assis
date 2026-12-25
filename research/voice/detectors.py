@@ -4,6 +4,7 @@
 """
 
 import numpy as np
+
 from common import LOCAL, MODELS, RATE
 
 PAUSE = 1.5  # seconds without a new detection after each one

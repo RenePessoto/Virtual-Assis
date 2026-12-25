@@ -7,6 +7,7 @@ LICENSES.md about the status of these two files.
 
 import numpy as np
 import onnxruntime as ort
+
 from common import MODELS
 
 FRAME = 1280  # 80 ms: one new embedding

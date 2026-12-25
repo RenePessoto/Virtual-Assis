@@ -13,6 +13,7 @@ import sys
 from collections.abc import Iterator
 
 import numpy as np
+
 from commands import PIPELINES
 from common import RATE, RESULTS, load, rate_limit, write_csv
 from virtual_assis.core.intents import Action, Intent
