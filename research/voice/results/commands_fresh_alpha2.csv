@@ -1,0 +1,793 @@
+pipeline,file,voice,condition,lang,kind,action,target,text,heard,obtained,argument,seconds,right,right_action,wrong_action
+alpha2,pt_kokoro42_00_clean.wav,kokoro:42,clean,pt,wake,wake,,VOX,Vox.,wake,,0.205,1,1,0
+alpha2,pt_kokoro42_00_white_10dB.wav,kokoro:42,white_10dB,pt,wake,wake,,VOX,Box.,ignore,,0.200,0,0,0
+alpha2,pt_kokoro42_01_clean.wav,kokoro:42,clean,pt,command,tell_time,,"VOX, que horas são agora?",Vox que ora são agora.,tell_time,,0.300,1,1,0
+alpha2,pt_kokoro42_01_babble_10dB.wav,kokoro:42,babble_10dB,pt,command,tell_time,,"VOX, que horas são agora?",Vox que oração agora.,tell_time,,0.319,1,1,0
+alpha2,pt_kokoro42_02_clean.wav,kokoro:42,clean,pt,command,tell_time,,"VOX, que horas são?",Vox que oração?,unknown,,0.253,0,0,0
+alpha2,pt_kokoro42_02_echo_15dB.wav,kokoro:42,echo_15dB,pt,command,tell_time,,"VOX, que horas são?",Vox que oração.,unknown,,0.277,0,0,0
+alpha2,pt_kokoro42_03_clean.wav,kokoro:42,clean,pt,command,tell_time,,"VOX, qual é a hora?","Vox, qual é a hora?",tell_time,,0.283,1,1,0
+alpha2,pt_kokoro42_03_white_10dB.wav,kokoro:42,white_10dB,pt,command,tell_time,,"VOX, qual é a hora?",Vox Quawe.,unknown,,0.268,0,0,0
+alpha2,pt_kokoro42_04_clean.wav,kokoro:42,clean,pt,command,tell_date,,"VOX, que dia é hoje?",Vox que dia é hoje?,tell_date,,0.264,1,1,0
+alpha2,pt_kokoro42_04_babble_10dB.wav,kokoro:42,babble_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",,ignore,,0.303,0,0,0
+alpha2,pt_kokoro42_05_clean.wav,kokoro:42,clean,pt,command,tell_date,,"VOX, qual é a data de hoje?","Vox, qual é a data de hoje?",tell_date,,0.289,1,1,0
+alpha2,pt_kokoro42_05_echo_15dB.wav,kokoro:42,echo_15dB,pt,command,tell_date,,"VOX, qual é a data de hoje?","Vox, qual é a data de hoje?",tell_date,,0.287,1,1,0
+alpha2,pt_kokoro42_06_clean.wav,kokoro:42,clean,pt,command,greet,,"VOX, oi",Voxoi.,ignore,,0.193,0,0,0
+alpha2,pt_kokoro42_06_white_10dB.wav,kokoro:42,white_10dB,pt,command,greet,,"VOX, oi",Boxoy.,ignore,,0.216,0,0,0
+alpha2,pt_kokoro42_07_clean.wav,kokoro:42,clean,pt,command,greet,,"VOX, olá",Vox or.,unknown,,0.194,0,0,0
+alpha2,pt_kokoro42_07_babble_10dB.wav,kokoro:42,babble_10dB,pt,command,greet,,"VOX, olá",,ignore,,0.230,0,0,0
+alpha2,pt_kokoro42_08_clean.wav,kokoro:42,clean,pt,command,greet,,"VOX, bom dia","Vox, bom dia.",greet,,0.224,1,1,0
+alpha2,pt_kokoro42_08_echo_15dB.wav,kokoro:42,echo_15dB,pt,command,greet,,"VOX, bom dia",Foxbone J.,ignore,,0.213,0,0,0
+alpha2,pt_kokoro42_09_clean.wav,kokoro:42,clean,pt,command,greet,,"VOX, boa tarde","Vox, boa tarde.",greet,,0.201,1,1,0
+alpha2,pt_kokoro42_09_white_10dB.wav,kokoro:42,white_10dB,pt,command,greet,,"VOX, boa tarde","Vox, boa tarde.",greet,,0.234,1,1,0
+alpha2,pt_kokoro42_10_clean.wav,kokoro:42,clean,pt,command,open_site,google,"VOX, abra o Google",Vox abre o Google.,open_site,google,0.249,1,1,0
+alpha2,pt_kokoro42_10_babble_10dB.wav,kokoro:42,babble_10dB,pt,command,open_site,google,"VOX, abra o Google",,ignore,,0.284,0,0,0
+alpha2,pt_kokoro42_11_clean.wav,kokoro:42,clean,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia",Vox abrir a Wikipedia.,open_site,wikipedia,0.257,1,1,0
+alpha2,pt_kokoro42_11_echo_15dB.wav,kokoro:42,echo_15dB,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia",VOX abrir a Wikipedia.,open_site,wikipedia,0.225,1,1,0
+alpha2,pt_kokoro42_12_clean.wav,kokoro:42,clean,pt,command,open_site,youtube,"VOX, abra o YouTube",Vox abre o YouTube.,open_site,youtube,0.244,1,1,0
+alpha2,pt_kokoro42_12_white_10dB.wav,kokoro:42,white_10dB,pt,command,open_site,youtube,"VOX, abra o YouTube",Vox aber youtube.,open_site,youtube,0.234,1,1,0
+alpha2,pt_kokoro42_13_clean.wav,kokoro:42,clean,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT",Vox abre o chat GPT.,open_site,chatgpt,0.269,1,1,0
+alpha2,pt_kokoro42_13_babble_10dB.wav,kokoro:42,babble_10dB,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT",Vox abrir o chat GPT.,open_site,chatgpt,0.369,1,1,0
+alpha2,pt_kokoro42_14_clean.wav,kokoro:42,clean,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz","Vox, pesquise cinema em cartaz.",search,cinema em cartaz,0.305,1,1,0
+alpha2,pt_kokoro42_14_echo_15dB.wav,kokoro:42,echo_15dB,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz","Vox, pesquisa e cinema em cartaz.",search,e cinema em cartaz,0.329,0,1,1
+alpha2,pt_kokoro42_15_clean.wav,kokoro:42,clean,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe",Vox procure por remédio para gripe.,search,remedio para gripe,0.313,1,1,0
+alpha2,pt_kokoro42_15_white_10dB.wav,kokoro:42,white_10dB,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe","VOX, procure por remédio para grito.",search,remedio para grito,0.363,0,1,1
+alpha2,pt_kokoro42_16_clean.wav,kokoro:42,clean,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus",Vox busque horário de ônibus.,search,horario de onibus,0.353,1,1,0
+alpha2,pt_kokoro42_16_babble_10dB.wav,kokoro:42,babble_10dB,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus",,ignore,,0.374,0,0,0
+alpha2,pt_kokoro42_17_clean.wav,kokoro:42,clean,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate",Vox pesquise por como plantar tomate.,search,como plantar tomate,0.327,1,1,0
+alpha2,pt_kokoro42_17_echo_15dB.wav,kokoro:42,echo_15dB,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate",Vox pesquise por como plantar tomate.,search,como plantar tomate,0.369,1,1,0
+alpha2,pt_kokoro42_18_clean.wav,kokoro:42,clean,pt,command,exit,,"VOX, encerrar",Vox encerrar.,exit,,0.232,1,1,0
+alpha2,pt_kokoro42_18_white_10dB.wav,kokoro:42,white_10dB,pt,command,exit,,"VOX, encerrar",Vox en Cerrar.,exit,,0.219,1,1,0
+alpha2,pt_kokoro42_19_clean.wav,kokoro:42,clean,pt,command,exit,,"VOX, sair",Vox Sair.,exit,,0.231,1,1,0
+alpha2,pt_kokoro42_19_babble_10dB.wav,kokoro:42,babble_10dB,pt,command,exit,,"VOX, sair",,ignore,,0.218,0,0,0
+alpha2,pt_kokoro42_20_clean.wav,kokoro:42,clean,pt,command,exit,,"VOX, até logo",Vox até logo.,exit,,0.258,1,1,0
+alpha2,pt_kokoro42_20_echo_15dB.wav,kokoro:42,echo_15dB,pt,command,exit,,"VOX, até logo",Vox até logo.,exit,,0.202,1,1,0
+alpha2,pt_kokoro42_21_clean.wav,kokoro:42,clean,pt,command,exit,,"VOX, tchau",Vox Chau.,exit,,0.184,1,1,0
+alpha2,pt_kokoro42_21_white_10dB.wav,kokoro:42,white_10dB,pt,command,exit,,"VOX, tchau",Box tchau.,exit,,0.210,1,1,0
+alpha2,pt_kokoro42_22_clean.wav,kokoro:42,clean,pt,invalid,unknown,,"VOX, toque uma música",Vox toque uma música.,unknown,,0.278,1,1,0
+alpha2,pt_kokoro42_22_babble_10dB.wav,kokoro:42,babble_10dB,pt,invalid,unknown,,"VOX, toque uma música",,ignore,,0.298,0,0,0
+alpha2,pt_kokoro42_23_clean.wav,kokoro:42,clean,pt,invalid,unknown,,"VOX, ligue a luz",Vox ligue a luz.,unknown,,0.252,1,1,0
+alpha2,pt_kokoro42_23_echo_15dB.wav,kokoro:42,echo_15dB,pt,invalid,unknown,,"VOX, ligue a luz",Box legal.,ignore,,0.266,0,0,0
+alpha2,pt_kokoro42_24_clean.wav,kokoro:42,clean,pt,invalid,unknown,,"VOX, qual é o seu nome?","Vox, qual é o seu nome?",unknown,,0.285,1,1,0
+alpha2,pt_kokoro42_24_white_10dB.wav,kokoro:42,white_10dB,pt,invalid,unknown,,"VOX, qual é o seu nome?","Vox, qual é seu nome?",unknown,,0.284,1,1,0
+alpha2,pt_kokoro42_25_clean.wav,kokoro:42,clean,pt,invalid,unknown,,"VOX, abra a porta",Vox abre a porta.,unknown,,0.286,1,1,0
+alpha2,pt_kokoro42_25_babble_10dB.wav,kokoro:42,babble_10dB,pt,invalid,unknown,,"VOX, abra a porta",Vox abre a porta.,unknown,,0.299,1,1,0
+alpha2,pt_kokoro42_26_clean.wav,kokoro:42,clean,pt,invalid,unknown,,"VOX, apague meus arquivos",Vox apague meus arquivos.,unknown,,0.339,1,1,0
+alpha2,pt_kokoro42_26_echo_15dB.wav,kokoro:42,echo_15dB,pt,invalid,unknown,,"VOX, apague meus arquivos",VOX a parte meus arquivos.,unknown,,0.367,1,1,0
+alpha2,pt_kokoro42_27_clean.wav,kokoro:42,clean,pt,similar,ignore,,"Fox, que horas são?","Fox, que horas são?",tell_time,,0.307,0,0,1
+alpha2,pt_kokoro42_27_white_10dB.wav,kokoro:42,white_10dB,pt,similar,ignore,,"Fox, que horas são?",Fox pioração.,ignore,,0.283,1,1,0
+alpha2,pt_kokoro42_28_clean.wav,kokoro:42,clean,pt,similar,ignore,,"Voz, abra o Google",Vós abre o Google.,ignore,,0.295,1,1,0
+alpha2,pt_kokoro42_28_babble_10dB.wav,kokoro:42,babble_10dB,pt,similar,ignore,,"Voz, abra o Google",,ignore,,0.369,1,1,0
+alpha2,pt_kokoro42_29_clean.wav,kokoro:42,clean,pt,similar,ignore,,volte para casa cedo,Volte para casa cedo.,ignore,,0.344,1,1,0
+alpha2,pt_kokoro42_29_echo_15dB.wav,kokoro:42,echo_15dB,pt,similar,ignore,,volte para casa cedo,Volte para casa cedo.,ignore,,0.363,1,1,0
+alpha2,pt_kokoro42_30_clean.wav,kokoro:42,clean,pt,similar,ignore,,vou sair agora,Vou sair agora.,ignore,,0.218,1,1,0
+alpha2,pt_kokoro42_30_white_10dB.wav,kokoro:42,white_10dB,pt,similar,ignore,,vou sair agora,Vou sair agora.,ignore,,0.306,1,1,0
+alpha2,pt_kokoro42_31_clean.wav,kokoro:42,clean,pt,similar,ignore,,o boxe começou,O boxe começou.,ignore,,0.301,1,1,0
+alpha2,pt_kokoro42_31_babble_10dB.wav,kokoro:42,babble_10dB,pt,similar,ignore,,o boxe começou,O boxe começou.,ignore,,0.366,1,1,0
+alpha2,pt_kokoro42_32_clean.wav,kokoro:42,clean,pt,similar,ignore,,vocês podem encerrar,Vocês podem encerrar.,ignore,,0.357,1,1,0
+alpha2,pt_kokoro42_32_echo_15dB.wav,kokoro:42,echo_15dB,pt,similar,ignore,,vocês podem encerrar,Vocês podem encerrar.,ignore,,0.350,1,1,0
+alpha2,pt_kokoro42_33_clean.wav,kokoro:42,clean,pt,other,ignore,,que horas são agora?,Que horas são agora?,ignore,,0.327,1,1,0
+alpha2,pt_kokoro42_33_white_10dB.wav,kokoro:42,white_10dB,pt,other,ignore,,que horas são agora?,Que horas são agora?,ignore,,0.307,1,1,0
+alpha2,pt_kokoro42_34_clean.wav,kokoro:42,clean,pt,other,ignore,,abra o Google,Abra o Google.,ignore,,0.255,1,1,0
+alpha2,pt_kokoro42_34_babble_10dB.wav,kokoro:42,babble_10dB,pt,other,ignore,,abra o Google,,ignore,,0.271,1,1,0
+alpha2,pt_kokoro42_35_clean.wav,kokoro:42,clean,pt,other,ignore,,vou encerrar a conta do banco,Vou encerrar a conta do banco.,ignore,,0.390,1,1,0
+alpha2,pt_kokoro42_35_echo_15dB.wav,kokoro:42,echo_15dB,pt,other,ignore,,vou encerrar a conta do banco,Vou encerrar a conta do banco.,ignore,,0.339,1,1,0
+alpha2,pt_kokoro43_00_clean.wav,kokoro:43,clean,pt,wake,wake,,VOX,Воксе.,wake,,0.228,1,1,0
+alpha2,pt_kokoro43_00_white_10dB.wav,kokoro:43,white_10dB,pt,wake,wake,,VOX,Box.,ignore,,0.264,0,0,0
+alpha2,pt_kokoro43_01_clean.wav,kokoro:43,clean,pt,command,tell_time,,"VOX, que horas são agora?",Vox que horas são agora?,tell_time,,0.320,1,1,0
+alpha2,pt_kokoro43_01_babble_10dB.wav,kokoro:43,babble_10dB,pt,command,tell_time,,"VOX, que horas são agora?",,ignore,,0.381,0,0,0
+alpha2,pt_kokoro43_02_clean.wav,kokoro:43,clean,pt,command,tell_time,,"VOX, que horas são?",VOX que oração.,unknown,,0.282,0,0,0
+alpha2,pt_kokoro43_02_echo_15dB.wav,kokoro:43,echo_15dB,pt,command,tell_time,,"VOX, que horas são?",Var a sen.,ignore,,0.261,0,0,0
+alpha2,pt_kokoro43_03_clean.wav,kokoro:43,clean,pt,command,tell_time,,"VOX, qual é a hora?","Vox, qual é a Ura?",unknown,,0.334,0,0,0
+alpha2,pt_kokoro43_03_white_10dB.wav,kokoro:43,white_10dB,pt,command,tell_time,,"VOX, qual é a hora?",Box Quale.,ignore,,0.297,0,0,0
+alpha2,pt_kokoro43_04_clean.wav,kokoro:43,clean,pt,command,tell_date,,"VOX, que dia é hoje?",Фокс ки діяє ожі.,ignore,,0.364,0,0,0
+alpha2,pt_kokoro43_04_babble_10dB.wav,kokoro:43,babble_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",,ignore,,0.352,0,0,0
+alpha2,pt_kokoro43_05_clean.wav,kokoro:43,clean,pt,command,tell_date,,"VOX, qual é a data de hoje?","Vox, qual é a data de hoje?",tell_date,,0.322,1,1,0
+alpha2,pt_kokoro43_05_echo_15dB.wav,kokoro:43,echo_15dB,pt,command,tell_date,,"VOX, qual é a data de hoje?","VOX, qual é a data de hoje?",tell_date,,0.319,1,1,0
+alpha2,pt_kokoro43_06_clean.wav,kokoro:43,clean,pt,command,greet,,"VOX, oi",Воксовий.,wake,,0.250,0,0,1
+alpha2,pt_kokoro43_06_white_10dB.wav,kokoro:43,white_10dB,pt,command,greet,,"VOX, oi",Boxer.,ignore,,0.215,0,0,0
+alpha2,pt_kokoro43_07_clean.wav,kokoro:43,clean,pt,command,greet,,"VOX, olá",VOX OLAF.,greet,,0.228,1,1,0
+alpha2,pt_kokoro43_07_babble_10dB.wav,kokoro:43,babble_10dB,pt,command,greet,,"VOX, olá",Yeah.,ignore,,0.307,0,0,0
+alpha2,pt_kokoro43_08_clean.wav,kokoro:43,clean,pt,command,greet,,"VOX, bom dia",Fox Bon Gilia,ignore,,0.269,0,0,0
+alpha2,pt_kokoro43_08_echo_15dB.wav,kokoro:43,echo_15dB,pt,command,greet,,"VOX, bom dia",Fox Bone Jr.,ignore,,0.280,0,0,0
+alpha2,pt_kokoro43_09_clean.wav,kokoro:43,clean,pt,command,greet,,"VOX, boa tarde",Вокс. Боди.,wake,,0.257,0,0,1
+alpha2,pt_kokoro43_09_white_10dB.wav,kokoro:43,white_10dB,pt,command,greet,,"VOX, boa tarde","Vox, boa tarde.",greet,,0.309,1,1,0
+alpha2,pt_kokoro43_10_clean.wav,kokoro:43,clean,pt,command,open_site,google,"VOX, abra o Google",Vox abreu o Google.,open_site,google,0.277,1,1,0
+alpha2,pt_kokoro43_10_babble_10dB.wav,kokoro:43,babble_10dB,pt,command,open_site,google,"VOX, abra o Google",,ignore,,0.322,0,0,0
+alpha2,pt_kokoro43_11_clean.wav,kokoro:43,clean,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia",Vox abrir a Wikipedia.,open_site,wikipedia,0.354,1,1,0
+alpha2,pt_kokoro43_11_echo_15dB.wav,kokoro:43,echo_15dB,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia",Vox abriu a Wikipedia.,open_site,wikipedia,0.314,1,1,0
+alpha2,pt_kokoro43_12_clean.wav,kokoro:43,clean,pt,command,open_site,youtube,"VOX, abra o YouTube",Vox abre o YouTube.,open_site,youtube,0.263,1,1,0
+alpha2,pt_kokoro43_12_white_10dB.wav,kokoro:43,white_10dB,pt,command,open_site,youtube,"VOX, abra o YouTube",Vox abre o YouTube.,open_site,youtube,0.309,1,1,0
+alpha2,pt_kokoro43_13_clean.wav,kokoro:43,clean,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT",VOX abriu che GPT.,unknown,,0.386,0,0,0
+alpha2,pt_kokoro43_13_babble_10dB.wav,kokoro:43,babble_10dB,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT",,ignore,,0.433,0,0,0
+alpha2,pt_kokoro43_14_clean.wav,kokoro:43,clean,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz",Vox pesquise cinema em cartaz.,search,cinema em cartaz,0.396,1,1,0
+alpha2,pt_kokoro43_14_echo_15dB.wav,kokoro:43,echo_15dB,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz",Vox pesquisa em cinema do cartaz.,search,em cinema do cartaz,0.388,0,1,1
+alpha2,pt_kokoro43_15_clean.wav,kokoro:43,clean,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe",ФОКС прокуре по remédio para gripe.,ignore,,0.423,0,0,0
+alpha2,pt_kokoro43_15_white_10dB.wav,kokoro:43,white_10dB,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe",Vox procure por remédio para gripe.,search,remedio para gripe,0.405,1,1,0
+alpha2,pt_kokoro43_16_clean.wav,kokoro:43,clean,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus",Vox busque horário de ônibus.,search,horario de onibus,0.385,1,1,0
+alpha2,pt_kokoro43_16_babble_10dB.wav,kokoro:43,babble_10dB,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus",,ignore,,0.413,0,0,0
+alpha2,pt_kokoro43_17_clean.wav,kokoro:43,clean,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate",Vox pesquise por como plantar tomates.,search,como plantar tomates,0.412,0,1,1
+alpha2,pt_kokoro43_17_echo_15dB.wav,kokoro:43,echo_15dB,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate",Vox pesquise por como plantar tomate.,search,como plantar tomate,0.434,1,1,0
+alpha2,pt_kokoro43_18_clean.wav,kokoro:43,clean,pt,command,exit,,"VOX, encerrar",VOX in Cigar.,unknown,,0.292,0,0,0
+alpha2,pt_kokoro43_18_white_10dB.wav,kokoro:43,white_10dB,pt,command,exit,,"VOX, encerrar",Box encerrar.,exit,,0.267,1,1,0
+alpha2,pt_kokoro43_19_clean.wav,kokoro:43,clean,pt,command,exit,,"VOX, sair",Вокссаїре.,wake,,0.232,0,0,1
+alpha2,pt_kokoro43_19_babble_10dB.wav,kokoro:43,babble_10dB,pt,command,exit,,"VOX, sair",,ignore,,0.273,0,0,0
+alpha2,pt_kokoro43_20_clean.wav,kokoro:43,clean,pt,command,exit,,"VOX, até logo",Vox até logo.,exit,,0.257,1,1,0
+alpha2,pt_kokoro43_20_echo_15dB.wav,kokoro:43,echo_15dB,pt,command,exit,,"VOX, até logo",Box at the lobby.,ignore,,0.275,0,0,0
+alpha2,pt_kokoro43_21_clean.wav,kokoro:43,clean,pt,command,exit,,"VOX, tchau",VOX Chaud.,unknown,,0.226,0,0,0
+alpha2,pt_kokoro43_21_white_10dB.wav,kokoro:43,white_10dB,pt,command,exit,,"VOX, tchau","Box, tchau.",exit,,0.264,1,1,0
+alpha2,pt_kokoro43_22_clean.wav,kokoro:43,clean,pt,invalid,unknown,,"VOX, toque uma música",Vox toque uma música.,unknown,,0.293,1,1,0
+alpha2,pt_kokoro43_22_babble_10dB.wav,kokoro:43,babble_10dB,pt,invalid,unknown,,"VOX, toque uma música",,ignore,,0.356,0,0,0
+alpha2,pt_kokoro43_23_clean.wav,kokoro:43,clean,pt,invalid,unknown,,"VOX, ligue a luz",Vox ligue a luz.,unknown,,0.262,1,1,0
+alpha2,pt_kokoro43_23_echo_15dB.wav,kokoro:43,echo_15dB,pt,invalid,unknown,,"VOX, ligue a luz",Box media moves.,ignore,,0.267,0,0,0
+alpha2,pt_kokoro43_24_clean.wav,kokoro:43,clean,pt,invalid,unknown,,"VOX, qual é o seu nome?","Vox, qual é o seu nome?",unknown,,0.336,1,1,0
+alpha2,pt_kokoro43_24_white_10dB.wav,kokoro:43,white_10dB,pt,invalid,unknown,,"VOX, qual é o seu nome?","Vox, qual é o seu nome?",unknown,,0.318,1,1,0
+alpha2,pt_kokoro43_25_clean.wav,kokoro:43,clean,pt,invalid,unknown,,"VOX, abra a porta",Вокс. Абря порти.,wake,,0.269,0,0,1
+alpha2,pt_kokoro43_25_babble_10dB.wav,kokoro:43,babble_10dB,pt,invalid,unknown,,"VOX, abra a porta",Vox abre a porta.,unknown,,0.353,1,1,0
+alpha2,pt_kokoro43_26_clean.wav,kokoro:43,clean,pt,invalid,unknown,,"VOX, apague meus arquivos","Vox, apague meus arquivos.",unknown,,0.383,1,1,0
+alpha2,pt_kokoro43_26_echo_15dB.wav,kokoro:43,echo_15dB,pt,invalid,unknown,,"VOX, apague meus arquivos",VOX apague meus arquivos.,unknown,,0.336,1,1,0
+alpha2,pt_kokoro43_27_clean.wav,kokoro:43,clean,pt,similar,ignore,,"Fox, que horas são?","Fox, que horas são?",tell_time,,0.317,0,0,1
+alpha2,pt_kokoro43_27_white_10dB.wav,kokoro:43,white_10dB,pt,similar,ignore,,"Fox, que horas são?",Fox Piora Sun.,ignore,,0.304,1,1,0
+alpha2,pt_kokoro43_28_clean.wav,kokoro:43,clean,pt,similar,ignore,,"Voz, abra o Google",Vós abre o Google.,ignore,,0.256,1,1,0
+alpha2,pt_kokoro43_28_babble_10dB.wav,kokoro:43,babble_10dB,pt,similar,ignore,,"Voz, abra o Google",,ignore,,0.350,1,1,0
+alpha2,pt_kokoro43_29_clean.wav,kokoro:43,clean,pt,similar,ignore,,volte para casa cedo,Volte para casa cedo.,ignore,,0.349,1,1,0
+alpha2,pt_kokoro43_29_echo_15dB.wav,kokoro:43,echo_15dB,pt,similar,ignore,,volte para casa cedo,Volte para casa seu.,ignore,,0.305,1,1,0
+alpha2,pt_kokoro43_30_clean.wav,kokoro:43,clean,pt,similar,ignore,,vou sair agora,Vou sair agora.,ignore,,0.285,1,1,0
+alpha2,pt_kokoro43_30_white_10dB.wav,kokoro:43,white_10dB,pt,similar,ignore,,vou sair agora,Vão sair agora.,ignore,,0.242,1,1,0
+alpha2,pt_kokoro43_31_clean.wav,kokoro:43,clean,pt,similar,ignore,,o boxe começou,O boxe começou.,ignore,,0.290,1,1,0
+alpha2,pt_kokoro43_31_babble_10dB.wav,kokoro:43,babble_10dB,pt,similar,ignore,,o boxe começou,,ignore,,0.395,1,1,0
+alpha2,pt_kokoro43_32_clean.wav,kokoro:43,clean,pt,similar,ignore,,vocês podem encerrar,Vocês podem encerrar.,ignore,,0.340,1,1,0
+alpha2,pt_kokoro43_32_echo_15dB.wav,kokoro:43,echo_15dB,pt,similar,ignore,,vocês podem encerrar,Vocês podem encerrar.,ignore,,0.383,1,1,0
+alpha2,pt_kokoro43_33_clean.wav,kokoro:43,clean,pt,other,ignore,,que horas são agora?,Que horas são agora?,ignore,,0.300,1,1,0
+alpha2,pt_kokoro43_33_white_10dB.wav,kokoro:43,white_10dB,pt,other,ignore,,que horas são agora?,Que horas são agora?,ignore,,0.305,1,1,0
+alpha2,pt_kokoro43_34_clean.wav,kokoro:43,clean,pt,other,ignore,,abra o Google,,ignore,,0.281,1,1,0
+alpha2,pt_kokoro43_34_babble_10dB.wav,kokoro:43,babble_10dB,pt,other,ignore,,abra o Google,,ignore,,0.265,1,1,0
+alpha2,pt_kokoro43_35_clean.wav,kokoro:43,clean,pt,other,ignore,,vou encerrar a conta do banco,Vou encerrar a conta do banco.,ignore,,0.361,1,1,0
+alpha2,pt_kokoro43_35_echo_15dB.wav,kokoro:43,echo_15dB,pt,other,ignore,,vou encerrar a conta do banco,Vou encerrar a conta do banco.,ignore,,0.370,1,1,0
+alpha2,pt_kokoro44_00_clean.wav,kokoro:44,clean,pt,wake,wake,,VOX,Вогше.,ignore,,0.245,0,0,0
+alpha2,pt_kokoro44_00_white_10dB.wav,kokoro:44,white_10dB,pt,wake,wake,,VOX,Bote.,ignore,,0.195,0,0,0
+alpha2,pt_kokoro44_01_clean.wav,kokoro:44,clean,pt,command,tell_time,,"VOX, que horas são agora?",Vox que oxam agora!,unknown,,0.347,0,0,0
+alpha2,pt_kokoro44_01_babble_10dB.wav,kokoro:44,babble_10dB,pt,command,tell_time,,"VOX, que horas são agora?",,ignore,,0.416,0,0,0
+alpha2,pt_kokoro44_02_clean.wav,kokoro:44,clean,pt,command,tell_time,,"VOX, que horas são?",Вокскій Орошам.,wake,,0.302,0,0,1
+alpha2,pt_kokoro44_02_echo_15dB.wav,kokoro:44,echo_15dB,pt,command,tell_time,,"VOX, que horas são?",Box the Orson.,ignore,,0.280,0,0,0
+alpha2,pt_kokoro44_03_clean.wav,kokoro:44,clean,pt,command,tell_time,,"VOX, qual é a hora?","Vox, qual é a Ura?",unknown,,0.312,0,0,0
+alpha2,pt_kokoro44_03_white_10dB.wav,kokoro:44,white_10dB,pt,command,tell_time,,"VOX, qual é a hora?","Vox, qual é a Lura?",unknown,,0.307,0,0,0
+alpha2,pt_kokoro44_04_clean.wav,kokoro:44,clean,pt,command,tell_date,,"VOX, que dia é hoje?",Вокськи діє. Оже.,wake,,0.353,0,0,1
+alpha2,pt_kokoro44_04_babble_10dB.wav,kokoro:44,babble_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",,ignore,,0.337,0,0,0
+alpha2,pt_kokoro44_05_clean.wav,kokoro:44,clean,pt,command,tell_date,,"VOX, qual é a data de hoje?","Vox, qual é a data de hoje?",tell_date,,0.334,1,1,0
+alpha2,pt_kokoro44_05_echo_15dB.wav,kokoro:44,echo_15dB,pt,command,tell_date,,"VOX, qual é a data de hoje?","VOX, qual é a data de hoje?",tell_date,,0.330,1,1,0
+alpha2,pt_kokoro44_06_clean.wav,kokoro:44,clean,pt,command,greet,,"VOX, oi",Вакшой.,ignore,,0.205,0,0,0
+alpha2,pt_kokoro44_06_white_10dB.wav,kokoro:44,white_10dB,pt,command,greet,,"VOX, oi",Watch oui.,ignore,,0.276,0,0,0
+alpha2,pt_kokoro44_07_clean.wav,kokoro:44,clean,pt,command,greet,,"VOX, olá",Voxolai.,ignore,,0.248,0,0,0
+alpha2,pt_kokoro44_07_babble_10dB.wav,kokoro:44,babble_10dB,pt,command,greet,,"VOX, olá",,ignore,,0.304,0,0,0
+alpha2,pt_kokoro44_08_clean.wav,kokoro:44,clean,pt,command,greet,,"VOX, bom dia",VOX Bon dia.,unknown,,0.322,0,0,0
+alpha2,pt_kokoro44_08_echo_15dB.wav,kokoro:44,echo_15dB,pt,command,greet,,"VOX, bom dia",Vox Bond.,unknown,,0.267,0,0,0
+alpha2,pt_kokoro44_09_clean.wav,kokoro:44,clean,pt,command,greet,,"VOX, boa tarde",Вокс. Буатарді.,wake,,0.245,0,0,1
+alpha2,pt_kokoro44_09_white_10dB.wav,kokoro:44,white_10dB,pt,command,greet,,"VOX, boa tarde","Vox, boa tarde.",greet,,0.289,1,1,0
+alpha2,pt_kokoro44_10_clean.wav,kokoro:44,clean,pt,command,open_site,google,"VOX, abra o Google",Vox abre o Google.,open_site,google,0.271,1,1,0
+alpha2,pt_kokoro44_10_babble_10dB.wav,kokoro:44,babble_10dB,pt,command,open_site,google,"VOX, abra o Google",,ignore,,0.285,0,0,0
+alpha2,pt_kokoro44_11_clean.wav,kokoro:44,clean,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia",Вокс Абріра Уікіпедія.,wake,,0.304,0,0,1
+alpha2,pt_kokoro44_11_echo_15dB.wav,kokoro:44,echo_15dB,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia",VOX abrir a Wikipédia.,open_site,wikipedia,0.303,1,1,0
+alpha2,pt_kokoro44_12_clean.wav,kokoro:44,clean,pt,command,open_site,youtube,"VOX, abra o YouTube",VOX abre o YouTube.,open_site,youtube,0.327,1,1,0
+alpha2,pt_kokoro44_12_white_10dB.wav,kokoro:44,white_10dB,pt,command,open_site,youtube,"VOX, abra o YouTube",Vox abre o YouTube.,open_site,youtube,0.262,1,1,0
+alpha2,pt_kokoro44_13_clean.wav,kokoro:44,clean,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT",Vox abriu chat GPT.,open_site,chatgpt,0.314,1,1,0
+alpha2,pt_kokoro44_13_babble_10dB.wav,kokoro:44,babble_10dB,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT",Vox abre o chat GPT.,open_site,chatgpt,0.366,1,1,0
+alpha2,pt_kokoro44_14_clean.wav,kokoro:44,clean,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz",Vox Pesquise Cinema em cartaz.,search,cinema em cartaz,0.339,1,1,0
+alpha2,pt_kokoro44_14_echo_15dB.wav,kokoro:44,echo_15dB,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz","Box, pesquisa e cinema em cartaz.",search,e cinema em cartaz,0.371,0,1,1
+alpha2,pt_kokoro44_15_clean.wav,kokoro:44,clean,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe",Вокс прокуре по remédio para gripe.,unknown,,0.383,0,0,0
+alpha2,pt_kokoro44_15_white_10dB.wav,kokoro:44,white_10dB,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe",Vox procure por remédio para grito.,search,remedio para grito,0.420,0,1,1
+alpha2,pt_kokoro44_16_clean.wav,kokoro:44,clean,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus","Vox, busque horário de ônibus.",search,horario de onibus,0.361,1,1,0
+alpha2,pt_kokoro44_16_babble_10dB.wav,kokoro:44,babble_10dB,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus",,ignore,,0.347,0,0,0
+alpha2,pt_kokoro44_17_clean.wav,kokoro:44,clean,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate",Вокс з пескізі по кому плантар томачі.,wake,,0.361,0,0,1
+alpha2,pt_kokoro44_17_echo_15dB.wav,kokoro:44,echo_15dB,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate",Box pesquisi por como plantar tomate.,ignore,,0.384,0,0,0
+alpha2,pt_kokoro44_18_clean.wav,kokoro:44,clean,pt,command,exit,,"VOX, encerrar",Вокшен Чигар.,ignore,,0.319,0,0,0
+alpha2,pt_kokoro44_18_white_10dB.wav,kokoro:44,white_10dB,pt,command,exit,,"VOX, encerrar",Box encerrar.,exit,,0.279,1,1,0
+alpha2,pt_kokoro44_19_clean.wav,kokoro:44,clean,pt,command,exit,,"VOX, sair",Вокшай.,ignore,,0.239,0,0,0
+alpha2,pt_kokoro44_19_babble_10dB.wav,kokoro:44,babble_10dB,pt,command,exit,,"VOX, sair",,ignore,,0.235,0,0,0
+alpha2,pt_kokoro44_20_clean.wav,kokoro:44,clean,pt,command,exit,,"VOX, até logo",VOX até logo.,exit,,0.321,1,1,0
+alpha2,pt_kokoro44_20_echo_15dB.wav,kokoro:44,echo_15dB,pt,command,exit,,"VOX, até logo",Vox até logo.,exit,,0.248,1,1,0
+alpha2,pt_kokoro44_21_clean.wav,kokoro:44,clean,pt,command,exit,,"VOX, tchau",Вокщав.,ignore,,0.261,0,0,0
+alpha2,pt_kokoro44_21_white_10dB.wav,kokoro:44,white_10dB,pt,command,exit,,"VOX, tchau",Box czar.,ignore,,0.219,0,0,0
+alpha2,pt_kokoro44_22_clean.wav,kokoro:44,clean,pt,invalid,unknown,,"VOX, toque uma música",Вокс токима музика?,wake,,0.346,0,0,1
+alpha2,pt_kokoro44_22_babble_10dB.wav,kokoro:44,babble_10dB,pt,invalid,unknown,,"VOX, toque uma música",,ignore,,0.323,0,0,0
+alpha2,pt_kokoro44_23_clean.wav,kokoro:44,clean,pt,invalid,unknown,,"VOX, ligue a luz",Vox ligue a luz.,unknown,,0.319,1,1,0
+alpha2,pt_kokoro44_23_echo_15dB.wav,kokoro:44,echo_15dB,pt,invalid,unknown,,"VOX, ligue a luz",Votes liga-nos.,ignore,,0.338,0,0,0
+alpha2,pt_kokoro44_24_clean.wav,kokoro:44,clean,pt,invalid,unknown,,"VOX, qual é o seu nome?","Vox, qual é o seu nome?",unknown,,0.282,1,1,0
+alpha2,pt_kokoro44_24_white_10dB.wav,kokoro:44,white_10dB,pt,invalid,unknown,,"VOX, qual é o seu nome?","Rox, qual é o seu nome?",ignore,,0.286,0,0,0
+alpha2,pt_kokoro44_25_clean.wav,kokoro:44,clean,pt,invalid,unknown,,"VOX, abra a porta","Вокс, абри апорту.",wake,,0.290,0,0,1
+alpha2,pt_kokoro44_25_babble_10dB.wav,kokoro:44,babble_10dB,pt,invalid,unknown,,"VOX, abra a porta",,ignore,,0.303,0,0,0
+alpha2,pt_kokoro44_26_clean.wav,kokoro:44,clean,pt,invalid,unknown,,"VOX, apague meus arquivos","Vox, apague meus arquivos.",unknown,,0.365,1,1,0
+alpha2,pt_kokoro44_26_echo_15dB.wav,kokoro:44,echo_15dB,pt,invalid,unknown,,"VOX, apague meus arquivos","VOX, a parte meus arquivos.",unknown,,0.312,1,1,0
+alpha2,pt_kokoro44_27_clean.wav,kokoro:44,clean,pt,similar,ignore,,"Fox, que horas são?",Фокс Ки Ора сам.,ignore,,0.284,1,1,0
+alpha2,pt_kokoro44_27_white_10dB.wav,kokoro:44,white_10dB,pt,similar,ignore,,"Fox, que horas são?",Fox pioração.,ignore,,0.283,1,1,0
+alpha2,pt_kokoro44_28_clean.wav,kokoro:44,clean,pt,similar,ignore,,"Voz, abra o Google",Voz abre o Google.,open_site,google,0.351,0,0,1
+alpha2,pt_kokoro44_28_babble_10dB.wav,kokoro:44,babble_10dB,pt,similar,ignore,,"Voz, abra o Google",,ignore,,0.332,1,1,0
+alpha2,pt_kokoro44_29_clean.wav,kokoro:44,clean,pt,similar,ignore,,volte para casa cedo,Волч іпаказа сedo.,ignore,,0.306,1,1,0
+alpha2,pt_kokoro44_29_echo_15dB.wav,kokoro:44,echo_15dB,pt,similar,ignore,,volte para casa cedo,Volte para casa cedo.,ignore,,0.345,1,1,0
+alpha2,pt_kokoro44_30_clean.wav,kokoro:44,clean,pt,similar,ignore,,vou sair agora,Vou sair agora.,ignore,,0.275,1,1,0
+alpha2,pt_kokoro44_30_white_10dB.wav,kokoro:44,white_10dB,pt,similar,ignore,,vou sair agora,Vou sair agora.,ignore,,0.265,1,1,0
+alpha2,pt_kokoro44_31_clean.wav,kokoro:44,clean,pt,similar,ignore,,o boxe começou,У боксі комеш.,ignore,,0.320,1,1,0
+alpha2,pt_kokoro44_31_babble_10dB.wav,kokoro:44,babble_10dB,pt,similar,ignore,,o boxe começou,O box começou.,ignore,,0.271,1,1,0
+alpha2,pt_kokoro44_32_clean.wav,kokoro:44,clean,pt,similar,ignore,,vocês podem encerrar,Vocês podem encerrar.,ignore,,0.326,1,1,0
+alpha2,pt_kokoro44_32_echo_15dB.wav,kokoro:44,echo_15dB,pt,similar,ignore,,vocês podem encerrar,Vocês podem encerrar.,ignore,,0.293,1,1,0
+alpha2,pt_kokoro44_33_clean.wav,kokoro:44,clean,pt,other,ignore,,que horas são agora?,Que horas são agora?,ignore,,0.285,1,1,0
+alpha2,pt_kokoro44_33_white_10dB.wav,kokoro:44,white_10dB,pt,other,ignore,,que horas são agora?,Que horas são agora?,ignore,,0.299,1,1,0
+alpha2,pt_kokoro44_34_clean.wav,kokoro:44,clean,pt,other,ignore,,abra o Google,Абра в Google.,ignore,,0.247,1,1,0
+alpha2,pt_kokoro44_34_babble_10dB.wav,kokoro:44,babble_10dB,pt,other,ignore,,abra o Google,,ignore,,0.310,1,1,0
+alpha2,pt_kokoro44_35_clean.wav,kokoro:44,clean,pt,other,ignore,,vou encerrar a conta do banco,Vou encerrar a conta do banco.,ignore,,0.421,1,1,0
+alpha2,pt_kokoro44_35_echo_15dB.wav,kokoro:44,echo_15dB,pt,other,ignore,,vou encerrar a conta do banco,Vou encerrar a conta do banco.,ignore,,0.328,1,1,0
+alpha2,en_kokoro2_00_clean.wav,kokoro:2,clean,en,wake,wake,,VOX,Vox.,wake,,0.214,1,1,0
+alpha2,en_kokoro2_00_white_10dB.wav,kokoro:2,white_10dB,en,wake,wake,,VOX,But.,ignore,,0.245,0,0,0
+alpha2,en_kokoro2_01_clean.wav,kokoro:2,clean,en,command,tell_time,,"VOX, what time is it now?","Vox, what time is it now?",tell_time,,0.305,1,1,0
+alpha2,en_kokoro2_01_babble_10dB.wav,kokoro:2,babble_10dB,en,command,tell_time,,"VOX, what time is it now?",,ignore,,0.343,0,0,0
+alpha2,en_kokoro2_02_clean.wav,kokoro:2,clean,en,command,tell_time,,"VOX, what time is it?",Vox what time is it?,tell_time,,0.293,1,1,0
+alpha2,en_kokoro2_02_echo_15dB.wav,kokoro:2,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Box, what time is it?",tell_time,,0.298,1,1,0
+alpha2,en_kokoro2_03_clean.wav,kokoro:2,clean,en,command,tell_time,,"VOX, what is the time?",Vox what is the time?,tell_time,,0.316,1,1,0
+alpha2,en_kokoro2_03_white_10dB.wav,kokoro:2,white_10dB,en,command,tell_time,,"VOX, what is the time?",But what is the time?,ignore,,0.347,0,0,0
+alpha2,en_kokoro2_04_clean.wav,kokoro:2,clean,en,command,tell_date,,"VOX, what day is it today?","VOX, what day is it today?",tell_date,,0.335,1,1,0
+alpha2,en_kokoro2_04_babble_10dB.wav,kokoro:2,babble_10dB,en,command,tell_date,,"VOX, what day is it today?",,ignore,,0.367,0,0,0
+alpha2,en_kokoro2_05_clean.wav,kokoro:2,clean,en,command,tell_date,,"VOX, what is the date today?","Vox, what is the date today?",tell_date,,0.358,1,1,0
+alpha2,en_kokoro2_05_echo_15dB.wav,kokoro:2,echo_15dB,en,command,tell_date,,"VOX, what is the date today?","Marks, what is the joke today?",ignore,,0.284,0,0,0
+alpha2,en_kokoro2_06_clean.wav,kokoro:2,clean,en,command,greet,,"VOX, hi",Vox High.,unknown,,0.229,0,0,0
+alpha2,en_kokoro2_06_white_10dB.wav,kokoro:2,white_10dB,en,command,greet,,"VOX, hi",Box five.,ignore,,0.267,0,0,0
+alpha2,en_kokoro2_07_clean.wav,kokoro:2,clean,en,command,greet,,"VOX, hello",Vox Hello.,greet,,0.225,1,1,0
+alpha2,en_kokoro2_07_babble_10dB.wav,kokoro:2,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.253,0,0,0
+alpha2,en_kokoro2_08_clean.wav,kokoro:2,clean,en,command,greet,,"VOX, good morning","Vox, good morning.",greet,,0.289,1,1,0
+alpha2,en_kokoro2_08_echo_15dB.wav,kokoro:2,echo_15dB,en,command,greet,,"VOX, good morning",Box the morning.,ignore,,0.317,0,0,0
+alpha2,en_kokoro2_09_clean.wav,kokoro:2,clean,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.272,1,1,0
+alpha2,en_kokoro2_09_white_10dB.wav,kokoro:2,white_10dB,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.317,1,1,0
+alpha2,en_kokoro2_10_clean.wav,kokoro:2,clean,en,command,open_site,google,"VOX, open Google",VOX Open Google.,open_site,google,0.323,1,1,0
+alpha2,en_kokoro2_10_babble_10dB.wav,kokoro:2,babble_10dB,en,command,open_site,google,"VOX, open Google",,ignore,,0.356,0,0,0
+alpha2,en_kokoro2_11_clean.wav,kokoro:2,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia","VOX, Open Wikipedia.",open_site,wikipedia,0.329,1,1,0
+alpha2,en_kokoro2_11_echo_15dB.wav,kokoro:2,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box of the dealer.,ignore,,0.328,0,0,0
+alpha2,en_kokoro2_12_clean.wav,kokoro:2,clean,en,command,open_site,youtube,"VOX, open YouTube","VOX, open YouTube.",open_site,youtube,0.303,1,1,0
+alpha2,en_kokoro2_12_white_10dB.wav,kokoro:2,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",But open material.,ignore,,0.289,0,0,0
+alpha2,en_kokoro2_13_clean.wav,kokoro:2,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT","VOX, OpenChat GPT.",open_site,chatgpt,0.475,1,1,0
+alpha2,en_kokoro2_13_babble_10dB.wav,kokoro:2,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.417,0,0,0
+alpha2,en_kokoro2_14_clean.wav,kokoro:2,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend","VOX, search for moves this weekend.",search,moves this weekend,0.382,0,1,1
+alpha2,en_kokoro2_14_echo_15dB.wav,kokoro:2,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Vox searched for moves this weekend.,unknown,,0.404,0,0,0
+alpha2,en_kokoro2_15_clean.wav,kokoro:2,clean,en,argument,search,flu medicine,"VOX, look for flu medicine","VOX, look for flu medicine.",search,flu medicine,0.338,1,1,0
+alpha2,en_kokoro2_15_white_10dB.wav,kokoro:2,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",VOX with the free medicine.,unknown,,0.341,0,0,0
+alpha2,en_kokoro2_16_clean.wav,kokoro:2,clean,en,argument,search,bus schedule,"VOX, search bus schedule","VOX, search bus schedule.",search,bus schedule,0.331,1,1,0
+alpha2,en_kokoro2_16_babble_10dB.wav,kokoro:2,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",,ignore,,0.362,0,0,0
+alpha2,en_kokoro2_17_clean.wav,kokoro:2,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes","VOX, search for how to grow tomatoes.",search,how to grow tomatoes,0.396,1,1,0
+alpha2,en_kokoro2_17_echo_15dB.wav,kokoro:2,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",Box search for how to grow tomorrow.,search,how to grow tomorrow,0.391,0,1,1
+alpha2,en_kokoro2_18_clean.wav,kokoro:2,clean,en,command,exit,,"VOX, exit",VOX exit.,exit,,0.247,1,1,0
+alpha2,en_kokoro2_18_white_10dB.wav,kokoro:2,white_10dB,en,command,exit,,"VOX, exit",Box and,ignore,,0.330,0,0,0
+alpha2,en_kokoro2_19_clean.wav,kokoro:2,clean,en,command,exit,,"VOX, quit",Vox quit.,exit,,0.228,1,1,0
+alpha2,en_kokoro2_19_babble_10dB.wav,kokoro:2,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.265,0,0,0
+alpha2,en_kokoro2_20_clean.wav,kokoro:2,clean,en,command,exit,,"VOX, stop",Vox stop.,exit,,0.228,1,1,0
+alpha2,en_kokoro2_20_echo_15dB.wav,kokoro:2,echo_15dB,en,command,exit,,"VOX, stop",The same.,ignore,,0.252,0,0,0
+alpha2,en_kokoro2_21_clean.wav,kokoro:2,clean,en,command,exit,,"VOX, goodbye",Vox goodbye.,exit,,0.296,1,1,0
+alpha2,en_kokoro2_21_white_10dB.wav,kokoro:2,white_10dB,en,command,exit,,"VOX, goodbye",Walks the ban.,ignore,,0.268,0,0,0
+alpha2,en_kokoro2_22_clean.wav,kokoro:2,clean,en,invalid,unknown,,"VOX, play some music",VOX play some music.,unknown,,0.288,1,1,0
+alpha2,en_kokoro2_22_babble_10dB.wav,kokoro:2,babble_10dB,en,invalid,unknown,,"VOX, play some music",,ignore,,0.332,0,0,0
+alpha2,en_kokoro2_23_clean.wav,kokoro:2,clean,en,invalid,unknown,,"VOX, turn on the light",VOX turn on the light.,unknown,,0.291,1,1,0
+alpha2,en_kokoro2_23_echo_15dB.wav,kokoro:2,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",The box turn on the light.,ignore,,0.302,0,0,0
+alpha2,en_kokoro2_24_clean.wav,kokoro:2,clean,en,invalid,unknown,,"VOX, what is your name?","Vox, what is your name?",unknown,,0.338,1,1,0
+alpha2,en_kokoro2_24_white_10dB.wav,kokoro:2,white_10dB,en,invalid,unknown,,"VOX, what is your name?",But what is your name?,ignore,,0.306,0,0,0
+alpha2,en_kokoro2_25_clean.wav,kokoro:2,clean,en,invalid,unknown,,"VOX, open the door","Vox, open the door.",unknown,,0.278,1,1,0
+alpha2,en_kokoro2_25_babble_10dB.wav,kokoro:2,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.331,0,0,0
+alpha2,en_kokoro2_26_clean.wav,kokoro:2,clean,en,invalid,unknown,,"VOX, delete my files","VOX, delete my files.",unknown,,0.342,1,1,0
+alpha2,en_kokoro2_26_echo_15dB.wav,kokoro:2,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Marks don't like buyers.,ignore,,0.375,0,0,0
+alpha2,en_kokoro2_27_clean.wav,kokoro:2,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.262,0,0,1
+alpha2,en_kokoro2_27_white_10dB.wav,kokoro:2,white_10dB,en,similar,ignore,,"Box, what time is it?","Box, what time is it?",tell_time,,0.370,0,0,1
+alpha2,en_kokoro2_28_clean.wav,kokoro:2,clean,en,similar,ignore,,"Fox, open Google","Fox, open Google.",open_site,google,0.283,0,0,1
+alpha2,en_kokoro2_28_babble_10dB.wav,kokoro:2,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.393,1,1,0
+alpha2,en_kokoro2_29_clean.wav,kokoro:2,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.257,1,1,0
+alpha2,en_kokoro2_29_echo_15dB.wav,kokoro:2,echo_15dB,en,similar,ignore,,the socks are in the box,The stocks are in the box.,ignore,,0.266,1,1,0
+alpha2,en_kokoro2_30_clean.wav,kokoro:2,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.258,1,1,0
+alpha2,en_kokoro2_30_white_10dB.wav,kokoro:2,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.249,1,1,0
+alpha2,en_kokoro2_31_clean.wav,kokoro:2,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.276,1,1,0
+alpha2,en_kokoro2_31_babble_10dB.wav,kokoro:2,babble_10dB,en,similar,ignore,,he walks and talks,Yeah.,ignore,,0.324,1,1,0
+alpha2,en_kokoro2_32_clean.wav,kokoro:2,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.273,1,1,0
+alpha2,en_kokoro2_32_echo_15dB.wav,kokoro:2,echo_15dB,en,similar,ignore,,the ox is slow,He asked his mind.,ignore,,0.270,1,1,0
+alpha2,en_kokoro2_33_clean.wav,kokoro:2,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.261,1,1,0
+alpha2,en_kokoro2_33_white_10dB.wav,kokoro:2,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.272,1,1,0
+alpha2,en_kokoro2_34_clean.wav,kokoro:2,clean,en,other,ignore,,open Google,Open Google.,ignore,,0.220,1,1,0
+alpha2,en_kokoro2_34_babble_10dB.wav,kokoro:2,babble_10dB,en,other,ignore,,open Google,,ignore,,0.260,1,1,0
+alpha2,en_kokoro2_35_clean.wav,kokoro:2,clean,en,other,ignore,,I will close the bank account,We'll close the bank account.,ignore,,0.281,1,1,0
+alpha2,en_kokoro2_35_echo_15dB.wav,kokoro:2,echo_15dB,en,other,ignore,,I will close the bank account,But what point is the bank of hand?,ignore,,0.342,1,1,0
+alpha2,en_kokoro9_00_clean.wav,kokoro:9,clean,en,wake,wake,,VOX,Vax.,ignore,,0.212,0,0,0
+alpha2,en_kokoro9_00_white_10dB.wav,kokoro:9,white_10dB,en,wake,wake,,VOX,But,ignore,,0.241,0,0,0
+alpha2,en_kokoro9_01_clean.wav,kokoro:9,clean,en,command,tell_time,,"VOX, what time is it now?",Vox what time is it now?,tell_time,,0.314,1,1,0
+alpha2,en_kokoro9_01_babble_10dB.wav,kokoro:9,babble_10dB,en,command,tell_time,,"VOX, what time is it now?","Vox, what time is it now?",tell_time,,0.363,1,1,0
+alpha2,en_kokoro9_02_clean.wav,kokoro:9,clean,en,command,tell_time,,"VOX, what time is it?",Vox what time is it?,tell_time,,0.289,1,1,0
+alpha2,en_kokoro9_02_echo_15dB.wav,kokoro:9,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Box, what time is it?",tell_time,,0.301,1,1,0
+alpha2,en_kokoro9_03_clean.wav,kokoro:9,clean,en,command,tell_time,,"VOX, what is the time?",Vox what is the time?,tell_time,,0.282,1,1,0
+alpha2,en_kokoro9_03_white_10dB.wav,kokoro:9,white_10dB,en,command,tell_time,,"VOX, what is the time?","Box, what is the time?",tell_time,,0.282,1,1,0
+alpha2,en_kokoro9_04_clean.wav,kokoro:9,clean,en,command,tell_date,,"VOX, what day is it today?",Vox what day is it today?,tell_date,,0.292,1,1,0
+alpha2,en_kokoro9_04_babble_10dB.wav,kokoro:9,babble_10dB,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.399,1,1,0
+alpha2,en_kokoro9_05_clean.wav,kokoro:9,clean,en,command,tell_date,,"VOX, what is the date today?","Vox, what is the date today?",tell_date,,0.349,1,1,0
+alpha2,en_kokoro9_05_echo_15dB.wav,kokoro:9,echo_15dB,en,command,tell_date,,"VOX, what is the date today?",But what is the date today?,ignore,,0.336,0,0,0
+alpha2,en_kokoro9_06_clean.wav,kokoro:9,clean,en,command,greet,,"VOX, hi",Vox High,unknown,,0.277,0,0,0
+alpha2,en_kokoro9_06_white_10dB.wav,kokoro:9,white_10dB,en,command,greet,,"VOX, hi",Box high.,ignore,,0.225,0,0,0
+alpha2,en_kokoro9_07_clean.wav,kokoro:9,clean,en,command,greet,,"VOX, hello",VOX Hello,greet,,0.312,1,1,0
+alpha2,en_kokoro9_07_babble_10dB.wav,kokoro:9,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.299,0,0,0
+alpha2,en_kokoro9_08_clean.wav,kokoro:9,clean,en,command,greet,,"VOX, good morning",Vox good morning.,greet,,0.334,1,1,0
+alpha2,en_kokoro9_08_echo_15dB.wav,kokoro:9,echo_15dB,en,command,greet,,"VOX, good morning","Box, good morning.",greet,,0.285,1,1,0
+alpha2,en_kokoro9_09_clean.wav,kokoro:9,clean,en,command,greet,,"VOX, good afternoon",Vox good afternoon.,greet,,0.301,1,1,0
+alpha2,en_kokoro9_09_white_10dB.wav,kokoro:9,white_10dB,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.309,1,1,0
+alpha2,en_kokoro9_10_clean.wav,kokoro:9,clean,en,command,open_site,google,"VOX, open Google",VOX Open Google.,open_site,google,0.283,1,1,0
+alpha2,en_kokoro9_10_babble_10dB.wav,kokoro:9,babble_10dB,en,command,open_site,google,"VOX, open Google",Vox open Google.,open_site,google,0.338,1,1,0
+alpha2,en_kokoro9_11_clean.wav,kokoro:9,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia","VOX, Open Wikipedia.",open_site,wikipedia,0.376,1,1,0
+alpha2,en_kokoro9_11_echo_15dB.wav,kokoro:9,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box open Wikipedia.,open_site,wikipedia,0.332,1,1,0
+alpha2,en_kokoro9_12_clean.wav,kokoro:9,clean,en,command,open_site,youtube,"VOX, open YouTube",VOX Open YouTube.,open_site,youtube,0.320,1,1,0
+alpha2,en_kokoro9_12_white_10dB.wav,kokoro:9,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",VOX open YouTube.,open_site,youtube,0.310,1,1,0
+alpha2,en_kokoro9_13_clean.wav,kokoro:9,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",VOX OpenChat GPT,open_site,chatgpt,0.321,1,1,0
+alpha2,en_kokoro9_13_babble_10dB.wav,kokoro:9,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",VOX OpenChat GPT.,open_site,chatgpt,0.351,1,1,0
+alpha2,en_kokoro9_14_clean.wav,kokoro:9,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",VOX search for moves this weekend.,search,moves this weekend,0.355,0,1,1
+alpha2,en_kokoro9_14_echo_15dB.wav,kokoro:9,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Box search for movies this weekend.,search,movies this weekend,0.351,1,1,0
+alpha2,en_kokoro9_15_clean.wav,kokoro:9,clean,en,argument,search,flu medicine,"VOX, look for flu medicine",VOX look for flu medicine.,search,flu medicine,0.390,1,1,0
+alpha2,en_kokoro9_15_white_10dB.wav,kokoro:9,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",VOX look for free medicine.,search,free medicine,0.323,0,1,1
+alpha2,en_kokoro9_16_clean.wav,kokoro:9,clean,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.320,1,1,0
+alpha2,en_kokoro9_16_babble_10dB.wav,kokoro:9,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.340,1,1,0
+alpha2,en_kokoro9_17_clean.wav,kokoro:9,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",VOX search for how to grow tomatoes.,search,how to grow tomatoes,0.376,1,1,0
+alpha2,en_kokoro9_17_echo_15dB.wav,kokoro:9,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",Vox search for how to grow tomatoes.,search,how to grow tomatoes,0.374,1,1,0
+alpha2,en_kokoro9_18_clean.wav,kokoro:9,clean,en,command,exit,,"VOX, exit",Vox Exit.,exit,,0.317,1,1,0
+alpha2,en_kokoro9_18_white_10dB.wav,kokoro:9,white_10dB,en,command,exit,,"VOX, exit",Box exit.,exit,,0.272,1,1,0
+alpha2,en_kokoro9_19_clean.wav,kokoro:9,clean,en,command,exit,,"VOX, quit",Vogs quit.,ignore,,0.267,0,0,0
+alpha2,en_kokoro9_19_babble_10dB.wav,kokoro:9,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.325,0,0,0
+alpha2,en_kokoro9_20_clean.wav,kokoro:9,clean,en,command,exit,,"VOX, stop",VOX Stop.,exit,,0.234,1,1,0
+alpha2,en_kokoro9_20_echo_15dB.wav,kokoro:9,echo_15dB,en,command,exit,,"VOX, stop",Vog.,ignore,,0.246,0,0,0
+alpha2,en_kokoro9_21_clean.wav,kokoro:9,clean,en,command,exit,,"VOX, goodbye",VOX goodbye.,exit,,0.324,1,1,0
+alpha2,en_kokoro9_21_white_10dB.wav,kokoro:9,white_10dB,en,command,exit,,"VOX, goodbye",VOX gebe.,unknown,,0.255,0,0,0
+alpha2,en_kokoro9_22_clean.wav,kokoro:9,clean,en,invalid,unknown,,"VOX, play some music",VOX play some music.,unknown,,0.332,1,1,0
+alpha2,en_kokoro9_22_babble_10dB.wav,kokoro:9,babble_10dB,en,invalid,unknown,,"VOX, play some music",,ignore,,0.353,0,0,0
+alpha2,en_kokoro9_23_clean.wav,kokoro:9,clean,en,invalid,unknown,,"VOX, turn on the light",VOX turn on the light.,unknown,,0.296,1,1,0
+alpha2,en_kokoro9_23_echo_15dB.wav,kokoro:9,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",The box turn on the light.,ignore,,0.333,0,0,0
+alpha2,en_kokoro9_24_clean.wav,kokoro:9,clean,en,invalid,unknown,,"VOX, what is your name?","Vox, what is your name?",unknown,,0.265,1,1,0
+alpha2,en_kokoro9_24_white_10dB.wav,kokoro:9,white_10dB,en,invalid,unknown,,"VOX, what is your name?","Box, what is your name?",ignore,,0.293,0,0,0
+alpha2,en_kokoro9_25_clean.wav,kokoro:9,clean,en,invalid,unknown,,"VOX, open the door",Vox opened the door.,unknown,,0.260,1,1,0
+alpha2,en_kokoro9_25_babble_10dB.wav,kokoro:9,babble_10dB,en,invalid,unknown,,"VOX, open the door",Vox open the door.,unknown,,0.365,1,1,0
+alpha2,en_kokoro9_26_clean.wav,kokoro:9,clean,en,invalid,unknown,,"VOX, delete my files",VOX delete my files.,unknown,,0.343,1,1,0
+alpha2,en_kokoro9_26_echo_15dB.wav,kokoro:9,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Box delete my files.,ignore,,0.307,0,0,0
+alpha2,en_kokoro9_27_clean.wav,kokoro:9,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.282,0,0,1
+alpha2,en_kokoro9_27_white_10dB.wav,kokoro:9,white_10dB,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.261,0,0,1
+alpha2,en_kokoro9_28_clean.wav,kokoro:9,clean,en,similar,ignore,,"Fox, open Google",Fox Open Google.,open_site,google,0.278,0,0,1
+alpha2,en_kokoro9_28_babble_10dB.wav,kokoro:9,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.334,1,1,0
+alpha2,en_kokoro9_29_clean.wav,kokoro:9,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.282,1,1,0
+alpha2,en_kokoro9_29_echo_15dB.wav,kokoro:9,echo_15dB,en,similar,ignore,,the socks are in the box,The stocks are in the box.,ignore,,0.272,1,1,0
+alpha2,en_kokoro9_30_clean.wav,kokoro:9,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.255,1,1,0
+alpha2,en_kokoro9_30_white_10dB.wav,kokoro:9,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.287,1,1,0
+alpha2,en_kokoro9_31_clean.wav,kokoro:9,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.246,1,1,0
+alpha2,en_kokoro9_31_babble_10dB.wav,kokoro:9,babble_10dB,en,similar,ignore,,he walks and talks,Yeah.,ignore,,0.407,1,1,0
+alpha2,en_kokoro9_32_clean.wav,kokoro:9,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.251,1,1,0
+alpha2,en_kokoro9_32_echo_15dB.wav,kokoro:9,echo_15dB,en,similar,ignore,,the ox is slow,The odds are slow.,ignore,,0.261,1,1,0
+alpha2,en_kokoro9_33_clean.wav,kokoro:9,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.303,1,1,0
+alpha2,en_kokoro9_33_white_10dB.wav,kokoro:9,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.256,1,1,0
+alpha2,en_kokoro9_34_clean.wav,kokoro:9,clean,en,other,ignore,,open Google,Open Googles.,ignore,,0.240,1,1,0
+alpha2,en_kokoro9_34_babble_10dB.wav,kokoro:9,babble_10dB,en,other,ignore,,open Google,Open Google.,ignore,,0.308,1,1,0
+alpha2,en_kokoro9_35_clean.wav,kokoro:9,clean,en,other,ignore,,I will close the bank account,It will close the bank account.,ignore,,0.314,1,1,0
+alpha2,en_kokoro9_35_echo_15dB.wav,kokoro:9,echo_15dB,en,other,ignore,,I will close the bank account,It will close the bank account.,ignore,,0.348,1,1,0
+alpha2,en_kokoro14_00_clean.wav,kokoro:14,clean,en,wake,wake,,VOX,Vox.,wake,,0.197,1,1,0
+alpha2,en_kokoro14_00_white_10dB.wav,kokoro:14,white_10dB,en,wake,wake,,VOX,But.,ignore,,0.239,0,0,0
+alpha2,en_kokoro14_01_clean.wav,kokoro:14,clean,en,command,tell_time,,"VOX, what time is it now?",Box what time is it now?,tell_time,,0.326,1,1,0
+alpha2,en_kokoro14_01_babble_10dB.wav,kokoro:14,babble_10dB,en,command,tell_time,,"VOX, what time is it now?","Box, what time is it now?",tell_time,,0.332,1,1,0
+alpha2,en_kokoro14_02_clean.wav,kokoro:14,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.329,1,1,0
+alpha2,en_kokoro14_02_echo_15dB.wav,kokoro:14,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Fox, what time is it?",tell_time,,0.288,1,1,0
+alpha2,en_kokoro14_03_clean.wav,kokoro:14,clean,en,command,tell_time,,"VOX, what is the time?",Box what is the time?,tell_time,,0.259,1,1,0
+alpha2,en_kokoro14_03_white_10dB.wav,kokoro:14,white_10dB,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.262,1,1,0
+alpha2,en_kokoro14_04_clean.wav,kokoro:14,clean,en,command,tell_date,,"VOX, what day is it today?",Fox what day is it today?,tell_date,,0.305,1,1,0
+alpha2,en_kokoro14_04_babble_10dB.wav,kokoro:14,babble_10dB,en,command,tell_date,,"VOX, what day is it today?",,ignore,,0.343,0,0,0
+alpha2,en_kokoro14_05_clean.wav,kokoro:14,clean,en,command,tell_date,,"VOX, what is the date today?",Box what is the date today?,tell_date,,0.321,1,1,0
+alpha2,en_kokoro14_05_echo_15dB.wav,kokoro:14,echo_15dB,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.292,1,1,0
+alpha2,en_kokoro14_06_clean.wav,kokoro:14,clean,en,command,greet,,"VOX, hi",Fox High.,ignore,,0.219,0,0,0
+alpha2,en_kokoro14_06_white_10dB.wav,kokoro:14,white_10dB,en,command,greet,,"VOX, hi",Box high.,ignore,,0.209,0,0,0
+alpha2,en_kokoro14_07_clean.wav,kokoro:14,clean,en,command,greet,,"VOX, hello",Box hello.,greet,,0.215,1,1,0
+alpha2,en_kokoro14_07_babble_10dB.wav,kokoro:14,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.269,0,0,0
+alpha2,en_kokoro14_08_clean.wav,kokoro:14,clean,en,command,greet,,"VOX, good morning",Box good morning.,greet,,0.261,1,1,0
+alpha2,en_kokoro14_08_echo_15dB.wav,kokoro:14,echo_15dB,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.240,1,1,0
+alpha2,en_kokoro14_09_clean.wav,kokoro:14,clean,en,command,greet,,"VOX, good afternoon",Box good afternoon.,greet,,0.262,1,1,0
+alpha2,en_kokoro14_09_white_10dB.wav,kokoro:14,white_10dB,en,command,greet,,"VOX, good afternoon","Fox, good afternoon.",greet,,0.274,1,1,0
+alpha2,en_kokoro14_10_clean.wav,kokoro:14,clean,en,command,open_site,google,"VOX, open Google",Box open Google.,open_site,google,0.252,1,1,0
+alpha2,en_kokoro14_10_babble_10dB.wav,kokoro:14,babble_10dB,en,command,open_site,google,"VOX, open Google",,ignore,,0.330,0,0,0
+alpha2,en_kokoro14_11_clean.wav,kokoro:14,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box Open Wikipedia.,open_site,wikipedia,0.297,1,1,0
+alpha2,en_kokoro14_11_echo_15dB.wav,kokoro:14,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box open Wikipedia.,open_site,wikipedia,0.308,1,1,0
+alpha2,en_kokoro14_12_clean.wav,kokoro:14,clean,en,command,open_site,youtube,"VOX, open YouTube",Box open y tubi.,ignore,,0.261,0,0,0
+alpha2,en_kokoro14_12_white_10dB.wav,kokoro:14,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",Box open YouTube.,open_site,youtube,0.288,1,1,0
+alpha2,en_kokoro14_13_clean.wav,kokoro:14,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box OpenChat GPT.,open_site,chatgpt,0.376,1,1,0
+alpha2,en_kokoro14_13_babble_10dB.wav,kokoro:14,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat GPT.,open_site,chatgpt,0.397,1,1,0
+alpha2,en_kokoro14_14_clean.wav,kokoro:14,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Box search for moves this weekend.,search,moves this weekend,0.357,0,1,1
+alpha2,en_kokoro14_14_echo_15dB.wav,kokoro:14,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Fox search for movies this weekend.,search,movies this weekend,0.337,1,1,0
+alpha2,en_kokoro14_15_clean.wav,kokoro:14,clean,en,argument,search,flu medicine,"VOX, look for flu medicine",Box look for flu medicine.,search,flu medicine,0.284,1,1,0
+alpha2,en_kokoro14_15_white_10dB.wav,kokoro:14,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",Fox look for free medicine.,search,free medicine,0.334,0,1,1
+alpha2,en_kokoro14_16_clean.wav,kokoro:14,clean,en,argument,search,bus schedule,"VOX, search bus schedule",Box search bus schedule.,search,bus schedule,0.311,1,1,0
+alpha2,en_kokoro14_16_babble_10dB.wav,kokoro:14,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",,ignore,,0.322,0,0,0
+alpha2,en_kokoro14_17_clean.wav,kokoro:14,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",Box search for how to grow tomatoes.,search,how to grow tomatoes,0.311,1,1,0
+alpha2,en_kokoro14_17_echo_15dB.wav,kokoro:14,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",Fox search for how to grow tomatoes.,search,how to grow tomatoes,0.394,1,1,0
+alpha2,en_kokoro14_18_clean.wav,kokoro:14,clean,en,command,exit,,"VOX, exit",Box exit.,exit,,0.254,1,1,0
+alpha2,en_kokoro14_18_white_10dB.wav,kokoro:14,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.226,1,1,0
+alpha2,en_kokoro14_19_clean.wav,kokoro:14,clean,en,command,exit,,"VOX, quit",Fox quit.,exit,,0.232,1,1,0
+alpha2,en_kokoro14_19_babble_10dB.wav,kokoro:14,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.345,0,0,0
+alpha2,en_kokoro14_20_clean.wav,kokoro:14,clean,en,command,exit,,"VOX, stop",Vox stop.,exit,,0.239,1,1,0
+alpha2,en_kokoro14_20_echo_15dB.wav,kokoro:14,echo_15dB,en,command,exit,,"VOX, stop",Walk stuff.,ignore,,0.288,0,0,0
+alpha2,en_kokoro14_21_clean.wav,kokoro:14,clean,en,command,exit,,"VOX, goodbye",Box goodbye.,exit,,0.284,1,1,0
+alpha2,en_kokoro14_21_white_10dB.wav,kokoro:14,white_10dB,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.253,1,1,0
+alpha2,en_kokoro14_22_clean.wav,kokoro:14,clean,en,invalid,unknown,,"VOX, play some music",Fox play some music.,ignore,,0.304,0,0,0
+alpha2,en_kokoro14_22_babble_10dB.wav,kokoro:14,babble_10dB,en,invalid,unknown,,"VOX, play some music",,ignore,,0.368,0,0,0
+alpha2,en_kokoro14_23_clean.wav,kokoro:14,clean,en,invalid,unknown,,"VOX, turn on the light",Box turn on the light.,ignore,,0.273,0,0,0
+alpha2,en_kokoro14_23_echo_15dB.wav,kokoro:14,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",Fox turn on the light.,ignore,,0.296,0,0,0
+alpha2,en_kokoro14_24_clean.wav,kokoro:14,clean,en,invalid,unknown,,"VOX, what is your name?",Box what is your name?,ignore,,0.322,0,0,0
+alpha2,en_kokoro14_24_white_10dB.wav,kokoro:14,white_10dB,en,invalid,unknown,,"VOX, what is your name?","Fox, what is your name?",ignore,,0.291,0,0,0
+alpha2,en_kokoro14_25_clean.wav,kokoro:14,clean,en,invalid,unknown,,"VOX, open the door",Box open the door.,ignore,,0.270,0,0,0
+alpha2,en_kokoro14_25_babble_10dB.wav,kokoro:14,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.321,0,0,0
+alpha2,en_kokoro14_26_clean.wav,kokoro:14,clean,en,invalid,unknown,,"VOX, delete my files",Box delete my files.,ignore,,0.284,0,0,0
+alpha2,en_kokoro14_26_echo_15dB.wav,kokoro:14,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Box delete my files.,ignore,,0.286,0,0,0
+alpha2,en_kokoro14_27_clean.wav,kokoro:14,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.281,0,0,1
+alpha2,en_kokoro14_27_white_10dB.wav,kokoro:14,white_10dB,en,similar,ignore,,"Box, what time is it?",Fox what time is it?,tell_time,,0.280,0,0,1
+alpha2,en_kokoro14_28_clean.wav,kokoro:14,clean,en,similar,ignore,,"Fox, open Google",Box Open Google.,open_site,google,0.311,0,0,1
+alpha2,en_kokoro14_28_babble_10dB.wav,kokoro:14,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.366,1,1,0
+alpha2,en_kokoro14_29_clean.wav,kokoro:14,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.418,1,1,0
+alpha2,en_kokoro14_29_echo_15dB.wav,kokoro:14,echo_15dB,en,similar,ignore,,the socks are in the box,His dogs are in the box.,ignore,,0.325,1,1,0
+alpha2,en_kokoro14_30_clean.wav,kokoro:14,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.295,1,1,0
+alpha2,en_kokoro14_30_white_10dB.wav,kokoro:14,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.257,1,1,0
+alpha2,en_kokoro14_31_clean.wav,kokoro:14,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.263,1,1,0
+alpha2,en_kokoro14_31_babble_10dB.wav,kokoro:14,babble_10dB,en,similar,ignore,,he walks and talks,Yeah.,ignore,,0.284,1,1,0
+alpha2,en_kokoro14_32_clean.wav,kokoro:14,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.251,1,1,0
+alpha2,en_kokoro14_32_echo_15dB.wav,kokoro:14,echo_15dB,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.274,1,1,0
+alpha2,en_kokoro14_33_clean.wav,kokoro:14,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.284,1,1,0
+alpha2,en_kokoro14_33_white_10dB.wav,kokoro:14,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.268,1,1,0
+alpha2,en_kokoro14_34_clean.wav,kokoro:14,clean,en,other,ignore,,open Google,Open Google.,ignore,,0.209,1,1,0
+alpha2,en_kokoro14_34_babble_10dB.wav,kokoro:14,babble_10dB,en,other,ignore,,open Google,,ignore,,0.240,1,1,0
+alpha2,en_kokoro14_35_clean.wav,kokoro:14,clean,en,other,ignore,,I will close the bank account,We'll close the bank account.,ignore,,0.331,1,1,0
+alpha2,en_kokoro14_35_echo_15dB.wav,kokoro:14,echo_15dB,en,other,ignore,,I will close the bank account,We'll close the bank account.,ignore,,0.296,1,1,0
+alpha2,en_kokoro16_00_clean.wav,kokoro:16,clean,en,wake,wake,,VOX,Вакс.,ignore,,0.203,0,0,0
+alpha2,en_kokoro16_00_white_10dB.wav,kokoro:16,white_10dB,en,wake,wake,,VOX,But,ignore,,0.285,0,0,0
+alpha2,en_kokoro16_01_clean.wav,kokoro:16,clean,en,command,tell_time,,"VOX, what time is it now?",Vox what time is it now?,tell_time,,0.328,1,1,0
+alpha2,en_kokoro16_01_babble_10dB.wav,kokoro:16,babble_10dB,en,command,tell_time,,"VOX, what time is it now?",,ignore,,0.403,0,0,0
+alpha2,en_kokoro16_02_clean.wav,kokoro:16,clean,en,command,tell_time,,"VOX, what time is it?",Vox what time is it?,tell_time,,0.287,1,1,0
+alpha2,en_kokoro16_02_echo_15dB.wav,kokoro:16,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Vox, what time is it?",tell_time,,0.298,1,1,0
+alpha2,en_kokoro16_03_clean.wav,kokoro:16,clean,en,command,tell_time,,"VOX, what is the time?",Vox what is the time?,tell_time,,0.287,1,1,0
+alpha2,en_kokoro16_03_white_10dB.wav,kokoro:16,white_10dB,en,command,tell_time,,"VOX, what is the time?","Box, what is the time?",tell_time,,0.300,1,1,0
+alpha2,en_kokoro16_04_clean.wav,kokoro:16,clean,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.332,1,1,0
+alpha2,en_kokoro16_04_babble_10dB.wav,kokoro:16,babble_10dB,en,command,tell_date,,"VOX, what day is it today?",,ignore,,0.357,0,0,0
+alpha2,en_kokoro16_05_clean.wav,kokoro:16,clean,en,command,tell_date,,"VOX, what is the date today?",VOX what is the date today?,tell_date,,0.353,1,1,0
+alpha2,en_kokoro16_05_echo_15dB.wav,kokoro:16,echo_15dB,en,command,tell_date,,"VOX, what is the date today?","Box, what is the date today?",tell_date,,0.361,1,1,0
+alpha2,en_kokoro16_06_clean.wav,kokoro:16,clean,en,command,greet,,"VOX, hi",VOX High.,unknown,,0.254,0,0,0
+alpha2,en_kokoro16_06_white_10dB.wav,kokoro:16,white_10dB,en,command,greet,,"VOX, hi",Box high.,ignore,,0.251,0,0,0
+alpha2,en_kokoro16_07_clean.wav,kokoro:16,clean,en,command,greet,,"VOX, hello",VOX Hello,greet,,0.347,1,1,0
+alpha2,en_kokoro16_07_babble_10dB.wav,kokoro:16,babble_10dB,en,command,greet,,"VOX, hello",Yeah.,ignore,,0.323,0,0,0
+alpha2,en_kokoro16_08_clean.wav,kokoro:16,clean,en,command,greet,,"VOX, good morning","VOX, good morning.",greet,,0.307,1,1,0
+alpha2,en_kokoro16_08_echo_15dB.wav,kokoro:16,echo_15dB,en,command,greet,,"VOX, good morning","Vox, good morning.",greet,,0.269,1,1,0
+alpha2,en_kokoro16_09_clean.wav,kokoro:16,clean,en,command,greet,,"VOX, good afternoon","VOX, good afternoon.",greet,,0.312,1,1,0
+alpha2,en_kokoro16_09_white_10dB.wav,kokoro:16,white_10dB,en,command,greet,,"VOX, good afternoon",Box good afternoon.,greet,,0.357,1,1,0
+alpha2,en_kokoro16_10_clean.wav,kokoro:16,clean,en,command,open_site,google,"VOX, open Google",VOX Open Google.,open_site,google,0.334,1,1,0
+alpha2,en_kokoro16_10_babble_10dB.wav,kokoro:16,babble_10dB,en,command,open_site,google,"VOX, open Google",,ignore,,0.376,0,0,0
+alpha2,en_kokoro16_11_clean.wav,kokoro:16,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",VOX Open Wikipedia.,open_site,wikipedia,0.297,1,1,0
+alpha2,en_kokoro16_11_echo_15dB.wav,kokoro:16,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",VOX Open Wikipedia.,open_site,wikipedia,0.322,1,1,0
+alpha2,en_kokoro16_12_clean.wav,kokoro:16,clean,en,command,open_site,youtube,"VOX, open YouTube",VOX Open YouTube.,open_site,youtube,0.321,1,1,0
+alpha2,en_kokoro16_12_white_10dB.wav,kokoro:16,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",Box open YouTube.,open_site,youtube,0.353,1,1,0
+alpha2,en_kokoro16_13_clean.wav,kokoro:16,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",VOX OpenChat GPT.,open_site,chatgpt,0.327,1,1,0
+alpha2,en_kokoro16_13_babble_10dB.wav,kokoro:16,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.412,0,0,0
+alpha2,en_kokoro16_14_clean.wav,kokoro:16,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",VOX search for movies this weekend.,search,movies this weekend,0.462,1,1,0
+alpha2,en_kokoro16_14_echo_15dB.wav,kokoro:16,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Box search for movies this weekend.,search,movies this weekend,0.371,1,1,0
+alpha2,en_kokoro16_15_clean.wav,kokoro:16,clean,en,argument,search,flu medicine,"VOX, look for flu medicine",VOX look for flu medicine.,search,flu medicine,0.324,1,1,0
+alpha2,en_kokoro16_15_white_10dB.wav,kokoro:16,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",Box look for free medicine.,search,free medicine,0.353,0,1,1
+alpha2,en_kokoro16_16_clean.wav,kokoro:16,clean,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.342,1,1,0
+alpha2,en_kokoro16_16_babble_10dB.wav,kokoro:16,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",,ignore,,0.418,0,0,0
+alpha2,en_kokoro16_17_clean.wav,kokoro:16,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",VOX search for how to grow tomatoes.,search,how to grow tomatoes,0.406,1,1,0
+alpha2,en_kokoro16_17_echo_15dB.wav,kokoro:16,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",Box search for how to grow tomatoes.,search,how to grow tomatoes,0.428,1,1,0
+alpha2,en_kokoro16_18_clean.wav,kokoro:16,clean,en,command,exit,,"VOX, exit",VOX exit.,exit,,0.292,1,1,0
+alpha2,en_kokoro16_18_white_10dB.wav,kokoro:16,white_10dB,en,command,exit,,"VOX, exit",Box exit.,exit,,0.286,1,1,0
+alpha2,en_kokoro16_19_clean.wav,kokoro:16,clean,en,command,exit,,"VOX, quit",Vox quit.,exit,,0.297,1,1,0
+alpha2,en_kokoro16_19_babble_10dB.wav,kokoro:16,babble_10dB,en,command,exit,,"VOX, quit",Yeah.,ignore,,0.334,0,0,0
+alpha2,en_kokoro16_20_clean.wav,kokoro:16,clean,en,command,exit,,"VOX, stop",VOX Stop.,exit,,0.275,1,1,0
+alpha2,en_kokoro16_20_echo_15dB.wav,kokoro:16,echo_15dB,en,command,exit,,"VOX, stop",Bug stop.,ignore,,0.258,0,0,0
+alpha2,en_kokoro16_21_clean.wav,kokoro:16,clean,en,command,exit,,"VOX, goodbye",VOX Goodbye.,exit,,0.276,1,1,0
+alpha2,en_kokoro16_21_white_10dB.wav,kokoro:16,white_10dB,en,command,exit,,"VOX, goodbye",Box goodbye.,exit,,0.359,1,1,0
+alpha2,en_kokoro16_22_clean.wav,kokoro:16,clean,en,invalid,unknown,,"VOX, play some music",VOX play some music.,unknown,,0.331,1,1,0
+alpha2,en_kokoro16_22_babble_10dB.wav,kokoro:16,babble_10dB,en,invalid,unknown,,"VOX, play some music",,ignore,,0.420,0,0,0
+alpha2,en_kokoro16_23_clean.wav,kokoro:16,clean,en,invalid,unknown,,"VOX, turn on the light",Vox turn on the light.,unknown,,0.284,1,1,0
+alpha2,en_kokoro16_23_echo_15dB.wav,kokoro:16,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",Box turn on the light.,ignore,,0.401,0,0,0
+alpha2,en_kokoro16_24_clean.wav,kokoro:16,clean,en,invalid,unknown,,"VOX, what is your name?",Vox what is your name?,unknown,,0.327,1,1,0
+alpha2,en_kokoro16_24_white_10dB.wav,kokoro:16,white_10dB,en,invalid,unknown,,"VOX, what is your name?","Box, what is your name?",ignore,,0.290,0,0,0
+alpha2,en_kokoro16_25_clean.wav,kokoro:16,clean,en,invalid,unknown,,"VOX, open the door",Vox opened the door.,unknown,,0.348,1,1,0
+alpha2,en_kokoro16_25_babble_10dB.wav,kokoro:16,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.362,0,0,0
+alpha2,en_kokoro16_26_clean.wav,kokoro:16,clean,en,invalid,unknown,,"VOX, delete my files",VOX delete my files.,unknown,,0.362,1,1,0
+alpha2,en_kokoro16_26_echo_15dB.wav,kokoro:16,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Box delete my files.,ignore,,0.278,0,0,0
+alpha2,en_kokoro16_27_clean.wav,kokoro:16,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.309,0,0,1
+alpha2,en_kokoro16_27_white_10dB.wav,kokoro:16,white_10dB,en,similar,ignore,,"Box, what time is it?","Box, what time is it?",tell_time,,0.285,0,0,1
+alpha2,en_kokoro16_28_clean.wav,kokoro:16,clean,en,similar,ignore,,"Fox, open Google",Fox Open Google.,open_site,google,0.310,0,0,1
+alpha2,en_kokoro16_28_babble_10dB.wav,kokoro:16,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.371,1,1,0
+alpha2,en_kokoro16_29_clean.wav,kokoro:16,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.319,1,1,0
+alpha2,en_kokoro16_29_echo_15dB.wav,kokoro:16,echo_15dB,en,similar,ignore,,the socks are in the box,The stocks are in the box.,ignore,,0.330,1,1,0
+alpha2,en_kokoro16_30_clean.wav,kokoro:16,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.310,1,1,0
+alpha2,en_kokoro16_30_white_10dB.wav,kokoro:16,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.282,1,1,0
+alpha2,en_kokoro16_31_clean.wav,kokoro:16,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.290,1,1,0
+alpha2,en_kokoro16_31_babble_10dB.wav,kokoro:16,babble_10dB,en,similar,ignore,,he walks and talks,,ignore,,0.380,1,1,0
+alpha2,en_kokoro16_32_clean.wav,kokoro:16,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.316,1,1,0
+alpha2,en_kokoro16_32_echo_15dB.wav,kokoro:16,echo_15dB,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.299,1,1,0
+alpha2,en_kokoro16_33_clean.wav,kokoro:16,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.284,1,1,0
+alpha2,en_kokoro16_33_white_10dB.wav,kokoro:16,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.306,1,1,0
+alpha2,en_kokoro16_34_clean.wav,kokoro:16,clean,en,other,ignore,,open Google,Open Google.,ignore,,0.258,1,1,0
+alpha2,en_kokoro16_34_babble_10dB.wav,kokoro:16,babble_10dB,en,other,ignore,,open Google,Open Google.,ignore,,0.312,1,1,0
+alpha2,en_kokoro16_35_clean.wav,kokoro:16,clean,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.351,1,1,0
+alpha2,en_kokoro16_35_echo_15dB.wav,kokoro:16,echo_15dB,en,other,ignore,,I will close the bank account,and we'll close the bank account.,ignore,,0.313,1,1,0
+alpha2,en_kokoro21_00_clean.wav,kokoro:21,clean,en,wake,wake,,VOX,Vox.,wake,,0.213,1,1,0
+alpha2,en_kokoro21_00_white_10dB.wav,kokoro:21,white_10dB,en,wake,wake,,VOX,The boxy.,ignore,,0.243,0,0,0
+alpha2,en_kokoro21_01_clean.wav,kokoro:21,clean,en,command,tell_time,,"VOX, what time is it now?",Vox what time is it now?,tell_time,,0.322,1,1,0
+alpha2,en_kokoro21_01_babble_10dB.wav,kokoro:21,babble_10dB,en,command,tell_time,,"VOX, what time is it now?","Fox, what time is it now?",tell_time,,0.343,1,1,0
+alpha2,en_kokoro21_02_clean.wav,kokoro:21,clean,en,command,tell_time,,"VOX, what time is it?",Vox what time is it?,tell_time,,0.357,1,1,0
+alpha2,en_kokoro21_02_echo_15dB.wav,kokoro:21,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Box, what time is it?",tell_time,,0.347,1,1,0
+alpha2,en_kokoro21_03_clean.wav,kokoro:21,clean,en,command,tell_time,,"VOX, what is the time?",Vox what is the time?,tell_time,,0.413,1,1,0
+alpha2,en_kokoro21_03_white_10dB.wav,kokoro:21,white_10dB,en,command,tell_time,,"VOX, what is the time?",Vox what is the time?,tell_time,,0.313,1,1,0
+alpha2,en_kokoro21_04_clean.wav,kokoro:21,clean,en,command,tell_date,,"VOX, what day is it today?",Vox what day is it today?,tell_date,,0.303,1,1,0
+alpha2,en_kokoro21_04_babble_10dB.wav,kokoro:21,babble_10dB,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.372,1,1,0
+alpha2,en_kokoro21_05_clean.wav,kokoro:21,clean,en,command,tell_date,,"VOX, what is the date today?",Vox what is the date today?,tell_date,,0.356,1,1,0
+alpha2,en_kokoro21_05_echo_15dB.wav,kokoro:21,echo_15dB,en,command,tell_date,,"VOX, what is the date today?","VOX, what is the date today?",tell_date,,0.322,1,1,0
+alpha2,en_kokoro21_06_clean.wav,kokoro:21,clean,en,command,greet,,"VOX, hi",Vox high.,unknown,,0.248,0,0,0
+alpha2,en_kokoro21_06_white_10dB.wav,kokoro:21,white_10dB,en,command,greet,,"VOX, hi",Vox high.,unknown,,0.230,0,0,0
+alpha2,en_kokoro21_07_clean.wav,kokoro:21,clean,en,command,greet,,"VOX, hello",Vox hello.,greet,,0.245,1,1,0
+alpha2,en_kokoro21_07_babble_10dB.wav,kokoro:21,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.305,0,0,0
+alpha2,en_kokoro21_08_clean.wav,kokoro:21,clean,en,command,greet,,"VOX, good morning",Vox good morning.,greet,,0.336,1,1,0
+alpha2,en_kokoro21_08_echo_15dB.wav,kokoro:21,echo_15dB,en,command,greet,,"VOX, good morning","Vox, good morning.",greet,,0.289,1,1,0
+alpha2,en_kokoro21_09_clean.wav,kokoro:21,clean,en,command,greet,,"VOX, good afternoon",Vox good afternoon.,greet,,0.303,1,1,0
+alpha2,en_kokoro21_09_white_10dB.wav,kokoro:21,white_10dB,en,command,greet,,"VOX, good afternoon",Vox good afternoon.,greet,,0.351,1,1,0
+alpha2,en_kokoro21_10_clean.wav,kokoro:21,clean,en,command,open_site,google,"VOX, open Google",VOX Open Google.,open_site,google,0.283,1,1,0
+alpha2,en_kokoro21_10_babble_10dB.wav,kokoro:21,babble_10dB,en,command,open_site,google,"VOX, open Google",Vox Open Google.,open_site,google,0.332,1,1,0
+alpha2,en_kokoro21_11_clean.wav,kokoro:21,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Vox Open Wikipedia.,open_site,wikipedia,0.370,1,1,0
+alpha2,en_kokoro21_11_echo_15dB.wav,kokoro:21,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Vox Open Wikipedia.,open_site,wikipedia,0.336,1,1,0
+alpha2,en_kokoro21_12_clean.wav,kokoro:21,clean,en,command,open_site,youtube,"VOX, open YouTube",Vox Open YouTube.,open_site,youtube,0.321,1,1,0
+alpha2,en_kokoro21_12_white_10dB.wav,kokoro:21,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",VOX Open YouTube.,open_site,youtube,0.386,1,1,0
+alpha2,en_kokoro21_13_clean.wav,kokoro:21,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Vox OpenChat GPT.,open_site,chatgpt,0.351,1,1,0
+alpha2,en_kokoro21_13_babble_10dB.wav,kokoro:21,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Vox open chat GTT.,open_site,chatgpt,0.447,1,1,0
+alpha2,en_kokoro21_14_clean.wav,kokoro:21,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Vox search for movies this weekend.,search,movies this weekend,0.348,1,1,0
+alpha2,en_kokoro21_14_echo_15dB.wav,kokoro:21,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Vox search for movies this weekend.,search,movies this weekend,0.385,1,1,0
+alpha2,en_kokoro21_15_clean.wav,kokoro:21,clean,en,argument,search,flu medicine,"VOX, look for flu medicine",Vox look for flu medicine.,search,flu medicine,0.346,1,1,0
+alpha2,en_kokoro21_15_white_10dB.wav,kokoro:21,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",VOX look for flu medicine.,search,flu medicine,0.363,1,1,0
+alpha2,en_kokoro21_16_clean.wav,kokoro:21,clean,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.282,1,1,0
+alpha2,en_kokoro21_16_babble_10dB.wav,kokoro:21,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.408,1,1,0
+alpha2,en_kokoro21_17_clean.wav,kokoro:21,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",VOX search for how to grow tomatoes.,search,how to grow tomatoes,0.428,1,1,0
+alpha2,en_kokoro21_17_echo_15dB.wav,kokoro:21,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",VOX search for how to grow tomatoes.,search,how to grow tomatoes,0.412,1,1,0
+alpha2,en_kokoro21_18_clean.wav,kokoro:21,clean,en,command,exit,,"VOX, exit",Vox exit.,exit,,0.337,1,1,0
+alpha2,en_kokoro21_18_white_10dB.wav,kokoro:21,white_10dB,en,command,exit,,"VOX, exit",VOX exit.,exit,,0.319,1,1,0
+alpha2,en_kokoro21_19_clean.wav,kokoro:21,clean,en,command,exit,,"VOX, quit",VOX quit.,exit,,0.267,1,1,0
+alpha2,en_kokoro21_19_babble_10dB.wav,kokoro:21,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.292,0,0,0
+alpha2,en_kokoro21_20_clean.wav,kokoro:21,clean,en,command,exit,,"VOX, stop",Vox is up.,unknown,,0.254,0,0,0
+alpha2,en_kokoro21_20_echo_15dB.wav,kokoro:21,echo_15dB,en,command,exit,,"VOX, stop",The books are still.,ignore,,0.235,0,0,0
+alpha2,en_kokoro21_21_clean.wav,kokoro:21,clean,en,command,exit,,"VOX, goodbye",Vox goodbye.,exit,,0.270,1,1,0
+alpha2,en_kokoro21_21_white_10dB.wav,kokoro:21,white_10dB,en,command,exit,,"VOX, goodbye","Vox, goodbye.",exit,,0.357,1,1,0
+alpha2,en_kokoro21_22_clean.wav,kokoro:21,clean,en,invalid,unknown,,"VOX, play some music",Vox play some music.,unknown,,0.297,1,1,0
+alpha2,en_kokoro21_22_babble_10dB.wav,kokoro:21,babble_10dB,en,invalid,unknown,,"VOX, play some music",Vox play some music.,unknown,,0.395,1,1,0
+alpha2,en_kokoro21_23_clean.wav,kokoro:21,clean,en,invalid,unknown,,"VOX, turn on the light",VOX turn on the light.,unknown,,0.299,1,1,0
+alpha2,en_kokoro21_23_echo_15dB.wav,kokoro:21,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",Box turn on the light.,ignore,,0.261,0,0,0
+alpha2,en_kokoro21_24_clean.wav,kokoro:21,clean,en,invalid,unknown,,"VOX, what is your name?",Vox what is your name?,unknown,,0.350,1,1,0
+alpha2,en_kokoro21_24_white_10dB.wav,kokoro:21,white_10dB,en,invalid,unknown,,"VOX, what is your name?","VOX, what is your name?",unknown,,0.346,1,1,0
+alpha2,en_kokoro21_25_clean.wav,kokoro:21,clean,en,invalid,unknown,,"VOX, open the door",Vox open the door.,unknown,,0.322,1,1,0
+alpha2,en_kokoro21_25_babble_10dB.wav,kokoro:21,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.397,0,0,0
+alpha2,en_kokoro21_26_clean.wav,kokoro:21,clean,en,invalid,unknown,,"VOX, delete my files",Vox delete my files.,unknown,,0.294,1,1,0
+alpha2,en_kokoro21_26_echo_15dB.wav,kokoro:21,echo_15dB,en,invalid,unknown,,"VOX, delete my files",VOX delete my files.,unknown,,0.331,1,1,0
+alpha2,en_kokoro21_27_clean.wav,kokoro:21,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.343,0,0,1
+alpha2,en_kokoro21_27_white_10dB.wav,kokoro:21,white_10dB,en,similar,ignore,,"Box, what time is it?","Fox, what time is it?",tell_time,,0.343,0,0,1
+alpha2,en_kokoro21_28_clean.wav,kokoro:21,clean,en,similar,ignore,,"Fox, open Google",Fox Open Google.,open_site,google,0.292,0,0,1
+alpha2,en_kokoro21_28_babble_10dB.wav,kokoro:21,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.322,1,1,0
+alpha2,en_kokoro21_29_clean.wav,kokoro:21,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.291,1,1,0
+alpha2,en_kokoro21_29_echo_15dB.wav,kokoro:21,echo_15dB,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.312,1,1,0
+alpha2,en_kokoro21_30_clean.wav,kokoro:21,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.303,1,1,0
+alpha2,en_kokoro21_30_white_10dB.wav,kokoro:21,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.306,1,1,0
+alpha2,en_kokoro21_31_clean.wav,kokoro:21,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.282,1,1,0
+alpha2,en_kokoro21_31_babble_10dB.wav,kokoro:21,babble_10dB,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.340,1,1,0
+alpha2,en_kokoro21_32_clean.wav,kokoro:21,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.321,1,1,0
+alpha2,en_kokoro21_32_echo_15dB.wav,kokoro:21,echo_15dB,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.337,1,1,0
+alpha2,en_kokoro21_33_clean.wav,kokoro:21,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.293,1,1,0
+alpha2,en_kokoro21_33_white_10dB.wav,kokoro:21,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.375,1,1,0
+alpha2,en_kokoro21_34_clean.wav,kokoro:21,clean,en,other,ignore,,open Google,Open Googles.,ignore,,0.297,1,1,0
+alpha2,en_kokoro21_34_babble_10dB.wav,kokoro:21,babble_10dB,en,other,ignore,,open Google,,ignore,,0.259,1,1,0
+alpha2,en_kokoro21_35_clean.wav,kokoro:21,clean,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.389,1,1,0
+alpha2,en_kokoro21_35_echo_15dB.wav,kokoro:21,echo_15dB,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.377,1,1,0
+alpha2,en_kokoro22_00_clean.wav,kokoro:22,clean,en,wake,wake,,VOX,Voxed.,ignore,,0.288,0,0,0
+alpha2,en_kokoro22_00_white_10dB.wav,kokoro:22,white_10dB,en,wake,wake,,VOX,Voxy.,ignore,,0.210,0,0,0
+alpha2,en_kokoro22_01_clean.wav,kokoro:22,clean,en,command,tell_time,,"VOX, what time is it now?",Vox what time is it now?,tell_time,,0.349,1,1,0
+alpha2,en_kokoro22_01_babble_10dB.wav,kokoro:22,babble_10dB,en,command,tell_time,,"VOX, what time is it now?","Vox, what time is it now?",tell_time,,0.375,1,1,0
+alpha2,en_kokoro22_02_clean.wav,kokoro:22,clean,en,command,tell_time,,"VOX, what time is it?",Vox what time is it?,tell_time,,0.284,1,1,0
+alpha2,en_kokoro22_02_echo_15dB.wav,kokoro:22,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Box, what time is it?",tell_time,,0.328,1,1,0
+alpha2,en_kokoro22_03_clean.wav,kokoro:22,clean,en,command,tell_time,,"VOX, what is the time?",Vox what is the time?,tell_time,,0.307,1,1,0
+alpha2,en_kokoro22_03_white_10dB.wav,kokoro:22,white_10dB,en,command,tell_time,,"VOX, what is the time?","Vox, what is the time?",tell_time,,0.354,1,1,0
+alpha2,en_kokoro22_04_clean.wav,kokoro:22,clean,en,command,tell_date,,"VOX, what day is it today?",Vox what day is it today?,tell_date,,0.379,1,1,0
+alpha2,en_kokoro22_04_babble_10dB.wav,kokoro:22,babble_10dB,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.396,1,1,0
+alpha2,en_kokoro22_05_clean.wav,kokoro:22,clean,en,command,tell_date,,"VOX, what is the date today?",Vox what is the date today?,tell_date,,0.355,1,1,0
+alpha2,en_kokoro22_05_echo_15dB.wav,kokoro:22,echo_15dB,en,command,tell_date,,"VOX, what is the date today?",Box What is the date today?,tell_date,,0.364,1,1,0
+alpha2,en_kokoro22_06_clean.wav,kokoro:22,clean,en,command,greet,,"VOX, hi",Vox high.,unknown,,0.280,0,0,0
+alpha2,en_kokoro22_06_white_10dB.wav,kokoro:22,white_10dB,en,command,greet,,"VOX, hi",Box high.,ignore,,0.220,0,0,0
+alpha2,en_kokoro22_07_clean.wav,kokoro:22,clean,en,command,greet,,"VOX, hello",VOX Hello.,greet,,0.328,1,1,0
+alpha2,en_kokoro22_07_babble_10dB.wav,kokoro:22,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.316,0,0,0
+alpha2,en_kokoro22_08_clean.wav,kokoro:22,clean,en,command,greet,,"VOX, good morning",Vox good morning.,greet,,0.286,1,1,0
+alpha2,en_kokoro22_08_echo_15dB.wav,kokoro:22,echo_15dB,en,command,greet,,"VOX, good morning",Vox Good Morning.,greet,,0.367,1,1,0
+alpha2,en_kokoro22_09_clean.wav,kokoro:22,clean,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.321,1,1,0
+alpha2,en_kokoro22_09_white_10dB.wav,kokoro:22,white_10dB,en,command,greet,,"VOX, good afternoon","VOX, good afternoon.",greet,,0.360,1,1,0
+alpha2,en_kokoro22_10_clean.wav,kokoro:22,clean,en,command,open_site,google,"VOX, open Google",Vox Open Google.,open_site,google,0.316,1,1,0
+alpha2,en_kokoro22_10_babble_10dB.wav,kokoro:22,babble_10dB,en,command,open_site,google,"VOX, open Google",,ignore,,0.418,0,0,0
+alpha2,en_kokoro22_11_clean.wav,kokoro:22,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Vox Open Wikipedia.,open_site,wikipedia,0.399,1,1,0
+alpha2,en_kokoro22_11_echo_15dB.wav,kokoro:22,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box open Wikipedia.,open_site,wikipedia,0.390,1,1,0
+alpha2,en_kokoro22_12_clean.wav,kokoro:22,clean,en,command,open_site,youtube,"VOX, open YouTube",Vox Open YouTube.,open_site,youtube,0.426,1,1,0
+alpha2,en_kokoro22_12_white_10dB.wav,kokoro:22,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",Box open youtube.,open_site,youtube,0.361,1,1,0
+alpha2,en_kokoro22_13_clean.wav,kokoro:22,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Vox OpenChat GPT.,open_site,chatgpt,0.359,1,1,0
+alpha2,en_kokoro22_13_babble_10dB.wav,kokoro:22,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.431,0,0,0
+alpha2,en_kokoro22_14_clean.wav,kokoro:22,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Vox search for movies this weekend.,search,movies this weekend,0.411,1,1,0
+alpha2,en_kokoro22_14_echo_15dB.wav,kokoro:22,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Vox search for movies this weekend.,search,movies this weekend,0.432,1,1,0
+alpha2,en_kokoro22_15_clean.wav,kokoro:22,clean,en,argument,search,flu medicine,"VOX, look for flu medicine",Vox look for flu medicine.,search,flu medicine,0.355,1,1,0
+alpha2,en_kokoro22_15_white_10dB.wav,kokoro:22,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",Vox look for flu medicine.,search,flu medicine,0.331,1,1,0
+alpha2,en_kokoro22_16_clean.wav,kokoro:22,clean,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.357,1,1,0
+alpha2,en_kokoro22_16_babble_10dB.wav,kokoro:22,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",,ignore,,0.416,0,0,0
+alpha2,en_kokoro22_17_clean.wav,kokoro:22,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",VOX search for how to grow tomatoes.,search,how to grow tomatoes,0.415,1,1,0
+alpha2,en_kokoro22_17_echo_15dB.wav,kokoro:22,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",Vox search for how to grow tomatoes.,search,how to grow tomatoes,0.414,1,1,0
+alpha2,en_kokoro22_18_clean.wav,kokoro:22,clean,en,command,exit,,"VOX, exit",Vox exit.,exit,,0.309,1,1,0
+alpha2,en_kokoro22_18_white_10dB.wav,kokoro:22,white_10dB,en,command,exit,,"VOX, exit",Vox the egg theater.,unknown,,0.340,0,0,0
+alpha2,en_kokoro22_19_clean.wav,kokoro:22,clean,en,command,exit,,"VOX, quit",VOX quit,exit,,0.262,1,1,0
+alpha2,en_kokoro22_19_babble_10dB.wav,kokoro:22,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.349,0,0,0
+alpha2,en_kokoro22_20_clean.wav,kokoro:22,clean,en,command,exit,,"VOX, stop",Vox stopy.,exit,,0.303,1,1,0
+alpha2,en_kokoro22_20_echo_15dB.wav,kokoro:22,echo_15dB,en,command,exit,,"VOX, stop",The box is stopping.,ignore,,0.312,0,0,0
+alpha2,en_kokoro22_21_clean.wav,kokoro:22,clean,en,command,exit,,"VOX, goodbye",Vox goodbye.,exit,,0.305,1,1,0
+alpha2,en_kokoro22_21_white_10dB.wav,kokoro:22,white_10dB,en,command,exit,,"VOX, goodbye",Vox goodbye.,exit,,0.279,1,1,0
+alpha2,en_kokoro22_22_clean.wav,kokoro:22,clean,en,invalid,unknown,,"VOX, play some music",Vox play some music.,unknown,,0.365,1,1,0
+alpha2,en_kokoro22_22_babble_10dB.wav,kokoro:22,babble_10dB,en,invalid,unknown,,"VOX, play some music",,ignore,,0.400,0,0,0
+alpha2,en_kokoro22_23_clean.wav,kokoro:22,clean,en,invalid,unknown,,"VOX, turn on the light",VOX turn on the light.,unknown,,0.302,1,1,0
+alpha2,en_kokoro22_23_echo_15dB.wav,kokoro:22,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",Vox turn on the light.,unknown,,0.327,1,1,0
+alpha2,en_kokoro22_24_clean.wav,kokoro:22,clean,en,invalid,unknown,,"VOX, what is your name?",Vox what is your name?,unknown,,0.333,1,1,0
+alpha2,en_kokoro22_24_white_10dB.wav,kokoro:22,white_10dB,en,invalid,unknown,,"VOX, what is your name?","Vox, what is your name?",unknown,,0.309,1,1,0
+alpha2,en_kokoro22_25_clean.wav,kokoro:22,clean,en,invalid,unknown,,"VOX, open the door",VOX opened the door.,unknown,,0.316,1,1,0
+alpha2,en_kokoro22_25_babble_10dB.wav,kokoro:22,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.380,0,0,0
+alpha2,en_kokoro22_26_clean.wav,kokoro:22,clean,en,invalid,unknown,,"VOX, delete my files",Vox delete my files.,unknown,,0.388,1,1,0
+alpha2,en_kokoro22_26_echo_15dB.wav,kokoro:22,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Box delete my file.,ignore,,0.356,0,0,0
+alpha2,en_kokoro22_27_clean.wav,kokoro:22,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.277,0,0,1
+alpha2,en_kokoro22_27_white_10dB.wav,kokoro:22,white_10dB,en,similar,ignore,,"Box, what time is it?","Box, what time is it?",tell_time,,0.308,0,0,1
+alpha2,en_kokoro22_28_clean.wav,kokoro:22,clean,en,similar,ignore,,"Fox, open Google",Fox Open Google.,open_site,google,0.302,0,0,1
+alpha2,en_kokoro22_28_babble_10dB.wav,kokoro:22,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.424,1,1,0
+alpha2,en_kokoro22_29_clean.wav,kokoro:22,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.358,1,1,0
+alpha2,en_kokoro22_29_echo_15dB.wav,kokoro:22,echo_15dB,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.350,1,1,0
+alpha2,en_kokoro22_30_clean.wav,kokoro:22,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.327,1,1,0
+alpha2,en_kokoro22_30_white_10dB.wav,kokoro:22,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.354,1,1,0
+alpha2,en_kokoro22_31_clean.wav,kokoro:22,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.311,1,1,0
+alpha2,en_kokoro22_31_babble_10dB.wav,kokoro:22,babble_10dB,en,similar,ignore,,he walks and talks,Yeah.,ignore,,0.342,1,1,0
+alpha2,en_kokoro22_32_clean.wav,kokoro:22,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.338,1,1,0
+alpha2,en_kokoro22_32_echo_15dB.wav,kokoro:22,echo_15dB,en,similar,ignore,,the ox is slow,The ox is slain.,ignore,,0.283,1,1,0
+alpha2,en_kokoro22_33_clean.wav,kokoro:22,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.289,1,1,0
+alpha2,en_kokoro22_33_white_10dB.wav,kokoro:22,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.271,1,1,0
+alpha2,en_kokoro22_34_clean.wav,kokoro:22,clean,en,other,ignore,,open Google,Open Googles.,ignore,,0.300,1,1,0
+alpha2,en_kokoro22_34_babble_10dB.wav,kokoro:22,babble_10dB,en,other,ignore,,open Google,,ignore,,0.253,1,1,0
+alpha2,en_kokoro22_35_clean.wav,kokoro:22,clean,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.430,1,1,0
+alpha2,en_kokoro22_35_echo_15dB.wav,kokoro:22,echo_15dB,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.304,1,1,0
+alpha2,en_kokoro26_00_clean.wav,kokoro:26,clean,en,wake,wake,,VOX,Vogue.,ignore,,0.213,0,0,0
+alpha2,en_kokoro26_00_white_10dB.wav,kokoro:26,white_10dB,en,wake,wake,,VOX,Volt.,ignore,,0.297,0,0,0
+alpha2,en_kokoro26_01_clean.wav,kokoro:26,clean,en,command,tell_time,,"VOX, what time is it now?",Vox what time is it now?,tell_time,,0.373,1,1,0
+alpha2,en_kokoro26_01_babble_10dB.wav,kokoro:26,babble_10dB,en,command,tell_time,,"VOX, what time is it now?",,ignore,,0.440,0,0,0
+alpha2,en_kokoro26_02_clean.wav,kokoro:26,clean,en,command,tell_time,,"VOX, what time is it?","Vox, what time is it?",tell_time,,0.324,1,1,0
+alpha2,en_kokoro26_02_echo_15dB.wav,kokoro:26,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Vox, what time is it?",tell_time,,0.423,1,1,0
+alpha2,en_kokoro26_03_clean.wav,kokoro:26,clean,en,command,tell_time,,"VOX, what is the time?","Vox, what is the time?",tell_time,,0.389,1,1,0
+alpha2,en_kokoro26_03_white_10dB.wav,kokoro:26,white_10dB,en,command,tell_time,,"VOX, what is the time?","Box, what is the time?",tell_time,,0.395,1,1,0
+alpha2,en_kokoro26_04_clean.wav,kokoro:26,clean,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.443,1,1,0
+alpha2,en_kokoro26_04_babble_10dB.wav,kokoro:26,babble_10dB,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.561,1,1,0
+alpha2,en_kokoro26_05_clean.wav,kokoro:26,clean,en,command,tell_date,,"VOX, what is the date today?","Vox, what is the date today?",tell_date,,0.443,1,1,0
+alpha2,en_kokoro26_05_echo_15dB.wav,kokoro:26,echo_15dB,en,command,tell_date,,"VOX, what is the date today?","Box, what is the date today?",tell_date,,0.424,1,1,0
+alpha2,en_kokoro26_06_clean.wav,kokoro:26,clean,en,command,greet,,"VOX, hi",Vox High.,unknown,,0.368,0,0,0
+alpha2,en_kokoro26_06_white_10dB.wav,kokoro:26,white_10dB,en,command,greet,,"VOX, hi",Box high.,ignore,,0.361,0,0,0
+alpha2,en_kokoro26_07_clean.wav,kokoro:26,clean,en,command,greet,,"VOX, hello",Vox Hello.,greet,,0.343,1,1,0
+alpha2,en_kokoro26_07_babble_10dB.wav,kokoro:26,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.318,0,0,0
+alpha2,en_kokoro26_08_clean.wav,kokoro:26,clean,en,command,greet,,"VOX, good morning","Vox, good morning.",greet,,0.306,1,1,0
+alpha2,en_kokoro26_08_echo_15dB.wav,kokoro:26,echo_15dB,en,command,greet,,"VOX, good morning","Knox, good morning.",ignore,,0.319,0,0,0
+alpha2,en_kokoro26_09_clean.wav,kokoro:26,clean,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.337,1,1,0
+alpha2,en_kokoro26_09_white_10dB.wav,kokoro:26,white_10dB,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.363,1,1,0
+alpha2,en_kokoro26_10_clean.wav,kokoro:26,clean,en,command,open_site,google,"VOX, open Google",VOX Open Google.,open_site,google,0.336,1,1,0
+alpha2,en_kokoro26_10_babble_10dB.wav,kokoro:26,babble_10dB,en,command,open_site,google,"VOX, open Google",,ignore,,0.397,0,0,0
+alpha2,en_kokoro26_11_clean.wav,kokoro:26,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Vox Open Wikipedia.,open_site,wikipedia,0.383,1,1,0
+alpha2,en_kokoro26_11_echo_15dB.wav,kokoro:26,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box open Wikipedia.,open_site,wikipedia,0.344,1,1,0
+alpha2,en_kokoro26_12_clean.wav,kokoro:26,clean,en,command,open_site,youtube,"VOX, open YouTube",Vox Open YouTube.,open_site,youtube,0.304,1,1,0
+alpha2,en_kokoro26_12_white_10dB.wav,kokoro:26,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",VOX Open YouTube.,open_site,youtube,0.410,1,1,0
+alpha2,en_kokoro26_13_clean.wav,kokoro:26,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Vox Open Chat GPT,open_site,chatgpt,0.413,1,1,0
+alpha2,en_kokoro26_13_babble_10dB.wav,kokoro:26,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.489,0,0,0
+alpha2,en_kokoro26_14_clean.wav,kokoro:26,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",VOX search for movers this weekend.,search,movers this weekend,0.432,0,1,1
+alpha2,en_kokoro26_14_echo_15dB.wav,kokoro:26,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Mox search for movers this weekend.,ignore,,0.455,0,0,0
+alpha2,en_kokoro26_15_clean.wav,kokoro:26,clean,en,argument,search,flu medicine,"VOX, look for flu medicine","Vox, look for flu medicine.",search,flu medicine,0.338,1,1,0
+alpha2,en_kokoro26_15_white_10dB.wav,kokoro:26,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",VOX look for flu medicine.,search,flu medicine,0.360,1,1,0
+alpha2,en_kokoro26_16_clean.wav,kokoro:26,clean,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.374,1,1,0
+alpha2,en_kokoro26_16_babble_10dB.wav,kokoro:26,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",,ignore,,0.464,0,0,0
+alpha2,en_kokoro26_17_clean.wav,kokoro:26,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes","VOX, search for how to grow tomatoes.",search,how to grow tomatoes,0.433,1,1,0
+alpha2,en_kokoro26_17_echo_15dB.wav,kokoro:26,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",But search for how to grow tomatoes.,ignore,,0.540,0,0,0
+alpha2,en_kokoro26_18_clean.wav,kokoro:26,clean,en,command,exit,,"VOX, exit",VOX exit.,exit,,0.328,1,1,0
+alpha2,en_kokoro26_18_white_10dB.wav,kokoro:26,white_10dB,en,command,exit,,"VOX, exit",Box exit.,exit,,0.267,1,1,0
+alpha2,en_kokoro26_19_clean.wav,kokoro:26,clean,en,command,exit,,"VOX, quit",Vox Quitt.,exit,,0.242,1,1,0
+alpha2,en_kokoro26_19_babble_10dB.wav,kokoro:26,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.290,0,0,0
+alpha2,en_kokoro26_20_clean.wav,kokoro:26,clean,en,command,exit,,"VOX, stop",Vog z Dobin.,ignore,,0.291,0,0,0
+alpha2,en_kokoro26_20_echo_15dB.wav,kokoro:26,echo_15dB,en,command,exit,,"VOX, stop",Marks are stopping.,ignore,,0.275,0,0,0
+alpha2,en_kokoro26_21_clean.wav,kokoro:26,clean,en,command,exit,,"VOX, goodbye",Vox Goodbye.,exit,,0.293,1,1,0
+alpha2,en_kokoro26_21_white_10dB.wav,kokoro:26,white_10dB,en,command,exit,,"VOX, goodbye",Vox Goodbye.,exit,,0.333,1,1,0
+alpha2,en_kokoro26_22_clean.wav,kokoro:26,clean,en,invalid,unknown,,"VOX, play some music",VOX play some music.,unknown,,0.352,1,1,0
+alpha2,en_kokoro26_22_babble_10dB.wav,kokoro:26,babble_10dB,en,invalid,unknown,,"VOX, play some music",Vox play some music.,unknown,,0.392,1,1,0
+alpha2,en_kokoro26_23_clean.wav,kokoro:26,clean,en,invalid,unknown,,"VOX, turn on the light",VOX turn on the light.,unknown,,0.368,1,1,0
+alpha2,en_kokoro26_23_echo_15dB.wav,kokoro:26,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",Box turn on the right.,ignore,,0.384,0,0,0
+alpha2,en_kokoro26_24_clean.wav,kokoro:26,clean,en,invalid,unknown,,"VOX, what is your name?","Vox, what is your name?",unknown,,0.317,1,1,0
+alpha2,en_kokoro26_24_white_10dB.wav,kokoro:26,white_10dB,en,invalid,unknown,,"VOX, what is your name?","Vox, what is your name?",unknown,,0.351,1,1,0
+alpha2,en_kokoro26_25_clean.wav,kokoro:26,clean,en,invalid,unknown,,"VOX, open the door",Vox opened the door.,unknown,,0.352,1,1,0
+alpha2,en_kokoro26_25_babble_10dB.wav,kokoro:26,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.359,0,0,0
+alpha2,en_kokoro26_26_clean.wav,kokoro:26,clean,en,invalid,unknown,,"VOX, delete my files",VOX delete my files.,unknown,,0.391,1,1,0
+alpha2,en_kokoro26_26_echo_15dB.wav,kokoro:26,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Box delete my files.,ignore,,0.319,0,0,0
+alpha2,en_kokoro26_27_clean.wav,kokoro:26,clean,en,similar,ignore,,"Box, what time is it?",Box what time is it?,tell_time,,0.340,0,0,1
+alpha2,en_kokoro26_27_white_10dB.wav,kokoro:26,white_10dB,en,similar,ignore,,"Box, what time is it?","Box, what time is this?",ignore,,0.337,1,1,0
+alpha2,en_kokoro26_28_clean.wav,kokoro:26,clean,en,similar,ignore,,"Fox, open Google",Fox Open Google.,open_site,google,0.292,0,0,1
+alpha2,en_kokoro26_28_babble_10dB.wav,kokoro:26,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.439,1,1,0
+alpha2,en_kokoro26_29_clean.wav,kokoro:26,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.354,1,1,0
+alpha2,en_kokoro26_29_echo_15dB.wav,kokoro:26,echo_15dB,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.397,1,1,0
+alpha2,en_kokoro26_30_clean.wav,kokoro:26,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.324,1,1,0
+alpha2,en_kokoro26_30_white_10dB.wav,kokoro:26,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.329,1,1,0
+alpha2,en_kokoro26_31_clean.wav,kokoro:26,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.330,1,1,0
+alpha2,en_kokoro26_31_babble_10dB.wav,kokoro:26,babble_10dB,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.500,1,1,0
+alpha2,en_kokoro26_32_clean.wav,kokoro:26,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.328,1,1,0
+alpha2,en_kokoro26_32_echo_15dB.wav,kokoro:26,echo_15dB,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.339,1,1,0
+alpha2,en_kokoro26_33_clean.wav,kokoro:26,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.335,1,1,0
+alpha2,en_kokoro26_33_white_10dB.wav,kokoro:26,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.323,1,1,0
+alpha2,en_kokoro26_34_clean.wav,kokoro:26,clean,en,other,ignore,,open Google,Open Googles,ignore,,0.286,1,1,0
+alpha2,en_kokoro26_34_babble_10dB.wav,kokoro:26,babble_10dB,en,other,ignore,,open Google,,ignore,,0.362,1,1,0
+alpha2,en_kokoro26_35_clean.wav,kokoro:26,clean,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.355,1,1,0
+alpha2,en_kokoro26_35_echo_15dB.wav,kokoro:26,echo_15dB,en,other,ignore,,I will close the bank account,and we'll close the bank account.,ignore,,0.390,1,1,0
+alpha2,en_kokoro27_00_clean.wav,kokoro:27,clean,en,wake,wake,,VOX,Vox.,wake,,0.202,1,1,0
+alpha2,en_kokoro27_00_white_10dB.wav,kokoro:27,white_10dB,en,wake,wake,,VOX,Vox.,wake,,0.192,1,1,0
+alpha2,en_kokoro27_01_clean.wav,kokoro:27,clean,en,command,tell_time,,"VOX, what time is it now?","Vox, what time is it now?",tell_time,,0.358,1,1,0
+alpha2,en_kokoro27_01_babble_10dB.wav,kokoro:27,babble_10dB,en,command,tell_time,,"VOX, what time is it now?",,ignore,,0.377,0,0,0
+alpha2,en_kokoro27_02_clean.wav,kokoro:27,clean,en,command,tell_time,,"VOX, what time is it?","VOX, what time is it?",tell_time,,0.313,1,1,0
+alpha2,en_kokoro27_02_echo_15dB.wav,kokoro:27,echo_15dB,en,command,tell_time,,"VOX, what time is it?","Vox, what time is it?",tell_time,,0.293,1,1,0
+alpha2,en_kokoro27_03_clean.wav,kokoro:27,clean,en,command,tell_time,,"VOX, what is the time?","Vox, what is the time?",tell_time,,0.329,1,1,0
+alpha2,en_kokoro27_03_white_10dB.wav,kokoro:27,white_10dB,en,command,tell_time,,"VOX, what is the time?","VOX, what is the time?",tell_time,,0.325,1,1,0
+alpha2,en_kokoro27_04_clean.wav,kokoro:27,clean,en,command,tell_date,,"VOX, what day is it today?","Vox, what day is it today?",tell_date,,0.372,1,1,0
+alpha2,en_kokoro27_04_babble_10dB.wav,kokoro:27,babble_10dB,en,command,tell_date,,"VOX, what day is it today?",,ignore,,0.432,0,0,0
+alpha2,en_kokoro27_05_clean.wav,kokoro:27,clean,en,command,tell_date,,"VOX, what is the date today?","Vox, what is the date today?",tell_date,,0.359,1,1,0
+alpha2,en_kokoro27_05_echo_15dB.wav,kokoro:27,echo_15dB,en,command,tell_date,,"VOX, what is the date today?","Vox, what is the date today?",tell_date,,0.341,1,1,0
+alpha2,en_kokoro27_06_clean.wav,kokoro:27,clean,en,command,greet,,"VOX, hi",Vox high.,unknown,,0.313,0,0,0
+alpha2,en_kokoro27_06_white_10dB.wav,kokoro:27,white_10dB,en,command,greet,,"VOX, hi",Box high.,ignore,,0.229,0,0,0
+alpha2,en_kokoro27_07_clean.wav,kokoro:27,clean,en,command,greet,,"VOX, hello",Vox hello.,greet,,0.290,1,1,0
+alpha2,en_kokoro27_07_babble_10dB.wav,kokoro:27,babble_10dB,en,command,greet,,"VOX, hello",,ignore,,0.358,0,0,0
+alpha2,en_kokoro27_08_clean.wav,kokoro:27,clean,en,command,greet,,"VOX, good morning","Vox, good morning.",greet,,0.325,1,1,0
+alpha2,en_kokoro27_08_echo_15dB.wav,kokoro:27,echo_15dB,en,command,greet,,"VOX, good morning","VOX, good morning.",greet,,0.325,1,1,0
+alpha2,en_kokoro27_09_clean.wav,kokoro:27,clean,en,command,greet,,"VOX, good afternoon","Vox, good afternoon.",greet,,0.326,1,1,0
+alpha2,en_kokoro27_09_white_10dB.wav,kokoro:27,white_10dB,en,command,greet,,"VOX, good afternoon",But good afternoon.,ignore,,0.390,0,0,0
+alpha2,en_kokoro27_10_clean.wav,kokoro:27,clean,en,command,open_site,google,"VOX, open Google",Vox Open Google.,open_site,google,0.273,1,1,0
+alpha2,en_kokoro27_10_babble_10dB.wav,kokoro:27,babble_10dB,en,command,open_site,google,"VOX, open Google",Vox open Google.,open_site,google,0.457,1,1,0
+alpha2,en_kokoro27_11_clean.wav,kokoro:27,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Vox Open Wikipedia.,open_site,wikipedia,0.352,1,1,0
+alpha2,en_kokoro27_11_echo_15dB.wav,kokoro:27,echo_15dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",VOX open Wikipedia.,open_site,wikipedia,0.435,1,1,0
+alpha2,en_kokoro27_12_clean.wav,kokoro:27,clean,en,command,open_site,youtube,"VOX, open YouTube",Vox Open YouTube.,open_site,youtube,0.300,1,1,0
+alpha2,en_kokoro27_12_white_10dB.wav,kokoro:27,white_10dB,en,command,open_site,youtube,"VOX, open YouTube",VOX Open YouTube.,open_site,youtube,0.372,1,1,0
+alpha2,en_kokoro27_13_clean.wav,kokoro:27,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT","Vox, OpenChat, GPT.",open_site,chatgpt,0.344,1,1,0
+alpha2,en_kokoro27_13_babble_10dB.wav,kokoro:27,babble_10dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.462,0,0,0
+alpha2,en_kokoro27_14_clean.wav,kokoro:27,clean,en,argument,search,movies this weekend,"VOX, search for movies this weekend",Vox search for movies this weekend.,search,movies this weekend,0.461,1,1,0
+alpha2,en_kokoro27_14_echo_15dB.wav,kokoro:27,echo_15dB,en,argument,search,movies this weekend,"VOX, search for movies this weekend",VOX search for movies this weekend.,search,movies this weekend,0.411,1,1,0
+alpha2,en_kokoro27_15_clean.wav,kokoro:27,clean,en,argument,search,flu medicine,"VOX, look for flu medicine","Vox, look for flu medicine.",search,flu medicine,0.329,1,1,0
+alpha2,en_kokoro27_15_white_10dB.wav,kokoro:27,white_10dB,en,argument,search,flu medicine,"VOX, look for flu medicine",Vox looked for flu medicine.,unknown,,0.355,0,0,0
+alpha2,en_kokoro27_16_clean.wav,kokoro:27,clean,en,argument,search,bus schedule,"VOX, search bus schedule",VOX search bus schedule.,search,bus schedule,0.381,1,1,0
+alpha2,en_kokoro27_16_babble_10dB.wav,kokoro:27,babble_10dB,en,argument,search,bus schedule,"VOX, search bus schedule",,ignore,,0.445,0,0,0
+alpha2,en_kokoro27_17_clean.wav,kokoro:27,clean,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes","VOX, search for how to grow tomatoes.",search,how to grow tomatoes,0.428,1,1,0
+alpha2,en_kokoro27_17_echo_15dB.wav,kokoro:27,echo_15dB,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes",VOX search for how to grow tomatoes.,search,how to grow tomatoes,0.426,1,1,0
+alpha2,en_kokoro27_18_clean.wav,kokoro:27,clean,en,command,exit,,"VOX, exit",VOX exit.,exit,,0.320,1,1,0
+alpha2,en_kokoro27_18_white_10dB.wav,kokoro:27,white_10dB,en,command,exit,,"VOX, exit",Box exit.,exit,,0.280,1,1,0
+alpha2,en_kokoro27_19_clean.wav,kokoro:27,clean,en,command,exit,,"VOX, quit",Vox Quitter.,unknown,,0.280,0,0,0
+alpha2,en_kokoro27_19_babble_10dB.wav,kokoro:27,babble_10dB,en,command,exit,,"VOX, quit",,ignore,,0.298,0,0,0
+alpha2,en_kokoro27_20_clean.wav,kokoro:27,clean,en,command,exit,,"VOX, stop",VOX Stop.,exit,,0.319,1,1,0
+alpha2,en_kokoro27_20_echo_15dB.wav,kokoro:27,echo_15dB,en,command,exit,,"VOX, stop",Vox stuff.,unknown,,0.266,0,0,0
+alpha2,en_kokoro27_21_clean.wav,kokoro:27,clean,en,command,exit,,"VOX, goodbye",VOX goodbye.,exit,,0.249,1,1,0
+alpha2,en_kokoro27_21_white_10dB.wav,kokoro:27,white_10dB,en,command,exit,,"VOX, goodbye",Vox Goodbye.,exit,,0.283,1,1,0
+alpha2,en_kokoro27_22_clean.wav,kokoro:27,clean,en,invalid,unknown,,"VOX, play some music",VOX play some music.,unknown,,0.320,1,1,0
+alpha2,en_kokoro27_22_babble_10dB.wav,kokoro:27,babble_10dB,en,invalid,unknown,,"VOX, play some music",Vox play some music.,unknown,,0.348,1,1,0
+alpha2,en_kokoro27_23_clean.wav,kokoro:27,clean,en,invalid,unknown,,"VOX, turn on the light",Vox turn on the light.,unknown,,0.364,1,1,0
+alpha2,en_kokoro27_23_echo_15dB.wav,kokoro:27,echo_15dB,en,invalid,unknown,,"VOX, turn on the light",Box turn on the land.,ignore,,0.331,0,0,0
+alpha2,en_kokoro27_24_clean.wav,kokoro:27,clean,en,invalid,unknown,,"VOX, what is your name?","Vox, what is your name?",unknown,,0.310,1,1,0
+alpha2,en_kokoro27_24_white_10dB.wav,kokoro:27,white_10dB,en,invalid,unknown,,"VOX, what is your name?","Box, what is your name?",ignore,,0.350,0,0,0
+alpha2,en_kokoro27_25_clean.wav,kokoro:27,clean,en,invalid,unknown,,"VOX, open the door",Vox opened the door.,unknown,,0.337,1,1,0
+alpha2,en_kokoro27_25_babble_10dB.wav,kokoro:27,babble_10dB,en,invalid,unknown,,"VOX, open the door",,ignore,,0.373,0,0,0
+alpha2,en_kokoro27_26_clean.wav,kokoro:27,clean,en,invalid,unknown,,"VOX, delete my files","VOX, delete my files.",unknown,,0.316,1,1,0
+alpha2,en_kokoro27_26_echo_15dB.wav,kokoro:27,echo_15dB,en,invalid,unknown,,"VOX, delete my files",Box delete my files.,ignore,,0.366,0,0,0
+alpha2,en_kokoro27_27_clean.wav,kokoro:27,clean,en,similar,ignore,,"Box, what time is it?","Box, what time is it?",tell_time,,0.319,0,0,1
+alpha2,en_kokoro27_27_white_10dB.wav,kokoro:27,white_10dB,en,similar,ignore,,"Box, what time is it?","Box, what time is it?",tell_time,,0.339,0,0,1
+alpha2,en_kokoro27_28_clean.wav,kokoro:27,clean,en,similar,ignore,,"Fox, open Google",Fox Open Google.,open_site,google,0.315,0,0,1
+alpha2,en_kokoro27_28_babble_10dB.wav,kokoro:27,babble_10dB,en,similar,ignore,,"Fox, open Google",,ignore,,0.392,1,1,0
+alpha2,en_kokoro27_29_clean.wav,kokoro:27,clean,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.318,1,1,0
+alpha2,en_kokoro27_29_echo_15dB.wav,kokoro:27,echo_15dB,en,similar,ignore,,the socks are in the box,The socks are in the box.,ignore,,0.370,1,1,0
+alpha2,en_kokoro27_30_clean.wav,kokoro:27,clean,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.277,1,1,0
+alpha2,en_kokoro27_30_white_10dB.wav,kokoro:27,white_10dB,en,similar,ignore,,vote for me tomorrow,Vote for me tomorrow.,ignore,,0.361,1,1,0
+alpha2,en_kokoro27_31_clean.wav,kokoro:27,clean,en,similar,ignore,,he walks and talks,He walks and talks.,ignore,,0.274,1,1,0
+alpha2,en_kokoro27_31_babble_10dB.wav,kokoro:27,babble_10dB,en,similar,ignore,,he walks and talks,Yeah.,ignore,,0.379,1,1,0
+alpha2,en_kokoro27_32_clean.wav,kokoro:27,clean,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.296,1,1,0
+alpha2,en_kokoro27_32_echo_15dB.wav,kokoro:27,echo_15dB,en,similar,ignore,,the ox is slow,The ox is slow.,ignore,,0.267,1,1,0
+alpha2,en_kokoro27_33_clean.wav,kokoro:27,clean,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.318,1,1,0
+alpha2,en_kokoro27_33_white_10dB.wav,kokoro:27,white_10dB,en,other,ignore,,what time is it now?,What time is it now?,ignore,,0.293,1,1,0
+alpha2,en_kokoro27_34_clean.wav,kokoro:27,clean,en,other,ignore,,open Google,Open Google.,ignore,,0.302,1,1,0
+alpha2,en_kokoro27_34_babble_10dB.wav,kokoro:27,babble_10dB,en,other,ignore,,open Google,,ignore,,0.307,1,1,0
+alpha2,en_kokoro27_35_clean.wav,kokoro:27,clean,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.412,1,1,0
+alpha2,en_kokoro27_35_echo_15dB.wav,kokoro:27,echo_15dB,en,other,ignore,,I will close the bank account,I will close the bank account.,ignore,,0.388,1,1,0
