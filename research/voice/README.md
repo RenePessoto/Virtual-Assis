@@ -6,6 +6,8 @@ Experiments to help VOX hear better and use fewer resources. Isolated from the p
 
 | Document · Documento | Content · Conteúdo |
 | --- | --- |
+| [CODEX_RECOMMENDATION.md](CODEX_RECOMMENDATION.md) | What Codex should do next · O que o Codex deve fazer a seguir |
+| [OPEN_SOURCE_COMPARISON.md](OPEN_SOURCE_COMPARISON.md) | Twelve open projects compared · Doze projetos abertos comparados |
 | [VOICE_ERROR_ANALYSIS.md](VOICE_ERROR_ANALYSIS.md) | What went wrong in alpha.2 · O que deu errado na alpha.2 |
 | [WAKE_WORD_EVALUATION.md](WAKE_WORD_EVALUATION.md) | Detectors of the word VOX · Detectores da palavra VOX |
 | [RESOURCE_BENCHMARK.md](RESOURCE_BENCHMARK.md) | Memory, processor and time · Memória, processador e tempo |
@@ -42,12 +44,14 @@ Then, with `.local/venv/Scripts/python`: · Depois, com `.local/venv/Scripts/pyt
 
 | Command · Comando | What it does · O que faz |
 | --- | --- |
-| `synthesize.py tune` and · e `synthesize.py validation` | Creates the recordings · Cria as gravações |
+| `synthesize.py tune`, `validation` and · e `fresh` | Creates the recordings · Cria as gravações |
 | `train_wake.py prepare 0` … `7`, `speech 0` … `7`, `fit` | Trains the VOX detector · Treina o detector de VOX |
 | `wake.py validation trained@0.5` | Measures a detector · Mede um detector |
 | `commands.py validation closed-ctc+parakeet` | Measures a pipeline · Mede um caminho |
 | `false_actions.py validation alpha2` | Counts actions during real speech · Conta ações durante fala real |
 | `false_actions.py noise alpha2` | Same, with silence and noise · O mesmo, com silêncio e ruído |
+| `endpoint.py fresh silero-500+hybrid` | Measures where phrases are cut · Mede onde as frases são cortadas |
+| `enroll.py` | Trains a detector with the user's voice, synthetic · Treina um detector com a voz do usuário, sintética |
 | `resources.py` | Memory, processor and time; use an idle computer · Memória, processador e tempo; use o computador livre |
 | `-m pytest tests` | Checks the experiment, without models or audio · Confere o experimento, sem modelos nem áudio |
 
@@ -58,4 +62,4 @@ Then, with `.local/venv/Scripts/python`: · Depois, com `.local/venv/Scripts/pyt
 - The voices and the training use random numbers. New recordings will be close, not identical. · As vozes e o treino usam números aleatórios. Gravações novas serão próximas, não idênticas.
 - `errors.py` reads the alpha.2 evidence already in the repository, not the original recordings, which are not published. · O `errors.py` lê as evidências da alpha.2 que já estão no repositório, não as gravações originais, que não são publicadas.
 - The whole sequence was run step by step during the research. It was not repeated from scratch on a clean computer. · A sequência completa foi executada passo a passo durante a pesquisa. Não foi repetida do zero em um computador limpo.
-- All 45 files of `data/sources.csv` were checked against their hashes after the experiments. · Todos os 45 arquivos de `data/sources.csv` foram conferidos com seus hashes depois dos experimentos.
+- All 47 files of `data/sources.csv` were checked against their hashes after they were downloaded. · Todos os 47 arquivos de `data/sources.csv` foram conferidos com seus hashes depois de baixados.

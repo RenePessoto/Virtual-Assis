@@ -21,6 +21,9 @@ What each piece allows, read at its source on 25 December 2026. This is a techni
 | openWakeWord, two feature files · dois arquivos de características | **Unclear · Incerta**¹ | **Clarify first · Esclarecer antes** |
 | openWakeWord, ready-made wake words · palavras prontas | CC BY-NC-SA 4.0 | No; not used · Não; não usado |
 | VOX detector trained here · Detector de VOX treinado aqui | Not chosen² · Não escolhida² | Not recommended · Não recomendado |
+| Silero VAD 6.3 | MIT; training data not published · dados de treino não publicados | Yes · Sim |
+| Vosk, large Portuguese model · modelo grande de português | GPLv3; not used · não usado | No, without accepting its terms for the whole product · Não, sem aceitar os termos dela para o produto inteiro |
+| SpeechRecognition 3.19.0 | BSD-3-Clause | Yes; already used · Sim; já usado |
 | ONNX Runtime 1.32.0 | MIT | Yes · Sim |
 | scikit-learn, NumPy, SciPy | BSD-3-Clause | Only used for training · Só usados no treino |
 
@@ -36,6 +39,7 @@ What each piece allows, read at its source on 25 December 2026. This is a techni
 | Piper 1.9.2, program · programa | GPL-3.0-or-later; used only as a tool here · usado só como ferramenta |
 | Piper `cadu`, `jeff`, `faber` | CC0 |
 | Piper `edresson`, `libritts_r`, `vctk` | CC BY 4.0. `libritts_r` was trained from the voice `lessac`, which has its own terms · `libritts_r` foi treinada a partir da voz `lessac`, que tem termos próprios |
+| Kokoro 82M 1.0 | Apache-2.0 |
 | Supertonic 3 | Model: Open RAIL-M, with use restrictions. Code: MIT · Modelo: Open RAIL-M, com restrições de uso. Código: MIT |
 
 The Piper voices `dii` and `miro` are non-commercial and were not used. · As vozes `dii` e `miro` do Piper são não comerciais e não foram usadas.
