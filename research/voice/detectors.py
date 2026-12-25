@@ -47,7 +47,8 @@ class SherpaKws:
                 for word in ('VOX', 'VOCKS', 'VOKS', 'VAUX')
             ]
             epoch = 'epoch-12-avg-2-chunk-16-left-64'
-        assert spellings
+        if not spellings:
+            raise ValueError('VOX cannot be written with the symbols of this model')
         path = LOCAL / f'keywords_{model}.txt'
         path.write_text(
             ''.join(

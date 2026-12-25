@@ -34,6 +34,38 @@ class Reading:
     margin: float  # best intent minus the best different intent
 
 
+class CtcPhrases:
+    """Exact log probability of many phrases at once (CTC forward algorithm).
+
+    Phrases are lists of columns of the chances. Column 0 is the blank.
+    """
+
+    def __init__(self, phrases: list[list[int]]) -> None:
+        self._lengths = np.array([len(phrase) for phrase in phrases])
+        labels = np.zeros((len(phrases), 2 * self._lengths.max() + 1), int)
+        for row, phrase in enumerate(phrases):
+            labels[row, 1 : 2 * len(phrase) : 2] = phrase
+        self._labels = labels
+        # A letter may skip the blank before it, unless it repeats the previous one.
+        self._skip = np.zeros(labels.shape, bool)
+        self._skip[:, 3::2] = labels[:, 3::2] != labels[:, 1:-2:2]
+
+    def score(self, chances: np.ndarray) -> np.ndarray:
+        """Take log chances (moments, columns) and return one score per phrase."""
+        rows = len(self._labels)
+        alpha = np.full(self._labels.shape, -np.inf)
+        alpha[:, 0] = chances[0, 0]
+        alpha[:, 1] = chances[0][self._labels[:, 1]]
+        lost = np.full((rows, 1), -np.inf)
+        for frame in chances[1:]:
+            one = np.concatenate([lost, alpha[:, :-1]], axis=1)
+            two = np.concatenate([lost, lost, alpha[:, :-2]], axis=1)
+            two = np.where(self._skip, two, -np.inf)
+            alpha = np.logaddexp(np.logaddexp(alpha, one), two) + frame[self._labels]
+        last, index = 2 * self._lengths, np.arange(rows)
+        return np.logaddexp(alpha[index, last], alpha[index, last - 1])
+
+
 class CtcGrammar:
     def __init__(self, threads: int = 4) -> None:
         import onnxruntime as ort
@@ -67,38 +99,13 @@ class CtcGrammar:
         codes = [[index[letter] for letter in text] for text, *_ in self._phrases]
         self._used = np.unique([BLANK, *(c for code in codes for c in code)])
         place = {int(code): i for i, code in enumerate(self._used)}
-        size = max(map(len, codes))
-        self._lengths = np.array([len(code) for code in codes])
-        self._labels = np.zeros((len(codes), 2 * size + 1), int)
-        for row, code in enumerate(codes):
-            self._labels[row, 1 : 2 * len(code) : 2] = [place[c] for c in code]
-        labels = self._labels
-        # A letter may skip the blank before it, unless it repeats the previous one.
-        self._skip = np.zeros(labels.shape, bool)
-        self._skip[:, 3::2] = labels[:, 3::2] != labels[:, 1:-2:2]
+        self._grid = CtcPhrases([[place[c] for c in code] for code in codes])
 
     def logits(self, samples: np.ndarray) -> np.ndarray:
         x = (samples - samples.mean()) / (samples.std() + 1e-7)
         raw = self._session.run(None, {'x': x[None].astype(np.float32)})[0][0]
         raw = raw - raw.max(axis=1, keepdims=True)
         return raw - np.log(np.exp(raw).sum(axis=1, keepdims=True))
-
-    def closed(self, chances: np.ndarray) -> np.ndarray:
-        """Return the log probability of every phrase (CTC forward algorithm)."""
-        chances = chances[:, self._used]
-        rows, width = self._labels.shape
-        alpha = np.full((rows, width), -np.inf)
-        alpha[:, 0] = chances[0, 0]
-        alpha[:, 1] = chances[0][self._labels[:, 1]]
-        lost = np.full((rows, 1), -np.inf)
-        for frame in chances[1:]:
-            one = np.concatenate([lost, alpha[:, :-1]], axis=1)
-            two = np.concatenate([lost, lost, alpha[:, :-2]], axis=1)
-            two = np.where(self._skip, two, -np.inf)
-            alpha = np.logaddexp(np.logaddexp(alpha, one), two) + frame[self._labels]
-        last = 2 * self._lengths
-        index = np.arange(rows)
-        return np.logaddexp(alpha[index, last], alpha[index, last - 1])
 
     def read(self, samples: np.ndarray) -> Reading:
         chances = self.logits(samples)
@@ -107,7 +114,7 @@ class CtcGrammar:
             c for i, c in enumerate(path) if c != BLANK and (i == 0 or c != path[i - 1])
         ]
         free = float(chances.max(axis=1).sum())
-        scores = self.closed(chances)
+        scores = self._grid.score(chances[:, self._used])
         best = int(scores.argmax())
         text, intent, _ = self._phrases[best]
         other = np.array(

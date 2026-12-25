@@ -1,0 +1,17 @@
+detector,set,group,part,activated,total,rate,low95,high95,hours,per_hour,per_hour_limit95
+kws-zh-en@0.05,validation,vox,all,363,1404,0.2585,0.2363,0.2821,,,
+kws-zh-en@0.05,validation,vox,pt,198,540,0.3667,0.3271,0.4081,,,
+kws-zh-en@0.05,validation,vox,en,165,864,0.1910,0.1662,0.2185,,,
+kws-zh-en@0.05,validation,vox,babble_10dB,17,234,0.0726,0.0459,0.1133,,,
+kws-zh-en@0.05,validation,vox,clean,317,702,0.4516,0.4151,0.4885,,,
+kws-zh-en@0.05,validation,vox,echo_15dB,4,234,0.0171,0.0067,0.0431,,,
+kws-zh-en@0.05,validation,vox,white_10dB,25,234,0.1068,0.0734,0.1530,,,
+kws-zh-en@0.05,validation,similar,all,15,312,0.0481,0.0293,0.0778,,,
+kws-zh-en@0.05,validation,other,all,0,156,0.0000,0.0000,0.0240,,,
+kws-zh-en@0.05,validation,real_words,mswc_pt_test,0,3000,0.0000,0.0000,0.0013,,,
+kws-zh-en@0.05,validation,real_words,mswc_en_test,0,3000,0.0000,0.0000,0.0013,,,
+kws-zh-en@0.05,validation,real_speech,fleurs_pt_br_test,0,0,,,,3.24,0.00,0.92
+kws-zh-en@0.05,validation,real_speech,fleurs_en_us_test,0,0,,,,1.77,0.00,1.69
+kws-zh-en@0.05,validation,real_speech,mls_pt_test,0,0,,,,3.74,0.00,0.80
+kws-zh-en@0.05,validation,real_speech,ls_test,0,0,,,,5.40,0.00,0.55
+kws-zh-en@0.05,validation,real_speech,all,0,0,,,,14.15,0.00,0.21

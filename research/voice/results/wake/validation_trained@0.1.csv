@@ -1,0 +1,17 @@
+detector,set,group,part,activated,total,rate,low95,high95,hours,per_hour,per_hour_limit95
+trained@0.1,validation,vox,all,1059,1404,0.7543,0.7311,0.7761,,,
+trained@0.1,validation,vox,pt,493,540,0.9130,0.8862,0.9339,,,
+trained@0.1,validation,vox,en,566,864,0.6551,0.6228,0.6860,,,
+trained@0.1,validation,vox,babble_10dB,137,234,0.5855,0.5215,0.6467,,,
+trained@0.1,validation,vox,clean,587,702,0.8362,0.8070,0.8617,,,
+trained@0.1,validation,vox,echo_15dB,165,234,0.7051,0.6438,0.7599,,,
+trained@0.1,validation,vox,white_10dB,170,234,0.7265,0.6661,0.7796,,,
+trained@0.1,validation,similar,all,243,312,0.7788,0.7296,0.8214,,,
+trained@0.1,validation,other,all,38,156,0.2436,0.1829,0.3166,,,
+trained@0.1,validation,real_words,mswc_pt_test,1101,3000,0.3670,0.3499,0.3844,,,
+trained@0.1,validation,real_words,mswc_en_test,684,3000,0.2280,0.2133,0.2434,,,
+trained@0.1,validation,real_speech,fleurs_pt_br_test,275,0,,,,3.24,84.90,93.82
+trained@0.1,validation,real_speech,fleurs_en_us_test,118,0,,,,1.77,66.50,77.49
+trained@0.1,validation,real_speech,mls_pt_test,618,0,,,,3.74,165.32,176.69
+trained@0.1,validation,real_speech,ls_test,324,0,,,,5.40,59.96,65.74
+trained@0.1,validation,real_speech,all,1335,0,,,,14.15,94.31,98.67

@@ -1,0 +1,5 @@
+pipeline,source,hours,actions,spoken_answers,actions_per_hour_limit95
+closed-ctc+parakeet,fleurs_pt_br_test,3.24,1,129,1.46
+closed-ctc+parakeet,fleurs_en_us_test,1.77,0,79,1.69
+closed-ctc+parakeet,mls_pt_test,0.87,0,66,3.46
+closed-ctc+parakeet,ls_test,0.79,0,23,3.77

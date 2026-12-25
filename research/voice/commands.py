@@ -155,27 +155,24 @@ def report(name: str, data: str, detail: list[dict]) -> None:
         some = [d for d in asked if d['lang'] == lang]
         hits = sum(d['right'] for d in some)
         low, high = wilson(hits, len(some))
-        parts = ' '.join(
-            f'{kind} {sum(d["right"] for d in some if d["kind"] == kind)}/{sum(d["kind"] == kind for d in some)}'
-            for kind in ('wake', 'command', 'argument')
-        )
-        print(
-            f'   {lang}: {hits}/{len(some)} = {hits / len(some):.1%} [{low:.1%}, {high:.1%}] {parts}'
-        )
+        parts = []
+        for kind in ('wake', 'command', 'argument'):
+            chosen = [d['right'] for d in some if d['kind'] == kind]
+            parts.append(f'{kind} {sum(chosen)}/{len(chosen)}')
+        print(f'   {lang}: {hits}/{len(some)} = {hits / len(some):.1%}', end=' ')
+        print(f'[{low:.1%}, {high:.1%}]', *parts)
     refused = [d for d in detail if d['kind'] == 'invalid']
     quiet = [d for d in detail if d['kind'] in ('similar', 'other')]
-    print(
-        f'   wrong actions: {sum(d["wrong_action"] for d in asked)}/{len(asked)} on commands,'
-        f' {sum(d["wrong_action"] for d in refused)}/{len(refused)} on invalid,'
-        f' {sum(d["wrong_action"] for d in quiet)}/{len(quiet)} without VOX'
-    )
-    print(
-        f'   invalid commands answered: {sum(d["right"] for d in refused)}/{len(refused)}'
-    )
-    print(
-        f'   seconds: median {np.median(times):.2f}, p95 {np.percentile(times, 95):.2f}',
-        flush=True,
-    )
+    groups = {'commands': asked, 'invalid': refused, 'without VOX': quiet}
+    wrong = [
+        f'{sum(d["wrong_action"] for d in some)}/{len(some)} on {group}'
+        for group, some in groups.items()
+    ]
+    print('   wrong actions:', ', '.join(wrong))
+    answered = sum(d['right'] for d in refused)
+    print(f'   invalid commands answered: {answered}/{len(refused)}')
+    middle, slow = np.percentile(times, (50, 95))
+    print(f'   seconds: median {middle:.2f}, p95 {slow:.2f}', flush=True)
 
 
 if __name__ == '__main__':

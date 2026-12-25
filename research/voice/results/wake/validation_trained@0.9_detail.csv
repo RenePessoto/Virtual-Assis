@@ -1,0 +1,1873 @@
+detector,file,voice,lang,condition,kind,text,activated,moment
+trained@0.9,pt_supertonic0_00_clean.wav,supertonic:0,pt,clean,wake,VOX,1,0.96
+trained@0.9,pt_supertonic0_00_white_10dB.wav,supertonic:0,pt,white_10dB,wake,VOX,0,
+trained@0.9,pt_supertonic0_01_clean.wav,supertonic:0,pt,clean,command,"VOX, que horas são agora?",1,0.96
+trained@0.9,pt_supertonic0_01_babble_10dB.wav,supertonic:0,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic0_02_clean.wav,supertonic:0,pt,clean,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic0_02_echo_15dB.wav,supertonic:0,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic0_03_clean.wav,supertonic:0,pt,clean,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic0_03_white_10dB.wav,supertonic:0,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic0_04_clean.wav,supertonic:0,pt,clean,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic0_04_babble_10dB.wav,supertonic:0,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic0_05_clean.wav,supertonic:0,pt,clean,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic0_05_echo_15dB.wav,supertonic:0,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic0_06_clean.wav,supertonic:0,pt,clean,command,"VOX, oi",1,1.12
+trained@0.9,pt_supertonic0_06_white_10dB.wav,supertonic:0,pt,white_10dB,command,"VOX, oi",1,1.12
+trained@0.9,pt_supertonic0_07_clean.wav,supertonic:0,pt,clean,command,"VOX, olá",0,
+trained@0.9,pt_supertonic0_07_babble_10dB.wav,supertonic:0,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic0_08_clean.wav,supertonic:0,pt,clean,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic0_08_echo_15dB.wav,supertonic:0,pt,echo_15dB,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic0_09_clean.wav,supertonic:0,pt,clean,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic0_09_white_10dB.wav,supertonic:0,pt,white_10dB,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic0_10_clean.wav,supertonic:0,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic0_10_babble_10dB.wav,supertonic:0,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic0_11_clean.wav,supertonic:0,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic0_11_echo_15dB.wav,supertonic:0,pt,echo_15dB,command,"VOX, abrir a Wikipédia",0,
+trained@0.9,pt_supertonic0_12_clean.wav,supertonic:0,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic0_12_white_10dB.wav,supertonic:0,pt,white_10dB,command,"VOX, abra o YouTube",0,
+trained@0.9,pt_supertonic0_13_clean.wav,supertonic:0,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic0_13_babble_10dB.wav,supertonic:0,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic0_14_clean.wav,supertonic:0,pt,clean,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic0_14_echo_15dB.wav,supertonic:0,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic0_15_clean.wav,supertonic:0,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic0_15_white_10dB.wav,supertonic:0,pt,white_10dB,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic0_16_clean.wav,supertonic:0,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic0_16_babble_10dB.wav,supertonic:0,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic0_17_clean.wav,supertonic:0,pt,clean,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic0_17_echo_15dB.wav,supertonic:0,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",1,1.20
+trained@0.9,pt_supertonic0_18_clean.wav,supertonic:0,pt,clean,command,"VOX, encerrar",1,0.96
+trained@0.9,pt_supertonic0_18_white_10dB.wav,supertonic:0,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic0_19_clean.wav,supertonic:0,pt,clean,command,"VOX, sair",0,
+trained@0.9,pt_supertonic0_19_babble_10dB.wav,supertonic:0,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic0_20_clean.wav,supertonic:0,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic0_20_echo_15dB.wav,supertonic:0,pt,echo_15dB,command,"VOX, até logo",1,1.20
+trained@0.9,pt_supertonic0_21_clean.wav,supertonic:0,pt,clean,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic0_21_white_10dB.wav,supertonic:0,pt,white_10dB,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic0_22_clean.wav,supertonic:0,pt,clean,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic0_22_babble_10dB.wav,supertonic:0,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic0_23_clean.wav,supertonic:0,pt,clean,invalid,"VOX, ligue a luz",0,
+trained@0.9,pt_supertonic0_23_echo_15dB.wav,supertonic:0,pt,echo_15dB,invalid,"VOX, ligue a luz",0,
+trained@0.9,pt_supertonic0_24_clean.wav,supertonic:0,pt,clean,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic0_24_white_10dB.wav,supertonic:0,pt,white_10dB,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic0_25_clean.wav,supertonic:0,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic0_25_babble_10dB.wav,supertonic:0,pt,babble_10dB,invalid,"VOX, abra a porta",0,2.16
+trained@0.9,pt_supertonic0_26_clean.wav,supertonic:0,pt,clean,invalid,"VOX, apague meus arquivos",1,0.88
+trained@0.9,pt_supertonic0_26_echo_15dB.wav,supertonic:0,pt,echo_15dB,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic0_27_clean.wav,supertonic:0,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic0_27_white_10dB.wav,supertonic:0,pt,white_10dB,similar,"Fox, que horas são?",1,1.20
+trained@0.9,pt_supertonic0_28_clean.wav,supertonic:0,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic0_28_babble_10dB.wav,supertonic:0,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic0_29_clean.wav,supertonic:0,pt,clean,similar,volte para casa cedo,1,0.96
+trained@0.9,pt_supertonic0_29_echo_15dB.wav,supertonic:0,pt,echo_15dB,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic0_30_clean.wav,supertonic:0,pt,clean,similar,vou sair agora,1,0.96
+trained@0.9,pt_supertonic0_30_white_10dB.wav,supertonic:0,pt,white_10dB,similar,vou sair agora,1,1.20
+trained@0.9,pt_supertonic0_31_clean.wav,supertonic:0,pt,clean,similar,o boxe começou,0,
+trained@0.9,pt_supertonic0_31_babble_10dB.wav,supertonic:0,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic0_32_clean.wav,supertonic:0,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic0_32_echo_15dB.wav,supertonic:0,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic0_33_clean.wav,supertonic:0,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic0_33_white_10dB.wav,supertonic:0,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic0_34_clean.wav,supertonic:0,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic0_34_babble_10dB.wav,supertonic:0,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic0_35_clean.wav,supertonic:0,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic0_35_echo_15dB.wav,supertonic:0,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic1_00_clean.wav,supertonic:1,pt,clean,wake,VOX,1,0.88
+trained@0.9,pt_supertonic1_00_white_10dB.wav,supertonic:1,pt,white_10dB,wake,VOX,1,0.88
+trained@0.9,pt_supertonic1_01_clean.wav,supertonic:1,pt,clean,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic1_01_babble_10dB.wav,supertonic:1,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic1_02_clean.wav,supertonic:1,pt,clean,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic1_02_echo_15dB.wav,supertonic:1,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic1_03_clean.wav,supertonic:1,pt,clean,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic1_03_white_10dB.wav,supertonic:1,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic1_04_clean.wav,supertonic:1,pt,clean,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic1_04_babble_10dB.wav,supertonic:1,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic1_05_clean.wav,supertonic:1,pt,clean,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic1_05_echo_15dB.wav,supertonic:1,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic1_06_clean.wav,supertonic:1,pt,clean,command,"VOX, oi",1,0.96
+trained@0.9,pt_supertonic1_06_white_10dB.wav,supertonic:1,pt,white_10dB,command,"VOX, oi",1,1.04
+trained@0.9,pt_supertonic1_07_clean.wav,supertonic:1,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic1_07_babble_10dB.wav,supertonic:1,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic1_08_clean.wav,supertonic:1,pt,clean,command,"VOX, bom dia",1,0.96
+trained@0.9,pt_supertonic1_08_echo_15dB.wav,supertonic:1,pt,echo_15dB,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic1_09_clean.wav,supertonic:1,pt,clean,command,"VOX, boa tarde",1,0.96
+trained@0.9,pt_supertonic1_09_white_10dB.wav,supertonic:1,pt,white_10dB,command,"VOX, boa tarde",1,1.12
+trained@0.9,pt_supertonic1_10_clean.wav,supertonic:1,pt,clean,command,"VOX, abra o Google",1,0.88
+trained@0.9,pt_supertonic1_10_babble_10dB.wav,supertonic:1,pt,babble_10dB,command,"VOX, abra o Google",1,0.88
+trained@0.9,pt_supertonic1_11_clean.wav,supertonic:1,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic1_11_echo_15dB.wav,supertonic:1,pt,echo_15dB,command,"VOX, abrir a Wikipédia",0,
+trained@0.9,pt_supertonic1_12_clean.wav,supertonic:1,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic1_12_white_10dB.wav,supertonic:1,pt,white_10dB,command,"VOX, abra o YouTube",1,0.88
+trained@0.9,pt_supertonic1_13_clean.wav,supertonic:1,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic1_13_babble_10dB.wav,supertonic:1,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic1_14_clean.wav,supertonic:1,pt,clean,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic1_14_echo_15dB.wav,supertonic:1,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic1_15_clean.wav,supertonic:1,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic1_15_white_10dB.wav,supertonic:1,pt,white_10dB,argument,"VOX, procure por remédio para gripe",1,1.12
+trained@0.9,pt_supertonic1_16_clean.wav,supertonic:1,pt,clean,argument,"VOX, busque horário de ônibus",1,1.04
+trained@0.9,pt_supertonic1_16_babble_10dB.wav,supertonic:1,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic1_17_clean.wav,supertonic:1,pt,clean,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic1_17_echo_15dB.wav,supertonic:1,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic1_18_clean.wav,supertonic:1,pt,clean,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic1_18_white_10dB.wav,supertonic:1,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic1_19_clean.wav,supertonic:1,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic1_19_babble_10dB.wav,supertonic:1,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic1_20_clean.wav,supertonic:1,pt,clean,command,"VOX, até logo",1,1.04
+trained@0.9,pt_supertonic1_20_echo_15dB.wav,supertonic:1,pt,echo_15dB,command,"VOX, até logo",1,1.12
+trained@0.9,pt_supertonic1_21_clean.wav,supertonic:1,pt,clean,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic1_21_white_10dB.wav,supertonic:1,pt,white_10dB,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic1_22_clean.wav,supertonic:1,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic1_22_babble_10dB.wav,supertonic:1,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic1_23_clean.wav,supertonic:1,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic1_23_echo_15dB.wav,supertonic:1,pt,echo_15dB,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic1_24_clean.wav,supertonic:1,pt,clean,invalid,"VOX, qual é o seu nome?",1,0.96
+trained@0.9,pt_supertonic1_24_white_10dB.wav,supertonic:1,pt,white_10dB,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic1_25_clean.wav,supertonic:1,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic1_25_babble_10dB.wav,supertonic:1,pt,babble_10dB,invalid,"VOX, abra a porta",0,
+trained@0.9,pt_supertonic1_26_clean.wav,supertonic:1,pt,clean,invalid,"VOX, apague meus arquivos",1,1.12
+trained@0.9,pt_supertonic1_26_echo_15dB.wav,supertonic:1,pt,echo_15dB,invalid,"VOX, apague meus arquivos",0,
+trained@0.9,pt_supertonic1_27_clean.wav,supertonic:1,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic1_27_white_10dB.wav,supertonic:1,pt,white_10dB,similar,"Fox, que horas são?",1,0.88
+trained@0.9,pt_supertonic1_28_clean.wav,supertonic:1,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic1_28_babble_10dB.wav,supertonic:1,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic1_29_clean.wav,supertonic:1,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic1_29_echo_15dB.wav,supertonic:1,pt,echo_15dB,similar,volte para casa cedo,1,1.04
+trained@0.9,pt_supertonic1_30_clean.wav,supertonic:1,pt,clean,similar,vou sair agora,0,
+trained@0.9,pt_supertonic1_30_white_10dB.wav,supertonic:1,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic1_31_clean.wav,supertonic:1,pt,clean,similar,o boxe começou,1,0.96
+trained@0.9,pt_supertonic1_31_babble_10dB.wav,supertonic:1,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic1_32_clean.wav,supertonic:1,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic1_32_echo_15dB.wav,supertonic:1,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic1_33_clean.wav,supertonic:1,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic1_33_white_10dB.wav,supertonic:1,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic1_34_clean.wav,supertonic:1,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic1_34_babble_10dB.wav,supertonic:1,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic1_35_clean.wav,supertonic:1,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic1_35_echo_15dB.wav,supertonic:1,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic2_00_clean.wav,supertonic:2,pt,clean,wake,VOX,1,0.96
+trained@0.9,pt_supertonic2_00_white_10dB.wav,supertonic:2,pt,white_10dB,wake,VOX,1,1.12
+trained@0.9,pt_supertonic2_01_clean.wav,supertonic:2,pt,clean,command,"VOX, que horas são agora?",1,0.96
+trained@0.9,pt_supertonic2_01_babble_10dB.wav,supertonic:2,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic2_02_clean.wav,supertonic:2,pt,clean,command,"VOX, que horas são?",1,0.96
+trained@0.9,pt_supertonic2_02_echo_15dB.wav,supertonic:2,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic2_03_clean.wav,supertonic:2,pt,clean,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic2_03_white_10dB.wav,supertonic:2,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic2_04_clean.wav,supertonic:2,pt,clean,command,"VOX, que dia é hoje?",1,0.96
+trained@0.9,pt_supertonic2_04_babble_10dB.wav,supertonic:2,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic2_05_clean.wav,supertonic:2,pt,clean,command,"VOX, qual é a data de hoje?",1,0.96
+trained@0.9,pt_supertonic2_05_echo_15dB.wav,supertonic:2,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic2_06_clean.wav,supertonic:2,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic2_06_white_10dB.wav,supertonic:2,pt,white_10dB,command,"VOX, oi",0,
+trained@0.9,pt_supertonic2_07_clean.wav,supertonic:2,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic2_07_babble_10dB.wav,supertonic:2,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic2_08_clean.wav,supertonic:2,pt,clean,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic2_08_echo_15dB.wav,supertonic:2,pt,echo_15dB,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic2_09_clean.wav,supertonic:2,pt,clean,command,"VOX, boa tarde",1,1.12
+trained@0.9,pt_supertonic2_09_white_10dB.wav,supertonic:2,pt,white_10dB,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic2_10_clean.wav,supertonic:2,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic2_10_babble_10dB.wav,supertonic:2,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic2_11_clean.wav,supertonic:2,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic2_11_echo_15dB.wav,supertonic:2,pt,echo_15dB,command,"VOX, abrir a Wikipédia",0,
+trained@0.9,pt_supertonic2_12_clean.wav,supertonic:2,pt,clean,command,"VOX, abra o YouTube",1,1.12
+trained@0.9,pt_supertonic2_12_white_10dB.wav,supertonic:2,pt,white_10dB,command,"VOX, abra o YouTube",0,
+trained@0.9,pt_supertonic2_13_clean.wav,supertonic:2,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic2_13_babble_10dB.wav,supertonic:2,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic2_14_clean.wav,supertonic:2,pt,clean,argument,"VOX, pesquise cinema em cartaz",1,0.96
+trained@0.9,pt_supertonic2_14_echo_15dB.wav,supertonic:2,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic2_15_clean.wav,supertonic:2,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic2_15_white_10dB.wav,supertonic:2,pt,white_10dB,argument,"VOX, procure por remédio para gripe",0,
+trained@0.9,pt_supertonic2_16_clean.wav,supertonic:2,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic2_16_babble_10dB.wav,supertonic:2,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic2_17_clean.wav,supertonic:2,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,1.04
+trained@0.9,pt_supertonic2_17_echo_15dB.wav,supertonic:2,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic2_18_clean.wav,supertonic:2,pt,clean,command,"VOX, encerrar",1,1.12
+trained@0.9,pt_supertonic2_18_white_10dB.wav,supertonic:2,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic2_19_clean.wav,supertonic:2,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic2_19_babble_10dB.wav,supertonic:2,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic2_20_clean.wav,supertonic:2,pt,clean,command,"VOX, até logo",0,
+trained@0.9,pt_supertonic2_20_echo_15dB.wav,supertonic:2,pt,echo_15dB,command,"VOX, até logo",1,1.36
+trained@0.9,pt_supertonic2_21_clean.wav,supertonic:2,pt,clean,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic2_21_white_10dB.wav,supertonic:2,pt,white_10dB,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic2_22_clean.wav,supertonic:2,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic2_22_babble_10dB.wav,supertonic:2,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic2_23_clean.wav,supertonic:2,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic2_23_echo_15dB.wav,supertonic:2,pt,echo_15dB,invalid,"VOX, ligue a luz",1,1.28
+trained@0.9,pt_supertonic2_24_clean.wav,supertonic:2,pt,clean,invalid,"VOX, qual é o seu nome?",1,0.96
+trained@0.9,pt_supertonic2_24_white_10dB.wav,supertonic:2,pt,white_10dB,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic2_25_clean.wav,supertonic:2,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic2_25_babble_10dB.wav,supertonic:2,pt,babble_10dB,invalid,"VOX, abra a porta",0,
+trained@0.9,pt_supertonic2_26_clean.wav,supertonic:2,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic2_26_echo_15dB.wav,supertonic:2,pt,echo_15dB,invalid,"VOX, apague meus arquivos",1,1.28
+trained@0.9,pt_supertonic2_27_clean.wav,supertonic:2,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic2_27_white_10dB.wav,supertonic:2,pt,white_10dB,similar,"Fox, que horas são?",1,1.36
+trained@0.9,pt_supertonic2_28_clean.wav,supertonic:2,pt,clean,similar,"Voz, abra o Google",1,0.96
+trained@0.9,pt_supertonic2_28_babble_10dB.wav,supertonic:2,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic2_29_clean.wav,supertonic:2,pt,clean,similar,volte para casa cedo,1,0.96
+trained@0.9,pt_supertonic2_29_echo_15dB.wav,supertonic:2,pt,echo_15dB,similar,volte para casa cedo,1,0.96
+trained@0.9,pt_supertonic2_30_clean.wav,supertonic:2,pt,clean,similar,vou sair agora,1,0.96
+trained@0.9,pt_supertonic2_30_white_10dB.wav,supertonic:2,pt,white_10dB,similar,vou sair agora,1,1.36
+trained@0.9,pt_supertonic2_31_clean.wav,supertonic:2,pt,clean,similar,o boxe começou,1,0.96
+trained@0.9,pt_supertonic2_31_babble_10dB.wav,supertonic:2,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic2_32_clean.wav,supertonic:2,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic2_32_echo_15dB.wav,supertonic:2,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic2_33_clean.wav,supertonic:2,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic2_33_white_10dB.wav,supertonic:2,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic2_34_clean.wav,supertonic:2,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic2_34_babble_10dB.wav,supertonic:2,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic2_35_clean.wav,supertonic:2,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic2_35_echo_15dB.wav,supertonic:2,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic3_00_clean.wav,supertonic:3,pt,clean,wake,VOX,0,
+trained@0.9,pt_supertonic3_00_white_10dB.wav,supertonic:3,pt,white_10dB,wake,VOX,0,
+trained@0.9,pt_supertonic3_01_clean.wav,supertonic:3,pt,clean,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic3_01_babble_10dB.wav,supertonic:3,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic3_02_clean.wav,supertonic:3,pt,clean,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic3_02_echo_15dB.wav,supertonic:3,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic3_03_clean.wav,supertonic:3,pt,clean,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic3_03_white_10dB.wav,supertonic:3,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic3_04_clean.wav,supertonic:3,pt,clean,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic3_04_babble_10dB.wav,supertonic:3,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic3_05_clean.wav,supertonic:3,pt,clean,command,"VOX, qual é a data de hoje?",1,0.96
+trained@0.9,pt_supertonic3_05_echo_15dB.wav,supertonic:3,pt,echo_15dB,command,"VOX, qual é a data de hoje?",1,1.20
+trained@0.9,pt_supertonic3_06_clean.wav,supertonic:3,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic3_06_white_10dB.wav,supertonic:3,pt,white_10dB,command,"VOX, oi",0,
+trained@0.9,pt_supertonic3_07_clean.wav,supertonic:3,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic3_07_babble_10dB.wav,supertonic:3,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic3_08_clean.wav,supertonic:3,pt,clean,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic3_08_echo_15dB.wav,supertonic:3,pt,echo_15dB,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic3_09_clean.wav,supertonic:3,pt,clean,command,"VOX, boa tarde",1,1.12
+trained@0.9,pt_supertonic3_09_white_10dB.wav,supertonic:3,pt,white_10dB,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic3_10_clean.wav,supertonic:3,pt,clean,command,"VOX, abra o Google",1,1.12
+trained@0.9,pt_supertonic3_10_babble_10dB.wav,supertonic:3,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic3_11_clean.wav,supertonic:3,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic3_11_echo_15dB.wav,supertonic:3,pt,echo_15dB,command,"VOX, abrir a Wikipédia",0,
+trained@0.9,pt_supertonic3_12_clean.wav,supertonic:3,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic3_12_white_10dB.wav,supertonic:3,pt,white_10dB,command,"VOX, abra o YouTube",0,
+trained@0.9,pt_supertonic3_13_clean.wav,supertonic:3,pt,clean,command,"VOX, abre o ChatGPT",1,0.88
+trained@0.9,pt_supertonic3_13_babble_10dB.wav,supertonic:3,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic3_14_clean.wav,supertonic:3,pt,clean,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic3_14_echo_15dB.wav,supertonic:3,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic3_15_clean.wav,supertonic:3,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.88
+trained@0.9,pt_supertonic3_15_white_10dB.wav,supertonic:3,pt,white_10dB,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic3_16_clean.wav,supertonic:3,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic3_16_babble_10dB.wav,supertonic:3,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic3_17_clean.wav,supertonic:3,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,0.96
+trained@0.9,pt_supertonic3_17_echo_15dB.wav,supertonic:3,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic3_18_clean.wav,supertonic:3,pt,clean,command,"VOX, encerrar",1,0.96
+trained@0.9,pt_supertonic3_18_white_10dB.wav,supertonic:3,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic3_19_clean.wav,supertonic:3,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic3_19_babble_10dB.wav,supertonic:3,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic3_20_clean.wav,supertonic:3,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic3_20_echo_15dB.wav,supertonic:3,pt,echo_15dB,command,"VOX, até logo",1,1.20
+trained@0.9,pt_supertonic3_21_clean.wav,supertonic:3,pt,clean,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic3_21_white_10dB.wav,supertonic:3,pt,white_10dB,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic3_22_clean.wav,supertonic:3,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic3_22_babble_10dB.wav,supertonic:3,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic3_23_clean.wav,supertonic:3,pt,clean,invalid,"VOX, ligue a luz",1,0.88
+trained@0.9,pt_supertonic3_23_echo_15dB.wav,supertonic:3,pt,echo_15dB,invalid,"VOX, ligue a luz",1,1.04
+trained@0.9,pt_supertonic3_24_clean.wav,supertonic:3,pt,clean,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic3_24_white_10dB.wav,supertonic:3,pt,white_10dB,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic3_25_clean.wav,supertonic:3,pt,clean,invalid,"VOX, abra a porta",0,
+trained@0.9,pt_supertonic3_25_babble_10dB.wav,supertonic:3,pt,babble_10dB,invalid,"VOX, abra a porta",0,
+trained@0.9,pt_supertonic3_26_clean.wav,supertonic:3,pt,clean,invalid,"VOX, apague meus arquivos",1,0.88
+trained@0.9,pt_supertonic3_26_echo_15dB.wav,supertonic:3,pt,echo_15dB,invalid,"VOX, apague meus arquivos",0,
+trained@0.9,pt_supertonic3_27_clean.wav,supertonic:3,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic3_27_white_10dB.wav,supertonic:3,pt,white_10dB,similar,"Fox, que horas são?",0,
+trained@0.9,pt_supertonic3_28_clean.wav,supertonic:3,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic3_28_babble_10dB.wav,supertonic:3,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic3_29_clean.wav,supertonic:3,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic3_29_echo_15dB.wav,supertonic:3,pt,echo_15dB,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic3_30_clean.wav,supertonic:3,pt,clean,similar,vou sair agora,0,
+trained@0.9,pt_supertonic3_30_white_10dB.wav,supertonic:3,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic3_31_clean.wav,supertonic:3,pt,clean,similar,o boxe começou,0,
+trained@0.9,pt_supertonic3_31_babble_10dB.wav,supertonic:3,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic3_32_clean.wav,supertonic:3,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic3_32_echo_15dB.wav,supertonic:3,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic3_33_clean.wav,supertonic:3,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic3_33_white_10dB.wav,supertonic:3,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic3_34_clean.wav,supertonic:3,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic3_34_babble_10dB.wav,supertonic:3,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic3_35_clean.wav,supertonic:3,pt,clean,other,vou encerrar a conta do banco,1,1.04
+trained@0.9,pt_supertonic3_35_echo_15dB.wav,supertonic:3,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic4_00_clean.wav,supertonic:4,pt,clean,wake,VOX,1,0.88
+trained@0.9,pt_supertonic4_00_white_10dB.wav,supertonic:4,pt,white_10dB,wake,VOX,1,0.88
+trained@0.9,pt_supertonic4_01_clean.wav,supertonic:4,pt,clean,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic4_01_babble_10dB.wav,supertonic:4,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic4_02_clean.wav,supertonic:4,pt,clean,command,"VOX, que horas são?",1,0.88
+trained@0.9,pt_supertonic4_02_echo_15dB.wav,supertonic:4,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic4_03_clean.wav,supertonic:4,pt,clean,command,"VOX, qual é a hora?",1,0.88
+trained@0.9,pt_supertonic4_03_white_10dB.wav,supertonic:4,pt,white_10dB,command,"VOX, qual é a hora?",1,1.20
+trained@0.9,pt_supertonic4_04_clean.wav,supertonic:4,pt,clean,command,"VOX, que dia é hoje?",1,0.96
+trained@0.9,pt_supertonic4_04_babble_10dB.wav,supertonic:4,pt,babble_10dB,command,"VOX, que dia é hoje?",1,1.28
+trained@0.9,pt_supertonic4_05_clean.wav,supertonic:4,pt,clean,command,"VOX, qual é a data de hoje?",1,0.96
+trained@0.9,pt_supertonic4_05_echo_15dB.wav,supertonic:4,pt,echo_15dB,command,"VOX, qual é a data de hoje?",1,1.12
+trained@0.9,pt_supertonic4_06_clean.wav,supertonic:4,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic4_06_white_10dB.wav,supertonic:4,pt,white_10dB,command,"VOX, oi",0,
+trained@0.9,pt_supertonic4_07_clean.wav,supertonic:4,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic4_07_babble_10dB.wav,supertonic:4,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic4_08_clean.wav,supertonic:4,pt,clean,command,"VOX, bom dia",1,0.96
+trained@0.9,pt_supertonic4_08_echo_15dB.wav,supertonic:4,pt,echo_15dB,command,"VOX, bom dia",1,1.04
+trained@0.9,pt_supertonic4_09_clean.wav,supertonic:4,pt,clean,command,"VOX, boa tarde",1,0.96
+trained@0.9,pt_supertonic4_09_white_10dB.wav,supertonic:4,pt,white_10dB,command,"VOX, boa tarde",1,1.20
+trained@0.9,pt_supertonic4_10_clean.wav,supertonic:4,pt,clean,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic4_10_babble_10dB.wav,supertonic:4,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic4_11_clean.wav,supertonic:4,pt,clean,command,"VOX, abrir a Wikipédia",1,0.88
+trained@0.9,pt_supertonic4_11_echo_15dB.wav,supertonic:4,pt,echo_15dB,command,"VOX, abrir a Wikipédia",0,
+trained@0.9,pt_supertonic4_12_clean.wav,supertonic:4,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic4_12_white_10dB.wav,supertonic:4,pt,white_10dB,command,"VOX, abra o YouTube",0,
+trained@0.9,pt_supertonic4_13_clean.wav,supertonic:4,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic4_13_babble_10dB.wav,supertonic:4,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic4_14_clean.wav,supertonic:4,pt,clean,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic4_14_echo_15dB.wav,supertonic:4,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic4_15_clean.wav,supertonic:4,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic4_15_white_10dB.wav,supertonic:4,pt,white_10dB,argument,"VOX, procure por remédio para gripe",0,
+trained@0.9,pt_supertonic4_16_clean.wav,supertonic:4,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic4_16_babble_10dB.wav,supertonic:4,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic4_17_clean.wav,supertonic:4,pt,clean,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic4_17_echo_15dB.wav,supertonic:4,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",1,1.12
+trained@0.9,pt_supertonic4_18_clean.wav,supertonic:4,pt,clean,command,"VOX, encerrar",1,0.96
+trained@0.9,pt_supertonic4_18_white_10dB.wav,supertonic:4,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic4_19_clean.wav,supertonic:4,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic4_19_babble_10dB.wav,supertonic:4,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic4_20_clean.wav,supertonic:4,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic4_20_echo_15dB.wav,supertonic:4,pt,echo_15dB,command,"VOX, até logo",1,1.12
+trained@0.9,pt_supertonic4_21_clean.wav,supertonic:4,pt,clean,command,"VOX, tchau",1,0.88
+trained@0.9,pt_supertonic4_21_white_10dB.wav,supertonic:4,pt,white_10dB,command,"VOX, tchau",1,0.96
+trained@0.9,pt_supertonic4_22_clean.wav,supertonic:4,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic4_22_babble_10dB.wav,supertonic:4,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic4_23_clean.wav,supertonic:4,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic4_23_echo_15dB.wav,supertonic:4,pt,echo_15dB,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic4_24_clean.wav,supertonic:4,pt,clean,invalid,"VOX, qual é o seu nome?",1,0.88
+trained@0.9,pt_supertonic4_24_white_10dB.wav,supertonic:4,pt,white_10dB,invalid,"VOX, qual é o seu nome?",1,0.88
+trained@0.9,pt_supertonic4_25_clean.wav,supertonic:4,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic4_25_babble_10dB.wav,supertonic:4,pt,babble_10dB,invalid,"VOX, abra a porta",1,1.28
+trained@0.9,pt_supertonic4_26_clean.wav,supertonic:4,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic4_26_echo_15dB.wav,supertonic:4,pt,echo_15dB,invalid,"VOX, apague meus arquivos",0,
+trained@0.9,pt_supertonic4_27_clean.wav,supertonic:4,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic4_27_white_10dB.wav,supertonic:4,pt,white_10dB,similar,"Fox, que horas são?",1,1.12
+trained@0.9,pt_supertonic4_28_clean.wav,supertonic:4,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic4_28_babble_10dB.wav,supertonic:4,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic4_29_clean.wav,supertonic:4,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic4_29_echo_15dB.wav,supertonic:4,pt,echo_15dB,similar,volte para casa cedo,1,1.12
+trained@0.9,pt_supertonic4_30_clean.wav,supertonic:4,pt,clean,similar,vou sair agora,1,0.96
+trained@0.9,pt_supertonic4_30_white_10dB.wav,supertonic:4,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic4_31_clean.wav,supertonic:4,pt,clean,similar,o boxe começou,1,0.96
+trained@0.9,pt_supertonic4_31_babble_10dB.wav,supertonic:4,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic4_32_clean.wav,supertonic:4,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic4_32_echo_15dB.wav,supertonic:4,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic4_33_clean.wav,supertonic:4,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic4_33_white_10dB.wav,supertonic:4,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic4_34_clean.wav,supertonic:4,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic4_34_babble_10dB.wav,supertonic:4,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic4_35_clean.wav,supertonic:4,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic4_35_echo_15dB.wav,supertonic:4,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic5_00_clean.wav,supertonic:5,pt,clean,wake,VOX,1,0.96
+trained@0.9,pt_supertonic5_00_white_10dB.wav,supertonic:5,pt,white_10dB,wake,VOX,1,1.04
+trained@0.9,pt_supertonic5_01_clean.wav,supertonic:5,pt,clean,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic5_01_babble_10dB.wav,supertonic:5,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic5_02_clean.wav,supertonic:5,pt,clean,command,"VOX, que horas são?",1,0.96
+trained@0.9,pt_supertonic5_02_echo_15dB.wav,supertonic:5,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic5_03_clean.wav,supertonic:5,pt,clean,command,"VOX, qual é a hora?",1,1.12
+trained@0.9,pt_supertonic5_03_white_10dB.wav,supertonic:5,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic5_04_clean.wav,supertonic:5,pt,clean,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic5_04_babble_10dB.wav,supertonic:5,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic5_05_clean.wav,supertonic:5,pt,clean,command,"VOX, qual é a data de hoje?",1,0.96
+trained@0.9,pt_supertonic5_05_echo_15dB.wav,supertonic:5,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic5_06_clean.wav,supertonic:5,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic5_06_white_10dB.wav,supertonic:5,pt,white_10dB,command,"VOX, oi",0,
+trained@0.9,pt_supertonic5_07_clean.wav,supertonic:5,pt,clean,command,"VOX, olá",1,1.04
+trained@0.9,pt_supertonic5_07_babble_10dB.wav,supertonic:5,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic5_08_clean.wav,supertonic:5,pt,clean,command,"VOX, bom dia",1,0.96
+trained@0.9,pt_supertonic5_08_echo_15dB.wav,supertonic:5,pt,echo_15dB,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic5_09_clean.wav,supertonic:5,pt,clean,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic5_09_white_10dB.wav,supertonic:5,pt,white_10dB,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic5_10_clean.wav,supertonic:5,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic5_10_babble_10dB.wav,supertonic:5,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic5_11_clean.wav,supertonic:5,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic5_11_echo_15dB.wav,supertonic:5,pt,echo_15dB,command,"VOX, abrir a Wikipédia",1,1.12
+trained@0.9,pt_supertonic5_12_clean.wav,supertonic:5,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic5_12_white_10dB.wav,supertonic:5,pt,white_10dB,command,"VOX, abra o YouTube",1,1.04
+trained@0.9,pt_supertonic5_13_clean.wav,supertonic:5,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic5_13_babble_10dB.wav,supertonic:5,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic5_14_clean.wav,supertonic:5,pt,clean,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic5_14_echo_15dB.wav,supertonic:5,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic5_15_clean.wav,supertonic:5,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic5_15_white_10dB.wav,supertonic:5,pt,white_10dB,argument,"VOX, procure por remédio para gripe",0,
+trained@0.9,pt_supertonic5_16_clean.wav,supertonic:5,pt,clean,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic5_16_babble_10dB.wav,supertonic:5,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic5_17_clean.wav,supertonic:5,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,1.04
+trained@0.9,pt_supertonic5_17_echo_15dB.wav,supertonic:5,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",1,1.12
+trained@0.9,pt_supertonic5_18_clean.wav,supertonic:5,pt,clean,command,"VOX, encerrar",1,0.96
+trained@0.9,pt_supertonic5_18_white_10dB.wav,supertonic:5,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic5_19_clean.wav,supertonic:5,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic5_19_babble_10dB.wav,supertonic:5,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic5_20_clean.wav,supertonic:5,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic5_20_echo_15dB.wav,supertonic:5,pt,echo_15dB,command,"VOX, até logo",0,
+trained@0.9,pt_supertonic5_21_clean.wav,supertonic:5,pt,clean,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic5_21_white_10dB.wav,supertonic:5,pt,white_10dB,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic5_22_clean.wav,supertonic:5,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic5_22_babble_10dB.wav,supertonic:5,pt,babble_10dB,invalid,"VOX, toque uma música",1,1.20
+trained@0.9,pt_supertonic5_23_clean.wav,supertonic:5,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic5_23_echo_15dB.wav,supertonic:5,pt,echo_15dB,invalid,"VOX, ligue a luz",1,1.04
+trained@0.9,pt_supertonic5_24_clean.wav,supertonic:5,pt,clean,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic5_24_white_10dB.wav,supertonic:5,pt,white_10dB,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic5_25_clean.wav,supertonic:5,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic5_25_babble_10dB.wav,supertonic:5,pt,babble_10dB,invalid,"VOX, abra a porta",0,
+trained@0.9,pt_supertonic5_26_clean.wav,supertonic:5,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic5_26_echo_15dB.wav,supertonic:5,pt,echo_15dB,invalid,"VOX, apague meus arquivos",1,1.20
+trained@0.9,pt_supertonic5_27_clean.wav,supertonic:5,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic5_27_white_10dB.wav,supertonic:5,pt,white_10dB,similar,"Fox, que horas são?",0,
+trained@0.9,pt_supertonic5_28_clean.wav,supertonic:5,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic5_28_babble_10dB.wav,supertonic:5,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic5_29_clean.wav,supertonic:5,pt,clean,similar,volte para casa cedo,1,0.96
+trained@0.9,pt_supertonic5_29_echo_15dB.wav,supertonic:5,pt,echo_15dB,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic5_30_clean.wav,supertonic:5,pt,clean,similar,vou sair agora,1,0.96
+trained@0.9,pt_supertonic5_30_white_10dB.wav,supertonic:5,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic5_31_clean.wav,supertonic:5,pt,clean,similar,o boxe começou,1,1.04
+trained@0.9,pt_supertonic5_31_babble_10dB.wav,supertonic:5,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic5_32_clean.wav,supertonic:5,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic5_32_echo_15dB.wav,supertonic:5,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic5_33_clean.wav,supertonic:5,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic5_33_white_10dB.wav,supertonic:5,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic5_34_clean.wav,supertonic:5,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic5_34_babble_10dB.wav,supertonic:5,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic5_35_clean.wav,supertonic:5,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic5_35_echo_15dB.wav,supertonic:5,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic6_00_clean.wav,supertonic:6,pt,clean,wake,VOX,1,0.96
+trained@0.9,pt_supertonic6_00_white_10dB.wav,supertonic:6,pt,white_10dB,wake,VOX,1,0.96
+trained@0.9,pt_supertonic6_01_clean.wav,supertonic:6,pt,clean,command,"VOX, que horas são agora?",1,0.96
+trained@0.9,pt_supertonic6_01_babble_10dB.wav,supertonic:6,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic6_02_clean.wav,supertonic:6,pt,clean,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic6_02_echo_15dB.wav,supertonic:6,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic6_03_clean.wav,supertonic:6,pt,clean,command,"VOX, qual é a hora?",1,0.96
+trained@0.9,pt_supertonic6_03_white_10dB.wav,supertonic:6,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic6_04_clean.wav,supertonic:6,pt,clean,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic6_04_babble_10dB.wav,supertonic:6,pt,babble_10dB,command,"VOX, que dia é hoje?",1,1.12
+trained@0.9,pt_supertonic6_05_clean.wav,supertonic:6,pt,clean,command,"VOX, qual é a data de hoje?",1,0.96
+trained@0.9,pt_supertonic6_05_echo_15dB.wav,supertonic:6,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic6_06_clean.wav,supertonic:6,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic6_06_white_10dB.wav,supertonic:6,pt,white_10dB,command,"VOX, oi",0,
+trained@0.9,pt_supertonic6_07_clean.wav,supertonic:6,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic6_07_babble_10dB.wav,supertonic:6,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic6_08_clean.wav,supertonic:6,pt,clean,command,"VOX, bom dia",1,0.96
+trained@0.9,pt_supertonic6_08_echo_15dB.wav,supertonic:6,pt,echo_15dB,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic6_09_clean.wav,supertonic:6,pt,clean,command,"VOX, boa tarde",1,0.96
+trained@0.9,pt_supertonic6_09_white_10dB.wav,supertonic:6,pt,white_10dB,command,"VOX, boa tarde",1,1.04
+trained@0.9,pt_supertonic6_10_clean.wav,supertonic:6,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic6_10_babble_10dB.wav,supertonic:6,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic6_11_clean.wav,supertonic:6,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic6_11_echo_15dB.wav,supertonic:6,pt,echo_15dB,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic6_12_clean.wav,supertonic:6,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic6_12_white_10dB.wav,supertonic:6,pt,white_10dB,command,"VOX, abra o YouTube",1,1.12
+trained@0.9,pt_supertonic6_13_clean.wav,supertonic:6,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic6_13_babble_10dB.wav,supertonic:6,pt,babble_10dB,command,"VOX, abre o ChatGPT",1,1.28
+trained@0.9,pt_supertonic6_14_clean.wav,supertonic:6,pt,clean,argument,"VOX, pesquise cinema em cartaz",1,0.96
+trained@0.9,pt_supertonic6_14_echo_15dB.wav,supertonic:6,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",1,1.12
+trained@0.9,pt_supertonic6_15_clean.wav,supertonic:6,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic6_15_white_10dB.wav,supertonic:6,pt,white_10dB,argument,"VOX, procure por remédio para gripe",1,1.12
+trained@0.9,pt_supertonic6_16_clean.wav,supertonic:6,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic6_16_babble_10dB.wav,supertonic:6,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic6_17_clean.wav,supertonic:6,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,0.96
+trained@0.9,pt_supertonic6_17_echo_15dB.wav,supertonic:6,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",1,1.04
+trained@0.9,pt_supertonic6_18_clean.wav,supertonic:6,pt,clean,command,"VOX, encerrar",1,0.96
+trained@0.9,pt_supertonic6_18_white_10dB.wav,supertonic:6,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic6_19_clean.wav,supertonic:6,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic6_19_babble_10dB.wav,supertonic:6,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic6_20_clean.wav,supertonic:6,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic6_20_echo_15dB.wav,supertonic:6,pt,echo_15dB,command,"VOX, até logo",1,1.12
+trained@0.9,pt_supertonic6_21_clean.wav,supertonic:6,pt,clean,command,"VOX, tchau",1,0.96
+trained@0.9,pt_supertonic6_21_white_10dB.wav,supertonic:6,pt,white_10dB,command,"VOX, tchau",1,1.12
+trained@0.9,pt_supertonic6_22_clean.wav,supertonic:6,pt,clean,invalid,"VOX, toque uma música",1,1.20
+trained@0.9,pt_supertonic6_22_babble_10dB.wav,supertonic:6,pt,babble_10dB,invalid,"VOX, toque uma música",1,1.20
+trained@0.9,pt_supertonic6_23_clean.wav,supertonic:6,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic6_23_echo_15dB.wav,supertonic:6,pt,echo_15dB,invalid,"VOX, ligue a luz",1,1.04
+trained@0.9,pt_supertonic6_24_clean.wav,supertonic:6,pt,clean,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic6_24_white_10dB.wav,supertonic:6,pt,white_10dB,invalid,"VOX, qual é o seu nome?",1,1.20
+trained@0.9,pt_supertonic6_25_clean.wav,supertonic:6,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic6_25_babble_10dB.wav,supertonic:6,pt,babble_10dB,invalid,"VOX, abra a porta",0,2.08
+trained@0.9,pt_supertonic6_26_clean.wav,supertonic:6,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic6_26_echo_15dB.wav,supertonic:6,pt,echo_15dB,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic6_27_clean.wav,supertonic:6,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic6_27_white_10dB.wav,supertonic:6,pt,white_10dB,similar,"Fox, que horas são?",1,1.12
+trained@0.9,pt_supertonic6_28_clean.wav,supertonic:6,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic6_28_babble_10dB.wav,supertonic:6,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic6_29_clean.wav,supertonic:6,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic6_29_echo_15dB.wav,supertonic:6,pt,echo_15dB,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic6_30_clean.wav,supertonic:6,pt,clean,similar,vou sair agora,0,
+trained@0.9,pt_supertonic6_30_white_10dB.wav,supertonic:6,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic6_31_clean.wav,supertonic:6,pt,clean,similar,o boxe começou,1,0.96
+trained@0.9,pt_supertonic6_31_babble_10dB.wav,supertonic:6,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic6_32_clean.wav,supertonic:6,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic6_32_echo_15dB.wav,supertonic:6,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic6_33_clean.wav,supertonic:6,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic6_33_white_10dB.wav,supertonic:6,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic6_34_clean.wav,supertonic:6,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic6_34_babble_10dB.wav,supertonic:6,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic6_35_clean.wav,supertonic:6,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic6_35_echo_15dB.wav,supertonic:6,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic7_00_clean.wav,supertonic:7,pt,clean,wake,VOX,0,
+trained@0.9,pt_supertonic7_00_white_10dB.wav,supertonic:7,pt,white_10dB,wake,VOX,0,
+trained@0.9,pt_supertonic7_01_clean.wav,supertonic:7,pt,clean,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic7_01_babble_10dB.wav,supertonic:7,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic7_02_clean.wav,supertonic:7,pt,clean,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic7_02_echo_15dB.wav,supertonic:7,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic7_03_clean.wav,supertonic:7,pt,clean,command,"VOX, qual é a hora?",1,0.96
+trained@0.9,pt_supertonic7_03_white_10dB.wav,supertonic:7,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic7_04_clean.wav,supertonic:7,pt,clean,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic7_04_babble_10dB.wav,supertonic:7,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic7_05_clean.wav,supertonic:7,pt,clean,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic7_05_echo_15dB.wav,supertonic:7,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic7_06_clean.wav,supertonic:7,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic7_06_white_10dB.wav,supertonic:7,pt,white_10dB,command,"VOX, oi",0,
+trained@0.9,pt_supertonic7_07_clean.wav,supertonic:7,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic7_07_babble_10dB.wav,supertonic:7,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic7_08_clean.wav,supertonic:7,pt,clean,command,"VOX, bom dia",1,1.12
+trained@0.9,pt_supertonic7_08_echo_15dB.wav,supertonic:7,pt,echo_15dB,command,"VOX, bom dia",1,1.20
+trained@0.9,pt_supertonic7_09_clean.wav,supertonic:7,pt,clean,command,"VOX, boa tarde",1,0.96
+trained@0.9,pt_supertonic7_09_white_10dB.wav,supertonic:7,pt,white_10dB,command,"VOX, boa tarde",1,1.12
+trained@0.9,pt_supertonic7_10_clean.wav,supertonic:7,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic7_10_babble_10dB.wav,supertonic:7,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic7_11_clean.wav,supertonic:7,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic7_11_echo_15dB.wav,supertonic:7,pt,echo_15dB,command,"VOX, abrir a Wikipédia",0,
+trained@0.9,pt_supertonic7_12_clean.wav,supertonic:7,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic7_12_white_10dB.wav,supertonic:7,pt,white_10dB,command,"VOX, abra o YouTube",1,1.12
+trained@0.9,pt_supertonic7_13_clean.wav,supertonic:7,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic7_13_babble_10dB.wav,supertonic:7,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic7_14_clean.wav,supertonic:7,pt,clean,argument,"VOX, pesquise cinema em cartaz",1,0.96
+trained@0.9,pt_supertonic7_14_echo_15dB.wav,supertonic:7,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic7_15_clean.wav,supertonic:7,pt,clean,argument,"VOX, procure por remédio para gripe",1,1.04
+trained@0.9,pt_supertonic7_15_white_10dB.wav,supertonic:7,pt,white_10dB,argument,"VOX, procure por remédio para gripe",0,
+trained@0.9,pt_supertonic7_16_clean.wav,supertonic:7,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic7_16_babble_10dB.wav,supertonic:7,pt,babble_10dB,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic7_17_clean.wav,supertonic:7,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,0.96
+trained@0.9,pt_supertonic7_17_echo_15dB.wav,supertonic:7,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic7_18_clean.wav,supertonic:7,pt,clean,command,"VOX, encerrar",1,0.96
+trained@0.9,pt_supertonic7_18_white_10dB.wav,supertonic:7,pt,white_10dB,command,"VOX, encerrar",1,1.12
+trained@0.9,pt_supertonic7_19_clean.wav,supertonic:7,pt,clean,command,"VOX, sair",1,1.12
+trained@0.9,pt_supertonic7_19_babble_10dB.wav,supertonic:7,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic7_20_clean.wav,supertonic:7,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic7_20_echo_15dB.wav,supertonic:7,pt,echo_15dB,command,"VOX, até logo",0,
+trained@0.9,pt_supertonic7_21_clean.wav,supertonic:7,pt,clean,command,"VOX, tchau",1,0.96
+trained@0.9,pt_supertonic7_21_white_10dB.wav,supertonic:7,pt,white_10dB,command,"VOX, tchau",0,
+trained@0.9,pt_supertonic7_22_clean.wav,supertonic:7,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic7_22_babble_10dB.wav,supertonic:7,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic7_23_clean.wav,supertonic:7,pt,clean,invalid,"VOX, ligue a luz",0,
+trained@0.9,pt_supertonic7_23_echo_15dB.wav,supertonic:7,pt,echo_15dB,invalid,"VOX, ligue a luz",0,
+trained@0.9,pt_supertonic7_24_clean.wav,supertonic:7,pt,clean,invalid,"VOX, qual é o seu nome?",1,0.96
+trained@0.9,pt_supertonic7_24_white_10dB.wav,supertonic:7,pt,white_10dB,invalid,"VOX, qual é o seu nome?",1,0.96
+trained@0.9,pt_supertonic7_25_clean.wav,supertonic:7,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic7_25_babble_10dB.wav,supertonic:7,pt,babble_10dB,invalid,"VOX, abra a porta",1,1.20
+trained@0.9,pt_supertonic7_26_clean.wav,supertonic:7,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic7_26_echo_15dB.wav,supertonic:7,pt,echo_15dB,invalid,"VOX, apague meus arquivos",0,
+trained@0.9,pt_supertonic7_27_clean.wav,supertonic:7,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic7_27_white_10dB.wav,supertonic:7,pt,white_10dB,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic7_28_clean.wav,supertonic:7,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic7_28_babble_10dB.wav,supertonic:7,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic7_29_clean.wav,supertonic:7,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic7_29_echo_15dB.wav,supertonic:7,pt,echo_15dB,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic7_30_clean.wav,supertonic:7,pt,clean,similar,vou sair agora,0,
+trained@0.9,pt_supertonic7_30_white_10dB.wav,supertonic:7,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic7_31_clean.wav,supertonic:7,pt,clean,similar,o boxe começou,1,0.96
+trained@0.9,pt_supertonic7_31_babble_10dB.wav,supertonic:7,pt,babble_10dB,similar,o boxe começou,1,1.28
+trained@0.9,pt_supertonic7_32_clean.wav,supertonic:7,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic7_32_echo_15dB.wav,supertonic:7,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic7_33_clean.wav,supertonic:7,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic7_33_white_10dB.wav,supertonic:7,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic7_34_clean.wav,supertonic:7,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic7_34_babble_10dB.wav,supertonic:7,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic7_35_clean.wav,supertonic:7,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic7_35_echo_15dB.wav,supertonic:7,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic8_00_clean.wav,supertonic:8,pt,clean,wake,VOX,1,0.96
+trained@0.9,pt_supertonic8_00_white_10dB.wav,supertonic:8,pt,white_10dB,wake,VOX,1,1.12
+trained@0.9,pt_supertonic8_01_clean.wav,supertonic:8,pt,clean,command,"VOX, que horas são agora?",1,0.96
+trained@0.9,pt_supertonic8_01_babble_10dB.wav,supertonic:8,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic8_02_clean.wav,supertonic:8,pt,clean,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic8_02_echo_15dB.wav,supertonic:8,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic8_03_clean.wav,supertonic:8,pt,clean,command,"VOX, qual é a hora?",1,0.96
+trained@0.9,pt_supertonic8_03_white_10dB.wav,supertonic:8,pt,white_10dB,command,"VOX, qual é a hora?",0,
+trained@0.9,pt_supertonic8_04_clean.wav,supertonic:8,pt,clean,command,"VOX, que dia é hoje?",1,0.96
+trained@0.9,pt_supertonic8_04_babble_10dB.wav,supertonic:8,pt,babble_10dB,command,"VOX, que dia é hoje?",1,1.04
+trained@0.9,pt_supertonic8_05_clean.wav,supertonic:8,pt,clean,command,"VOX, qual é a data de hoje?",1,0.96
+trained@0.9,pt_supertonic8_05_echo_15dB.wav,supertonic:8,pt,echo_15dB,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic8_06_clean.wav,supertonic:8,pt,clean,command,"VOX, oi",1,1.04
+trained@0.9,pt_supertonic8_06_white_10dB.wav,supertonic:8,pt,white_10dB,command,"VOX, oi",1,1.04
+trained@0.9,pt_supertonic8_07_clean.wav,supertonic:8,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic8_07_babble_10dB.wav,supertonic:8,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic8_08_clean.wav,supertonic:8,pt,clean,command,"VOX, bom dia",0,
+trained@0.9,pt_supertonic8_08_echo_15dB.wav,supertonic:8,pt,echo_15dB,command,"VOX, bom dia",1,1.20
+trained@0.9,pt_supertonic8_09_clean.wav,supertonic:8,pt,clean,command,"VOX, boa tarde",1,0.96
+trained@0.9,pt_supertonic8_09_white_10dB.wav,supertonic:8,pt,white_10dB,command,"VOX, boa tarde",0,
+trained@0.9,pt_supertonic8_10_clean.wav,supertonic:8,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic8_10_babble_10dB.wav,supertonic:8,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic8_11_clean.wav,supertonic:8,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic8_11_echo_15dB.wav,supertonic:8,pt,echo_15dB,command,"VOX, abrir a Wikipédia",1,1.20
+trained@0.9,pt_supertonic8_12_clean.wav,supertonic:8,pt,clean,command,"VOX, abra o YouTube",1,0.96
+trained@0.9,pt_supertonic8_12_white_10dB.wav,supertonic:8,pt,white_10dB,command,"VOX, abra o YouTube",1,1.20
+trained@0.9,pt_supertonic8_13_clean.wav,supertonic:8,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic8_13_babble_10dB.wav,supertonic:8,pt,babble_10dB,command,"VOX, abre o ChatGPT",0,
+trained@0.9,pt_supertonic8_14_clean.wav,supertonic:8,pt,clean,argument,"VOX, pesquise cinema em cartaz",1,0.96
+trained@0.9,pt_supertonic8_14_echo_15dB.wav,supertonic:8,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic8_15_clean.wav,supertonic:8,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic8_15_white_10dB.wav,supertonic:8,pt,white_10dB,argument,"VOX, procure por remédio para gripe",0,
+trained@0.9,pt_supertonic8_16_clean.wav,supertonic:8,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic8_16_babble_10dB.wav,supertonic:8,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic8_17_clean.wav,supertonic:8,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,1.12
+trained@0.9,pt_supertonic8_17_echo_15dB.wav,supertonic:8,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic8_18_clean.wav,supertonic:8,pt,clean,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic8_18_white_10dB.wav,supertonic:8,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic8_19_clean.wav,supertonic:8,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic8_19_babble_10dB.wav,supertonic:8,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic8_20_clean.wav,supertonic:8,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic8_20_echo_15dB.wav,supertonic:8,pt,echo_15dB,command,"VOX, até logo",1,1.20
+trained@0.9,pt_supertonic8_21_clean.wav,supertonic:8,pt,clean,command,"VOX, tchau",1,1.12
+trained@0.9,pt_supertonic8_21_white_10dB.wav,supertonic:8,pt,white_10dB,command,"VOX, tchau",1,1.12
+trained@0.9,pt_supertonic8_22_clean.wav,supertonic:8,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic8_22_babble_10dB.wav,supertonic:8,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic8_23_clean.wav,supertonic:8,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic8_23_echo_15dB.wav,supertonic:8,pt,echo_15dB,invalid,"VOX, ligue a luz",0,
+trained@0.9,pt_supertonic8_24_clean.wav,supertonic:8,pt,clean,invalid,"VOX, qual é o seu nome?",1,0.96
+trained@0.9,pt_supertonic8_24_white_10dB.wav,supertonic:8,pt,white_10dB,invalid,"VOX, qual é o seu nome?",0,
+trained@0.9,pt_supertonic8_25_clean.wav,supertonic:8,pt,clean,invalid,"VOX, abra a porta",1,1.04
+trained@0.9,pt_supertonic8_25_babble_10dB.wav,supertonic:8,pt,babble_10dB,invalid,"VOX, abra a porta",0,
+trained@0.9,pt_supertonic8_26_clean.wav,supertonic:8,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic8_26_echo_15dB.wav,supertonic:8,pt,echo_15dB,invalid,"VOX, apague meus arquivos",0,
+trained@0.9,pt_supertonic8_27_clean.wav,supertonic:8,pt,clean,similar,"Fox, que horas são?",0,
+trained@0.9,pt_supertonic8_27_white_10dB.wav,supertonic:8,pt,white_10dB,similar,"Fox, que horas são?",0,
+trained@0.9,pt_supertonic8_28_clean.wav,supertonic:8,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic8_28_babble_10dB.wav,supertonic:8,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic8_29_clean.wav,supertonic:8,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic8_29_echo_15dB.wav,supertonic:8,pt,echo_15dB,similar,volte para casa cedo,1,0.96
+trained@0.9,pt_supertonic8_30_clean.wav,supertonic:8,pt,clean,similar,vou sair agora,1,0.96
+trained@0.9,pt_supertonic8_30_white_10dB.wav,supertonic:8,pt,white_10dB,similar,vou sair agora,1,1.04
+trained@0.9,pt_supertonic8_31_clean.wav,supertonic:8,pt,clean,similar,o boxe começou,0,
+trained@0.9,pt_supertonic8_31_babble_10dB.wav,supertonic:8,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic8_32_clean.wav,supertonic:8,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic8_32_echo_15dB.wav,supertonic:8,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic8_33_clean.wav,supertonic:8,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic8_33_white_10dB.wav,supertonic:8,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic8_34_clean.wav,supertonic:8,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic8_34_babble_10dB.wav,supertonic:8,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic8_35_clean.wav,supertonic:8,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic8_35_echo_15dB.wav,supertonic:8,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic9_00_clean.wav,supertonic:9,pt,clean,wake,VOX,1,0.96
+trained@0.9,pt_supertonic9_00_white_10dB.wav,supertonic:9,pt,white_10dB,wake,VOX,1,0.96
+trained@0.9,pt_supertonic9_01_clean.wav,supertonic:9,pt,clean,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic9_01_babble_10dB.wav,supertonic:9,pt,babble_10dB,command,"VOX, que horas são agora?",0,
+trained@0.9,pt_supertonic9_02_clean.wav,supertonic:9,pt,clean,command,"VOX, que horas são?",1,1.04
+trained@0.9,pt_supertonic9_02_echo_15dB.wav,supertonic:9,pt,echo_15dB,command,"VOX, que horas são?",0,
+trained@0.9,pt_supertonic9_03_clean.wav,supertonic:9,pt,clean,command,"VOX, qual é a hora?",1,0.96
+trained@0.9,pt_supertonic9_03_white_10dB.wav,supertonic:9,pt,white_10dB,command,"VOX, qual é a hora?",1,0.96
+trained@0.9,pt_supertonic9_04_clean.wav,supertonic:9,pt,clean,command,"VOX, que dia é hoje?",1,0.96
+trained@0.9,pt_supertonic9_04_babble_10dB.wav,supertonic:9,pt,babble_10dB,command,"VOX, que dia é hoje?",0,
+trained@0.9,pt_supertonic9_05_clean.wav,supertonic:9,pt,clean,command,"VOX, qual é a data de hoje?",0,
+trained@0.9,pt_supertonic9_05_echo_15dB.wav,supertonic:9,pt,echo_15dB,command,"VOX, qual é a data de hoje?",1,1.20
+trained@0.9,pt_supertonic9_06_clean.wav,supertonic:9,pt,clean,command,"VOX, oi",0,
+trained@0.9,pt_supertonic9_06_white_10dB.wav,supertonic:9,pt,white_10dB,command,"VOX, oi",1,1.20
+trained@0.9,pt_supertonic9_07_clean.wav,supertonic:9,pt,clean,command,"VOX, olá",1,0.96
+trained@0.9,pt_supertonic9_07_babble_10dB.wav,supertonic:9,pt,babble_10dB,command,"VOX, olá",0,
+trained@0.9,pt_supertonic9_08_clean.wav,supertonic:9,pt,clean,command,"VOX, bom dia",1,0.96
+trained@0.9,pt_supertonic9_08_echo_15dB.wav,supertonic:9,pt,echo_15dB,command,"VOX, bom dia",1,1.20
+trained@0.9,pt_supertonic9_09_clean.wav,supertonic:9,pt,clean,command,"VOX, boa tarde",1,0.96
+trained@0.9,pt_supertonic9_09_white_10dB.wav,supertonic:9,pt,white_10dB,command,"VOX, boa tarde",1,1.12
+trained@0.9,pt_supertonic9_10_clean.wav,supertonic:9,pt,clean,command,"VOX, abra o Google",1,0.96
+trained@0.9,pt_supertonic9_10_babble_10dB.wav,supertonic:9,pt,babble_10dB,command,"VOX, abra o Google",0,
+trained@0.9,pt_supertonic9_11_clean.wav,supertonic:9,pt,clean,command,"VOX, abrir a Wikipédia",1,0.96
+trained@0.9,pt_supertonic9_11_echo_15dB.wav,supertonic:9,pt,echo_15dB,command,"VOX, abrir a Wikipédia",1,1.20
+trained@0.9,pt_supertonic9_12_clean.wav,supertonic:9,pt,clean,command,"VOX, abra o YouTube",0,
+trained@0.9,pt_supertonic9_12_white_10dB.wav,supertonic:9,pt,white_10dB,command,"VOX, abra o YouTube",1,1.12
+trained@0.9,pt_supertonic9_13_clean.wav,supertonic:9,pt,clean,command,"VOX, abre o ChatGPT",1,0.96
+trained@0.9,pt_supertonic9_13_babble_10dB.wav,supertonic:9,pt,babble_10dB,command,"VOX, abre o ChatGPT",1,1.12
+trained@0.9,pt_supertonic9_14_clean.wav,supertonic:9,pt,clean,argument,"VOX, pesquise cinema em cartaz",1,0.96
+trained@0.9,pt_supertonic9_14_echo_15dB.wav,supertonic:9,pt,echo_15dB,argument,"VOX, pesquise cinema em cartaz",0,
+trained@0.9,pt_supertonic9_15_clean.wav,supertonic:9,pt,clean,argument,"VOX, procure por remédio para gripe",1,0.96
+trained@0.9,pt_supertonic9_15_white_10dB.wav,supertonic:9,pt,white_10dB,argument,"VOX, procure por remédio para gripe",1,1.12
+trained@0.9,pt_supertonic9_16_clean.wav,supertonic:9,pt,clean,argument,"VOX, busque horário de ônibus",1,0.96
+trained@0.9,pt_supertonic9_16_babble_10dB.wav,supertonic:9,pt,babble_10dB,argument,"VOX, busque horário de ônibus",0,
+trained@0.9,pt_supertonic9_17_clean.wav,supertonic:9,pt,clean,argument,"VOX, pesquise por como plantar tomate",1,1.12
+trained@0.9,pt_supertonic9_17_echo_15dB.wav,supertonic:9,pt,echo_15dB,argument,"VOX, pesquise por como plantar tomate",0,
+trained@0.9,pt_supertonic9_18_clean.wav,supertonic:9,pt,clean,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic9_18_white_10dB.wav,supertonic:9,pt,white_10dB,command,"VOX, encerrar",0,
+trained@0.9,pt_supertonic9_19_clean.wav,supertonic:9,pt,clean,command,"VOX, sair",1,0.96
+trained@0.9,pt_supertonic9_19_babble_10dB.wav,supertonic:9,pt,babble_10dB,command,"VOX, sair",0,
+trained@0.9,pt_supertonic9_20_clean.wav,supertonic:9,pt,clean,command,"VOX, até logo",1,0.96
+trained@0.9,pt_supertonic9_20_echo_15dB.wav,supertonic:9,pt,echo_15dB,command,"VOX, até logo",0,
+trained@0.9,pt_supertonic9_21_clean.wav,supertonic:9,pt,clean,command,"VOX, tchau",1,0.96
+trained@0.9,pt_supertonic9_21_white_10dB.wav,supertonic:9,pt,white_10dB,command,"VOX, tchau",1,0.96
+trained@0.9,pt_supertonic9_22_clean.wav,supertonic:9,pt,clean,invalid,"VOX, toque uma música",1,0.96
+trained@0.9,pt_supertonic9_22_babble_10dB.wav,supertonic:9,pt,babble_10dB,invalid,"VOX, toque uma música",0,
+trained@0.9,pt_supertonic9_23_clean.wav,supertonic:9,pt,clean,invalid,"VOX, ligue a luz",1,0.96
+trained@0.9,pt_supertonic9_23_echo_15dB.wav,supertonic:9,pt,echo_15dB,invalid,"VOX, ligue a luz",1,1.04
+trained@0.9,pt_supertonic9_24_clean.wav,supertonic:9,pt,clean,invalid,"VOX, qual é o seu nome?",1,1.04
+trained@0.9,pt_supertonic9_24_white_10dB.wav,supertonic:9,pt,white_10dB,invalid,"VOX, qual é o seu nome?",1,1.12
+trained@0.9,pt_supertonic9_25_clean.wav,supertonic:9,pt,clean,invalid,"VOX, abra a porta",1,0.96
+trained@0.9,pt_supertonic9_25_babble_10dB.wav,supertonic:9,pt,babble_10dB,invalid,"VOX, abra a porta",1,1.28
+trained@0.9,pt_supertonic9_26_clean.wav,supertonic:9,pt,clean,invalid,"VOX, apague meus arquivos",1,0.96
+trained@0.9,pt_supertonic9_26_echo_15dB.wav,supertonic:9,pt,echo_15dB,invalid,"VOX, apague meus arquivos",1,1.12
+trained@0.9,pt_supertonic9_27_clean.wav,supertonic:9,pt,clean,similar,"Fox, que horas são?",1,0.96
+trained@0.9,pt_supertonic9_27_white_10dB.wav,supertonic:9,pt,white_10dB,similar,"Fox, que horas são?",0,
+trained@0.9,pt_supertonic9_28_clean.wav,supertonic:9,pt,clean,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic9_28_babble_10dB.wav,supertonic:9,pt,babble_10dB,similar,"Voz, abra o Google",0,
+trained@0.9,pt_supertonic9_29_clean.wav,supertonic:9,pt,clean,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic9_29_echo_15dB.wav,supertonic:9,pt,echo_15dB,similar,volte para casa cedo,0,
+trained@0.9,pt_supertonic9_30_clean.wav,supertonic:9,pt,clean,similar,vou sair agora,0,
+trained@0.9,pt_supertonic9_30_white_10dB.wav,supertonic:9,pt,white_10dB,similar,vou sair agora,0,
+trained@0.9,pt_supertonic9_31_clean.wav,supertonic:9,pt,clean,similar,o boxe começou,1,0.96
+trained@0.9,pt_supertonic9_31_babble_10dB.wav,supertonic:9,pt,babble_10dB,similar,o boxe começou,0,
+trained@0.9,pt_supertonic9_32_clean.wav,supertonic:9,pt,clean,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic9_32_echo_15dB.wav,supertonic:9,pt,echo_15dB,similar,vocês podem encerrar,0,
+trained@0.9,pt_supertonic9_33_clean.wav,supertonic:9,pt,clean,other,que horas são agora?,0,
+trained@0.9,pt_supertonic9_33_white_10dB.wav,supertonic:9,pt,white_10dB,other,que horas são agora?,0,
+trained@0.9,pt_supertonic9_34_clean.wav,supertonic:9,pt,clean,other,abra o Google,0,
+trained@0.9,pt_supertonic9_34_babble_10dB.wav,supertonic:9,pt,babble_10dB,other,abra o Google,0,
+trained@0.9,pt_supertonic9_35_clean.wav,supertonic:9,pt,clean,other,vou encerrar a conta do banco,0,
+trained@0.9,pt_supertonic9_35_echo_15dB.wav,supertonic:9,pt,echo_15dB,other,vou encerrar a conta do banco,0,
+trained@0.9,en_supertonic0_00_clean.wav,supertonic:0,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic0_00_white_10dB.wav,supertonic:0,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic0_01_clean.wav,supertonic:0,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic0_01_babble_10dB.wav,supertonic:0,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic0_02_clean.wav,supertonic:0,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic0_02_echo_15dB.wav,supertonic:0,en,echo_15dB,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic0_03_clean.wav,supertonic:0,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic0_03_white_10dB.wav,supertonic:0,en,white_10dB,command,"VOX, what is the time?",1,1.28
+trained@0.9,en_supertonic0_04_clean.wav,supertonic:0,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic0_04_babble_10dB.wav,supertonic:0,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic0_05_clean.wav,supertonic:0,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic0_05_echo_15dB.wav,supertonic:0,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic0_06_clean.wav,supertonic:0,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic0_06_white_10dB.wav,supertonic:0,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic0_07_clean.wav,supertonic:0,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic0_07_babble_10dB.wav,supertonic:0,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic0_08_clean.wav,supertonic:0,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic0_08_echo_15dB.wav,supertonic:0,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic0_09_clean.wav,supertonic:0,en,clean,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic0_09_white_10dB.wav,supertonic:0,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic0_10_clean.wav,supertonic:0,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic0_10_babble_10dB.wav,supertonic:0,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic0_11_clean.wav,supertonic:0,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic0_11_echo_15dB.wav,supertonic:0,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic0_12_clean.wav,supertonic:0,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic0_12_white_10dB.wav,supertonic:0,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic0_13_clean.wav,supertonic:0,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic0_13_babble_10dB.wav,supertonic:0,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic0_14_clean.wav,supertonic:0,en,clean,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic0_14_echo_15dB.wav,supertonic:0,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic0_15_clean.wav,supertonic:0,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic0_15_white_10dB.wav,supertonic:0,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic0_16_clean.wav,supertonic:0,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic0_16_babble_10dB.wav,supertonic:0,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic0_17_clean.wav,supertonic:0,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic0_17_echo_15dB.wav,supertonic:0,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic0_18_clean.wav,supertonic:0,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic0_18_white_10dB.wav,supertonic:0,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic0_19_clean.wav,supertonic:0,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic0_19_babble_10dB.wav,supertonic:0,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic0_20_clean.wav,supertonic:0,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic0_20_echo_15dB.wav,supertonic:0,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic0_21_clean.wav,supertonic:0,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic0_21_white_10dB.wav,supertonic:0,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic0_22_clean.wav,supertonic:0,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic0_22_babble_10dB.wav,supertonic:0,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic0_23_clean.wav,supertonic:0,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic0_23_echo_15dB.wav,supertonic:0,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic0_24_clean.wav,supertonic:0,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_supertonic0_24_white_10dB.wav,supertonic:0,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic0_25_clean.wav,supertonic:0,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic0_25_babble_10dB.wav,supertonic:0,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic0_26_clean.wav,supertonic:0,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic0_26_echo_15dB.wav,supertonic:0,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic0_27_clean.wav,supertonic:0,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic0_27_white_10dB.wav,supertonic:0,en,white_10dB,similar,"Box, what time is it?",1,1.20
+trained@0.9,en_supertonic0_28_clean.wav,supertonic:0,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic0_28_babble_10dB.wav,supertonic:0,en,babble_10dB,similar,"Fox, open Google",1,1.28
+trained@0.9,en_supertonic0_29_clean.wav,supertonic:0,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic0_29_echo_15dB.wav,supertonic:0,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic0_30_clean.wav,supertonic:0,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic0_30_white_10dB.wav,supertonic:0,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic0_31_clean.wav,supertonic:0,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic0_31_babble_10dB.wav,supertonic:0,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic0_32_clean.wav,supertonic:0,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic0_32_echo_15dB.wav,supertonic:0,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic0_33_clean.wav,supertonic:0,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic0_33_white_10dB.wav,supertonic:0,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic0_34_clean.wav,supertonic:0,en,clean,other,open Google,0,
+trained@0.9,en_supertonic0_34_babble_10dB.wav,supertonic:0,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic0_35_clean.wav,supertonic:0,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic0_35_echo_15dB.wav,supertonic:0,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic1_00_clean.wav,supertonic:1,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic1_00_white_10dB.wav,supertonic:1,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic1_01_clean.wav,supertonic:1,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic1_01_babble_10dB.wav,supertonic:1,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic1_02_clean.wav,supertonic:1,en,clean,command,"VOX, what time is it?",1,0.88
+trained@0.9,en_supertonic1_02_echo_15dB.wav,supertonic:1,en,echo_15dB,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic1_03_clean.wav,supertonic:1,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic1_03_white_10dB.wav,supertonic:1,en,white_10dB,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic1_04_clean.wav,supertonic:1,en,clean,command,"VOX, what day is it today?",1,0.96
+trained@0.9,en_supertonic1_04_babble_10dB.wav,supertonic:1,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic1_05_clean.wav,supertonic:1,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic1_05_echo_15dB.wav,supertonic:1,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic1_06_clean.wav,supertonic:1,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic1_06_white_10dB.wav,supertonic:1,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic1_07_clean.wav,supertonic:1,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic1_07_babble_10dB.wav,supertonic:1,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic1_08_clean.wav,supertonic:1,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic1_08_echo_15dB.wav,supertonic:1,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic1_09_clean.wav,supertonic:1,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_supertonic1_09_white_10dB.wav,supertonic:1,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic1_10_clean.wav,supertonic:1,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic1_10_babble_10dB.wav,supertonic:1,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic1_11_clean.wav,supertonic:1,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic1_11_echo_15dB.wav,supertonic:1,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic1_12_clean.wav,supertonic:1,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic1_12_white_10dB.wav,supertonic:1,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic1_13_clean.wav,supertonic:1,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic1_13_babble_10dB.wav,supertonic:1,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic1_14_clean.wav,supertonic:1,en,clean,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic1_14_echo_15dB.wav,supertonic:1,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic1_15_clean.wav,supertonic:1,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic1_15_white_10dB.wav,supertonic:1,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic1_16_clean.wav,supertonic:1,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic1_16_babble_10dB.wav,supertonic:1,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic1_17_clean.wav,supertonic:1,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic1_17_echo_15dB.wav,supertonic:1,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic1_18_clean.wav,supertonic:1,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic1_18_white_10dB.wav,supertonic:1,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic1_19_clean.wav,supertonic:1,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic1_19_babble_10dB.wav,supertonic:1,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic1_20_clean.wav,supertonic:1,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic1_20_echo_15dB.wav,supertonic:1,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic1_21_clean.wav,supertonic:1,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic1_21_white_10dB.wav,supertonic:1,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic1_22_clean.wav,supertonic:1,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic1_22_babble_10dB.wav,supertonic:1,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic1_23_clean.wav,supertonic:1,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic1_23_echo_15dB.wav,supertonic:1,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic1_24_clean.wav,supertonic:1,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_supertonic1_24_white_10dB.wav,supertonic:1,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic1_25_clean.wav,supertonic:1,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic1_25_babble_10dB.wav,supertonic:1,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic1_26_clean.wav,supertonic:1,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic1_26_echo_15dB.wav,supertonic:1,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic1_27_clean.wav,supertonic:1,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic1_27_white_10dB.wav,supertonic:1,en,white_10dB,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic1_28_clean.wav,supertonic:1,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic1_28_babble_10dB.wav,supertonic:1,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic1_29_clean.wav,supertonic:1,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic1_29_echo_15dB.wav,supertonic:1,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic1_30_clean.wav,supertonic:1,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic1_30_white_10dB.wav,supertonic:1,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic1_31_clean.wav,supertonic:1,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic1_31_babble_10dB.wav,supertonic:1,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic1_32_clean.wav,supertonic:1,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic1_32_echo_15dB.wav,supertonic:1,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic1_33_clean.wav,supertonic:1,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic1_33_white_10dB.wav,supertonic:1,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic1_34_clean.wav,supertonic:1,en,clean,other,open Google,0,
+trained@0.9,en_supertonic1_34_babble_10dB.wav,supertonic:1,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic1_35_clean.wav,supertonic:1,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic1_35_echo_15dB.wav,supertonic:1,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic2_00_clean.wav,supertonic:2,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic2_00_white_10dB.wav,supertonic:2,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic2_01_clean.wav,supertonic:2,en,clean,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic2_01_babble_10dB.wav,supertonic:2,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic2_02_clean.wav,supertonic:2,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic2_02_echo_15dB.wav,supertonic:2,en,echo_15dB,command,"VOX, what time is it?",1,1.12
+trained@0.9,en_supertonic2_03_clean.wav,supertonic:2,en,clean,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic2_03_white_10dB.wav,supertonic:2,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic2_04_clean.wav,supertonic:2,en,clean,command,"VOX, what day is it today?",1,0.96
+trained@0.9,en_supertonic2_04_babble_10dB.wav,supertonic:2,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic2_05_clean.wav,supertonic:2,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic2_05_echo_15dB.wav,supertonic:2,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic2_06_clean.wav,supertonic:2,en,clean,command,"VOX, hi",1,0.96
+trained@0.9,en_supertonic2_06_white_10dB.wav,supertonic:2,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic2_07_clean.wav,supertonic:2,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic2_07_babble_10dB.wav,supertonic:2,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic2_08_clean.wav,supertonic:2,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic2_08_echo_15dB.wav,supertonic:2,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic2_09_clean.wav,supertonic:2,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_supertonic2_09_white_10dB.wav,supertonic:2,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic2_10_clean.wav,supertonic:2,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic2_10_babble_10dB.wav,supertonic:2,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic2_11_clean.wav,supertonic:2,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic2_11_echo_15dB.wav,supertonic:2,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic2_12_clean.wav,supertonic:2,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic2_12_white_10dB.wav,supertonic:2,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic2_13_clean.wav,supertonic:2,en,clean,command,"VOX, open ChatGPT",1,0.96
+trained@0.9,en_supertonic2_13_babble_10dB.wav,supertonic:2,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic2_14_clean.wav,supertonic:2,en,clean,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic2_14_echo_15dB.wav,supertonic:2,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic2_15_clean.wav,supertonic:2,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic2_15_white_10dB.wav,supertonic:2,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic2_16_clean.wav,supertonic:2,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic2_16_babble_10dB.wav,supertonic:2,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic2_17_clean.wav,supertonic:2,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic2_17_echo_15dB.wav,supertonic:2,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic2_18_clean.wav,supertonic:2,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic2_18_white_10dB.wav,supertonic:2,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic2_19_clean.wav,supertonic:2,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic2_19_babble_10dB.wav,supertonic:2,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic2_20_clean.wav,supertonic:2,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic2_20_echo_15dB.wav,supertonic:2,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic2_21_clean.wav,supertonic:2,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic2_21_white_10dB.wav,supertonic:2,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic2_22_clean.wav,supertonic:2,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic2_22_babble_10dB.wav,supertonic:2,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic2_23_clean.wav,supertonic:2,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic2_23_echo_15dB.wav,supertonic:2,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic2_24_clean.wav,supertonic:2,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_supertonic2_24_white_10dB.wav,supertonic:2,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic2_25_clean.wav,supertonic:2,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic2_25_babble_10dB.wav,supertonic:2,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic2_26_clean.wav,supertonic:2,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic2_26_echo_15dB.wav,supertonic:2,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic2_27_clean.wav,supertonic:2,en,clean,similar,"Box, what time is it?",0,
+trained@0.9,en_supertonic2_27_white_10dB.wav,supertonic:2,en,white_10dB,similar,"Box, what time is it?",1,1.28
+trained@0.9,en_supertonic2_28_clean.wav,supertonic:2,en,clean,similar,"Fox, open Google",1,1.12
+trained@0.9,en_supertonic2_28_babble_10dB.wav,supertonic:2,en,babble_10dB,similar,"Fox, open Google",1,1.20
+trained@0.9,en_supertonic2_29_clean.wav,supertonic:2,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic2_29_echo_15dB.wav,supertonic:2,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic2_30_clean.wav,supertonic:2,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic2_30_white_10dB.wav,supertonic:2,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic2_31_clean.wav,supertonic:2,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic2_31_babble_10dB.wav,supertonic:2,en,babble_10dB,similar,he walks and talks,1,1.04
+trained@0.9,en_supertonic2_32_clean.wav,supertonic:2,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic2_32_echo_15dB.wav,supertonic:2,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic2_33_clean.wav,supertonic:2,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic2_33_white_10dB.wav,supertonic:2,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic2_34_clean.wav,supertonic:2,en,clean,other,open Google,0,
+trained@0.9,en_supertonic2_34_babble_10dB.wav,supertonic:2,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic2_35_clean.wav,supertonic:2,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic2_35_echo_15dB.wav,supertonic:2,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic3_00_clean.wav,supertonic:3,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic3_00_white_10dB.wav,supertonic:3,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic3_01_clean.wav,supertonic:3,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic3_01_babble_10dB.wav,supertonic:3,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic3_02_clean.wav,supertonic:3,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic3_02_echo_15dB.wav,supertonic:3,en,echo_15dB,command,"VOX, what time is it?",1,1.20
+trained@0.9,en_supertonic3_03_clean.wav,supertonic:3,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic3_03_white_10dB.wav,supertonic:3,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic3_04_clean.wav,supertonic:3,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic3_04_babble_10dB.wav,supertonic:3,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic3_05_clean.wav,supertonic:3,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic3_05_echo_15dB.wav,supertonic:3,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic3_06_clean.wav,supertonic:3,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic3_06_white_10dB.wav,supertonic:3,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic3_07_clean.wav,supertonic:3,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic3_07_babble_10dB.wav,supertonic:3,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic3_08_clean.wav,supertonic:3,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic3_08_echo_15dB.wav,supertonic:3,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic3_09_clean.wav,supertonic:3,en,clean,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic3_09_white_10dB.wav,supertonic:3,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic3_10_clean.wav,supertonic:3,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic3_10_babble_10dB.wav,supertonic:3,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic3_11_clean.wav,supertonic:3,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic3_11_echo_15dB.wav,supertonic:3,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic3_12_clean.wav,supertonic:3,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic3_12_white_10dB.wav,supertonic:3,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic3_13_clean.wav,supertonic:3,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic3_13_babble_10dB.wav,supertonic:3,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic3_14_clean.wav,supertonic:3,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_supertonic3_14_echo_15dB.wav,supertonic:3,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic3_15_clean.wav,supertonic:3,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic3_15_white_10dB.wav,supertonic:3,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic3_16_clean.wav,supertonic:3,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic3_16_babble_10dB.wav,supertonic:3,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic3_17_clean.wav,supertonic:3,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic3_17_echo_15dB.wav,supertonic:3,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic3_18_clean.wav,supertonic:3,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic3_18_white_10dB.wav,supertonic:3,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic3_19_clean.wav,supertonic:3,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic3_19_babble_10dB.wav,supertonic:3,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic3_20_clean.wav,supertonic:3,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic3_20_echo_15dB.wav,supertonic:3,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic3_21_clean.wav,supertonic:3,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic3_21_white_10dB.wav,supertonic:3,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic3_22_clean.wav,supertonic:3,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic3_22_babble_10dB.wav,supertonic:3,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic3_23_clean.wav,supertonic:3,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic3_23_echo_15dB.wav,supertonic:3,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic3_24_clean.wav,supertonic:3,en,clean,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic3_24_white_10dB.wav,supertonic:3,en,white_10dB,invalid,"VOX, what is your name?",1,1.20
+trained@0.9,en_supertonic3_25_clean.wav,supertonic:3,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic3_25_babble_10dB.wav,supertonic:3,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic3_26_clean.wav,supertonic:3,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic3_26_echo_15dB.wav,supertonic:3,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic3_27_clean.wav,supertonic:3,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic3_27_white_10dB.wav,supertonic:3,en,white_10dB,similar,"Box, what time is it?",1,1.12
+trained@0.9,en_supertonic3_28_clean.wav,supertonic:3,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic3_28_babble_10dB.wav,supertonic:3,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic3_29_clean.wav,supertonic:3,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic3_29_echo_15dB.wav,supertonic:3,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic3_30_clean.wav,supertonic:3,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic3_30_white_10dB.wav,supertonic:3,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic3_31_clean.wav,supertonic:3,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic3_31_babble_10dB.wav,supertonic:3,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic3_32_clean.wav,supertonic:3,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic3_32_echo_15dB.wav,supertonic:3,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic3_33_clean.wav,supertonic:3,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic3_33_white_10dB.wav,supertonic:3,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic3_34_clean.wav,supertonic:3,en,clean,other,open Google,0,
+trained@0.9,en_supertonic3_34_babble_10dB.wav,supertonic:3,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic3_35_clean.wav,supertonic:3,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic3_35_echo_15dB.wav,supertonic:3,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic4_00_clean.wav,supertonic:4,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic4_00_white_10dB.wav,supertonic:4,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic4_01_clean.wav,supertonic:4,en,clean,command,"VOX, what time is it now?",1,0.88
+trained@0.9,en_supertonic4_01_babble_10dB.wav,supertonic:4,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic4_02_clean.wav,supertonic:4,en,clean,command,"VOX, what time is it?",1,0.88
+trained@0.9,en_supertonic4_02_echo_15dB.wav,supertonic:4,en,echo_15dB,command,"VOX, what time is it?",1,0.88
+trained@0.9,en_supertonic4_03_clean.wav,supertonic:4,en,clean,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic4_03_white_10dB.wav,supertonic:4,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic4_04_clean.wav,supertonic:4,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic4_04_babble_10dB.wav,supertonic:4,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic4_05_clean.wav,supertonic:4,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic4_05_echo_15dB.wav,supertonic:4,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic4_06_clean.wav,supertonic:4,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic4_06_white_10dB.wav,supertonic:4,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic4_07_clean.wav,supertonic:4,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic4_07_babble_10dB.wav,supertonic:4,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic4_08_clean.wav,supertonic:4,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic4_08_echo_15dB.wav,supertonic:4,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic4_09_clean.wav,supertonic:4,en,clean,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic4_09_white_10dB.wav,supertonic:4,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic4_10_clean.wav,supertonic:4,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic4_10_babble_10dB.wav,supertonic:4,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic4_11_clean.wav,supertonic:4,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic4_11_echo_15dB.wav,supertonic:4,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic4_12_clean.wav,supertonic:4,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic4_12_white_10dB.wav,supertonic:4,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic4_13_clean.wav,supertonic:4,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic4_13_babble_10dB.wav,supertonic:4,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic4_14_clean.wav,supertonic:4,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_supertonic4_14_echo_15dB.wav,supertonic:4,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic4_15_clean.wav,supertonic:4,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic4_15_white_10dB.wav,supertonic:4,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic4_16_clean.wav,supertonic:4,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic4_16_babble_10dB.wav,supertonic:4,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic4_17_clean.wav,supertonic:4,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic4_17_echo_15dB.wav,supertonic:4,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic4_18_clean.wav,supertonic:4,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic4_18_white_10dB.wav,supertonic:4,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic4_19_clean.wav,supertonic:4,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic4_19_babble_10dB.wav,supertonic:4,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic4_20_clean.wav,supertonic:4,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic4_20_echo_15dB.wav,supertonic:4,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic4_21_clean.wav,supertonic:4,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic4_21_white_10dB.wav,supertonic:4,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic4_22_clean.wav,supertonic:4,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic4_22_babble_10dB.wav,supertonic:4,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic4_23_clean.wav,supertonic:4,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic4_23_echo_15dB.wav,supertonic:4,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic4_24_clean.wav,supertonic:4,en,clean,invalid,"VOX, what is your name?",1,0.88
+trained@0.9,en_supertonic4_24_white_10dB.wav,supertonic:4,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic4_25_clean.wav,supertonic:4,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic4_25_babble_10dB.wav,supertonic:4,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic4_26_clean.wav,supertonic:4,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic4_26_echo_15dB.wav,supertonic:4,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic4_27_clean.wav,supertonic:4,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic4_27_white_10dB.wav,supertonic:4,en,white_10dB,similar,"Box, what time is it?",1,0.88
+trained@0.9,en_supertonic4_28_clean.wav,supertonic:4,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic4_28_babble_10dB.wav,supertonic:4,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic4_29_clean.wav,supertonic:4,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic4_29_echo_15dB.wav,supertonic:4,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic4_30_clean.wav,supertonic:4,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic4_30_white_10dB.wav,supertonic:4,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic4_31_clean.wav,supertonic:4,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic4_31_babble_10dB.wav,supertonic:4,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic4_32_clean.wav,supertonic:4,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic4_32_echo_15dB.wav,supertonic:4,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic4_33_clean.wav,supertonic:4,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic4_33_white_10dB.wav,supertonic:4,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic4_34_clean.wav,supertonic:4,en,clean,other,open Google,0,
+trained@0.9,en_supertonic4_34_babble_10dB.wav,supertonic:4,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic4_35_clean.wav,supertonic:4,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic4_35_echo_15dB.wav,supertonic:4,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic5_00_clean.wav,supertonic:5,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic5_00_white_10dB.wav,supertonic:5,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic5_01_clean.wav,supertonic:5,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic5_01_babble_10dB.wav,supertonic:5,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic5_02_clean.wav,supertonic:5,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic5_02_echo_15dB.wav,supertonic:5,en,echo_15dB,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic5_03_clean.wav,supertonic:5,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic5_03_white_10dB.wav,supertonic:5,en,white_10dB,command,"VOX, what is the time?",1,1.12
+trained@0.9,en_supertonic5_04_clean.wav,supertonic:5,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic5_04_babble_10dB.wav,supertonic:5,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic5_05_clean.wav,supertonic:5,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic5_05_echo_15dB.wav,supertonic:5,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic5_06_clean.wav,supertonic:5,en,clean,command,"VOX, hi",1,0.96
+trained@0.9,en_supertonic5_06_white_10dB.wav,supertonic:5,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic5_07_clean.wav,supertonic:5,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic5_07_babble_10dB.wav,supertonic:5,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic5_08_clean.wav,supertonic:5,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic5_08_echo_15dB.wav,supertonic:5,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic5_09_clean.wav,supertonic:5,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_supertonic5_09_white_10dB.wav,supertonic:5,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic5_10_clean.wav,supertonic:5,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic5_10_babble_10dB.wav,supertonic:5,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic5_11_clean.wav,supertonic:5,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic5_11_echo_15dB.wav,supertonic:5,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic5_12_clean.wav,supertonic:5,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic5_12_white_10dB.wav,supertonic:5,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic5_13_clean.wav,supertonic:5,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic5_13_babble_10dB.wav,supertonic:5,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic5_14_clean.wav,supertonic:5,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_supertonic5_14_echo_15dB.wav,supertonic:5,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic5_15_clean.wav,supertonic:5,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic5_15_white_10dB.wav,supertonic:5,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic5_16_clean.wav,supertonic:5,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic5_16_babble_10dB.wav,supertonic:5,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic5_17_clean.wav,supertonic:5,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic5_17_echo_15dB.wav,supertonic:5,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic5_18_clean.wav,supertonic:5,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic5_18_white_10dB.wav,supertonic:5,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic5_19_clean.wav,supertonic:5,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic5_19_babble_10dB.wav,supertonic:5,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic5_20_clean.wav,supertonic:5,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic5_20_echo_15dB.wav,supertonic:5,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic5_21_clean.wav,supertonic:5,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic5_21_white_10dB.wav,supertonic:5,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic5_22_clean.wav,supertonic:5,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic5_22_babble_10dB.wav,supertonic:5,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic5_23_clean.wav,supertonic:5,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic5_23_echo_15dB.wav,supertonic:5,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic5_24_clean.wav,supertonic:5,en,clean,invalid,"VOX, what is your name?",1,1.04
+trained@0.9,en_supertonic5_24_white_10dB.wav,supertonic:5,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic5_25_clean.wav,supertonic:5,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic5_25_babble_10dB.wav,supertonic:5,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic5_26_clean.wav,supertonic:5,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic5_26_echo_15dB.wav,supertonic:5,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic5_27_clean.wav,supertonic:5,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic5_27_white_10dB.wav,supertonic:5,en,white_10dB,similar,"Box, what time is it?",1,1.04
+trained@0.9,en_supertonic5_28_clean.wav,supertonic:5,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic5_28_babble_10dB.wav,supertonic:5,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic5_29_clean.wav,supertonic:5,en,clean,similar,the socks are in the box,1,0.96
+trained@0.9,en_supertonic5_29_echo_15dB.wav,supertonic:5,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic5_30_clean.wav,supertonic:5,en,clean,similar,vote for me tomorrow,1,0.96
+trained@0.9,en_supertonic5_30_white_10dB.wav,supertonic:5,en,white_10dB,similar,vote for me tomorrow,1,1.04
+trained@0.9,en_supertonic5_31_clean.wav,supertonic:5,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic5_31_babble_10dB.wav,supertonic:5,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic5_32_clean.wav,supertonic:5,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic5_32_echo_15dB.wav,supertonic:5,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic5_33_clean.wav,supertonic:5,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic5_33_white_10dB.wav,supertonic:5,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic5_34_clean.wav,supertonic:5,en,clean,other,open Google,0,
+trained@0.9,en_supertonic5_34_babble_10dB.wav,supertonic:5,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic5_35_clean.wav,supertonic:5,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic5_35_echo_15dB.wav,supertonic:5,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic6_00_clean.wav,supertonic:6,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic6_00_white_10dB.wav,supertonic:6,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic6_01_clean.wav,supertonic:6,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic6_01_babble_10dB.wav,supertonic:6,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic6_02_clean.wav,supertonic:6,en,clean,command,"VOX, what time is it?",0,
+trained@0.9,en_supertonic6_02_echo_15dB.wav,supertonic:6,en,echo_15dB,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic6_03_clean.wav,supertonic:6,en,clean,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic6_03_white_10dB.wav,supertonic:6,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic6_04_clean.wav,supertonic:6,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic6_04_babble_10dB.wav,supertonic:6,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic6_05_clean.wav,supertonic:6,en,clean,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_supertonic6_05_echo_15dB.wav,supertonic:6,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic6_06_clean.wav,supertonic:6,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic6_06_white_10dB.wav,supertonic:6,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic6_07_clean.wav,supertonic:6,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic6_07_babble_10dB.wav,supertonic:6,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic6_08_clean.wav,supertonic:6,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic6_08_echo_15dB.wav,supertonic:6,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic6_09_clean.wav,supertonic:6,en,clean,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic6_09_white_10dB.wav,supertonic:6,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic6_10_clean.wav,supertonic:6,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic6_10_babble_10dB.wav,supertonic:6,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic6_11_clean.wav,supertonic:6,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic6_11_echo_15dB.wav,supertonic:6,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic6_12_clean.wav,supertonic:6,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic6_12_white_10dB.wav,supertonic:6,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic6_13_clean.wav,supertonic:6,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic6_13_babble_10dB.wav,supertonic:6,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic6_14_clean.wav,supertonic:6,en,clean,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic6_14_echo_15dB.wav,supertonic:6,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic6_15_clean.wav,supertonic:6,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic6_15_white_10dB.wav,supertonic:6,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic6_16_clean.wav,supertonic:6,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic6_16_babble_10dB.wav,supertonic:6,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic6_17_clean.wav,supertonic:6,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic6_17_echo_15dB.wav,supertonic:6,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic6_18_clean.wav,supertonic:6,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic6_18_white_10dB.wav,supertonic:6,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic6_19_clean.wav,supertonic:6,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic6_19_babble_10dB.wav,supertonic:6,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic6_20_clean.wav,supertonic:6,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic6_20_echo_15dB.wav,supertonic:6,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic6_21_clean.wav,supertonic:6,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic6_21_white_10dB.wav,supertonic:6,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic6_22_clean.wav,supertonic:6,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic6_22_babble_10dB.wav,supertonic:6,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic6_23_clean.wav,supertonic:6,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic6_23_echo_15dB.wav,supertonic:6,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic6_24_clean.wav,supertonic:6,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_supertonic6_24_white_10dB.wav,supertonic:6,en,white_10dB,invalid,"VOX, what is your name?",1,0.88
+trained@0.9,en_supertonic6_25_clean.wav,supertonic:6,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic6_25_babble_10dB.wav,supertonic:6,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic6_26_clean.wav,supertonic:6,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic6_26_echo_15dB.wav,supertonic:6,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic6_27_clean.wav,supertonic:6,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic6_27_white_10dB.wav,supertonic:6,en,white_10dB,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic6_28_clean.wav,supertonic:6,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic6_28_babble_10dB.wav,supertonic:6,en,babble_10dB,similar,"Fox, open Google",1,1.20
+trained@0.9,en_supertonic6_29_clean.wav,supertonic:6,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic6_29_echo_15dB.wav,supertonic:6,en,echo_15dB,similar,the socks are in the box,1,1.20
+trained@0.9,en_supertonic6_30_clean.wav,supertonic:6,en,clean,similar,vote for me tomorrow,1,1.04
+trained@0.9,en_supertonic6_30_white_10dB.wav,supertonic:6,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic6_31_clean.wav,supertonic:6,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic6_31_babble_10dB.wav,supertonic:6,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic6_32_clean.wav,supertonic:6,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic6_32_echo_15dB.wav,supertonic:6,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic6_33_clean.wav,supertonic:6,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic6_33_white_10dB.wav,supertonic:6,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic6_34_clean.wav,supertonic:6,en,clean,other,open Google,0,
+trained@0.9,en_supertonic6_34_babble_10dB.wav,supertonic:6,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic6_35_clean.wav,supertonic:6,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic6_35_echo_15dB.wav,supertonic:6,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic7_00_clean.wav,supertonic:7,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic7_00_white_10dB.wav,supertonic:7,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic7_01_clean.wav,supertonic:7,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic7_01_babble_10dB.wav,supertonic:7,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic7_02_clean.wav,supertonic:7,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic7_02_echo_15dB.wav,supertonic:7,en,echo_15dB,command,"VOX, what time is it?",0,
+trained@0.9,en_supertonic7_03_clean.wav,supertonic:7,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic7_03_white_10dB.wav,supertonic:7,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic7_04_clean.wav,supertonic:7,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic7_04_babble_10dB.wav,supertonic:7,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic7_05_clean.wav,supertonic:7,en,clean,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_supertonic7_05_echo_15dB.wav,supertonic:7,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic7_06_clean.wav,supertonic:7,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic7_06_white_10dB.wav,supertonic:7,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic7_07_clean.wav,supertonic:7,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic7_07_babble_10dB.wav,supertonic:7,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic7_08_clean.wav,supertonic:7,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic7_08_echo_15dB.wav,supertonic:7,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic7_09_clean.wav,supertonic:7,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_supertonic7_09_white_10dB.wav,supertonic:7,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic7_10_clean.wav,supertonic:7,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic7_10_babble_10dB.wav,supertonic:7,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic7_11_clean.wav,supertonic:7,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic7_11_echo_15dB.wav,supertonic:7,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic7_12_clean.wav,supertonic:7,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic7_12_white_10dB.wav,supertonic:7,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic7_13_clean.wav,supertonic:7,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic7_13_babble_10dB.wav,supertonic:7,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic7_14_clean.wav,supertonic:7,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_supertonic7_14_echo_15dB.wav,supertonic:7,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic7_15_clean.wav,supertonic:7,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic7_15_white_10dB.wav,supertonic:7,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic7_16_clean.wav,supertonic:7,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic7_16_babble_10dB.wav,supertonic:7,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic7_17_clean.wav,supertonic:7,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic7_17_echo_15dB.wav,supertonic:7,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic7_18_clean.wav,supertonic:7,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic7_18_white_10dB.wav,supertonic:7,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic7_19_clean.wav,supertonic:7,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic7_19_babble_10dB.wav,supertonic:7,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic7_20_clean.wav,supertonic:7,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic7_20_echo_15dB.wav,supertonic:7,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic7_21_clean.wav,supertonic:7,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic7_21_white_10dB.wav,supertonic:7,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic7_22_clean.wav,supertonic:7,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic7_22_babble_10dB.wav,supertonic:7,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic7_23_clean.wav,supertonic:7,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic7_23_echo_15dB.wav,supertonic:7,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic7_24_clean.wav,supertonic:7,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_supertonic7_24_white_10dB.wav,supertonic:7,en,white_10dB,invalid,"VOX, what is your name?",1,1.12
+trained@0.9,en_supertonic7_25_clean.wav,supertonic:7,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic7_25_babble_10dB.wav,supertonic:7,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic7_26_clean.wav,supertonic:7,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic7_26_echo_15dB.wav,supertonic:7,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic7_27_clean.wav,supertonic:7,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic7_27_white_10dB.wav,supertonic:7,en,white_10dB,similar,"Box, what time is it?",1,1.04
+trained@0.9,en_supertonic7_28_clean.wav,supertonic:7,en,clean,similar,"Fox, open Google",1,1.04
+trained@0.9,en_supertonic7_28_babble_10dB.wav,supertonic:7,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic7_29_clean.wav,supertonic:7,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic7_29_echo_15dB.wav,supertonic:7,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic7_30_clean.wav,supertonic:7,en,clean,similar,vote for me tomorrow,1,0.96
+trained@0.9,en_supertonic7_30_white_10dB.wav,supertonic:7,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic7_31_clean.wav,supertonic:7,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic7_31_babble_10dB.wav,supertonic:7,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic7_32_clean.wav,supertonic:7,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic7_32_echo_15dB.wav,supertonic:7,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic7_33_clean.wav,supertonic:7,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic7_33_white_10dB.wav,supertonic:7,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic7_34_clean.wav,supertonic:7,en,clean,other,open Google,0,
+trained@0.9,en_supertonic7_34_babble_10dB.wav,supertonic:7,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic7_35_clean.wav,supertonic:7,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic7_35_echo_15dB.wav,supertonic:7,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic8_00_clean.wav,supertonic:8,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic8_00_white_10dB.wav,supertonic:8,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic8_01_clean.wav,supertonic:8,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic8_01_babble_10dB.wav,supertonic:8,en,babble_10dB,command,"VOX, what time is it now?",1,1.28
+trained@0.9,en_supertonic8_02_clean.wav,supertonic:8,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_supertonic8_02_echo_15dB.wav,supertonic:8,en,echo_15dB,command,"VOX, what time is it?",1,1.12
+trained@0.9,en_supertonic8_03_clean.wav,supertonic:8,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic8_03_white_10dB.wav,supertonic:8,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic8_04_clean.wav,supertonic:8,en,clean,command,"VOX, what day is it today?",1,0.96
+trained@0.9,en_supertonic8_04_babble_10dB.wav,supertonic:8,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic8_05_clean.wav,supertonic:8,en,clean,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_supertonic8_05_echo_15dB.wav,supertonic:8,en,echo_15dB,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_supertonic8_06_clean.wav,supertonic:8,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic8_06_white_10dB.wav,supertonic:8,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic8_07_clean.wav,supertonic:8,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic8_07_babble_10dB.wav,supertonic:8,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic8_08_clean.wav,supertonic:8,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic8_08_echo_15dB.wav,supertonic:8,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic8_09_clean.wav,supertonic:8,en,clean,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic8_09_white_10dB.wav,supertonic:8,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic8_10_clean.wav,supertonic:8,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic8_10_babble_10dB.wav,supertonic:8,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic8_11_clean.wav,supertonic:8,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic8_11_echo_15dB.wav,supertonic:8,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic8_12_clean.wav,supertonic:8,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic8_12_white_10dB.wav,supertonic:8,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic8_13_clean.wav,supertonic:8,en,clean,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic8_13_babble_10dB.wav,supertonic:8,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic8_14_clean.wav,supertonic:8,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_supertonic8_14_echo_15dB.wav,supertonic:8,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic8_15_clean.wav,supertonic:8,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic8_15_white_10dB.wav,supertonic:8,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic8_16_clean.wav,supertonic:8,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic8_16_babble_10dB.wav,supertonic:8,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic8_17_clean.wav,supertonic:8,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic8_17_echo_15dB.wav,supertonic:8,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic8_18_clean.wav,supertonic:8,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic8_18_white_10dB.wav,supertonic:8,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic8_19_clean.wav,supertonic:8,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic8_19_babble_10dB.wav,supertonic:8,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_supertonic8_20_clean.wav,supertonic:8,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic8_20_echo_15dB.wav,supertonic:8,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic8_21_clean.wav,supertonic:8,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic8_21_white_10dB.wav,supertonic:8,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic8_22_clean.wav,supertonic:8,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic8_22_babble_10dB.wav,supertonic:8,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic8_23_clean.wav,supertonic:8,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic8_23_echo_15dB.wav,supertonic:8,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic8_24_clean.wav,supertonic:8,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_supertonic8_24_white_10dB.wav,supertonic:8,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic8_25_clean.wav,supertonic:8,en,clean,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic8_25_babble_10dB.wav,supertonic:8,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic8_26_clean.wav,supertonic:8,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic8_26_echo_15dB.wav,supertonic:8,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic8_27_clean.wav,supertonic:8,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic8_27_white_10dB.wav,supertonic:8,en,white_10dB,similar,"Box, what time is it?",0,
+trained@0.9,en_supertonic8_28_clean.wav,supertonic:8,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_supertonic8_28_babble_10dB.wav,supertonic:8,en,babble_10dB,similar,"Fox, open Google",1,1.20
+trained@0.9,en_supertonic8_29_clean.wav,supertonic:8,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic8_29_echo_15dB.wav,supertonic:8,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic8_30_clean.wav,supertonic:8,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic8_30_white_10dB.wav,supertonic:8,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic8_31_clean.wav,supertonic:8,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic8_31_babble_10dB.wav,supertonic:8,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_supertonic8_32_clean.wav,supertonic:8,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic8_32_echo_15dB.wav,supertonic:8,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic8_33_clean.wav,supertonic:8,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic8_33_white_10dB.wav,supertonic:8,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic8_34_clean.wav,supertonic:8,en,clean,other,open Google,0,
+trained@0.9,en_supertonic8_34_babble_10dB.wav,supertonic:8,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic8_35_clean.wav,supertonic:8,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic8_35_echo_15dB.wav,supertonic:8,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_supertonic9_00_clean.wav,supertonic:9,en,clean,wake,VOX,0,
+trained@0.9,en_supertonic9_00_white_10dB.wav,supertonic:9,en,white_10dB,wake,VOX,0,
+trained@0.9,en_supertonic9_01_clean.wav,supertonic:9,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_supertonic9_01_babble_10dB.wav,supertonic:9,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_supertonic9_02_clean.wav,supertonic:9,en,clean,command,"VOX, what time is it?",0,
+trained@0.9,en_supertonic9_02_echo_15dB.wav,supertonic:9,en,echo_15dB,command,"VOX, what time is it?",0,
+trained@0.9,en_supertonic9_03_clean.wav,supertonic:9,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_supertonic9_03_white_10dB.wav,supertonic:9,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_supertonic9_04_clean.wav,supertonic:9,en,clean,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic9_04_babble_10dB.wav,supertonic:9,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_supertonic9_05_clean.wav,supertonic:9,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_supertonic9_05_echo_15dB.wav,supertonic:9,en,echo_15dB,command,"VOX, what is the date today?",1,1.68
+trained@0.9,en_supertonic9_06_clean.wav,supertonic:9,en,clean,command,"VOX, hi",0,
+trained@0.9,en_supertonic9_06_white_10dB.wav,supertonic:9,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_supertonic9_07_clean.wav,supertonic:9,en,clean,command,"VOX, hello",0,
+trained@0.9,en_supertonic9_07_babble_10dB.wav,supertonic:9,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_supertonic9_08_clean.wav,supertonic:9,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_supertonic9_08_echo_15dB.wav,supertonic:9,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_supertonic9_09_clean.wav,supertonic:9,en,clean,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic9_09_white_10dB.wav,supertonic:9,en,white_10dB,command,"VOX, good afternoon",0,
+trained@0.9,en_supertonic9_10_clean.wav,supertonic:9,en,clean,command,"VOX, open Google",0,
+trained@0.9,en_supertonic9_10_babble_10dB.wav,supertonic:9,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_supertonic9_11_clean.wav,supertonic:9,en,clean,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic9_11_echo_15dB.wav,supertonic:9,en,echo_15dB,command,"VOX, open Wikipedia",0,
+trained@0.9,en_supertonic9_12_clean.wav,supertonic:9,en,clean,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic9_12_white_10dB.wav,supertonic:9,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_supertonic9_13_clean.wav,supertonic:9,en,clean,command,"VOX, open ChatGPT",1,0.96
+trained@0.9,en_supertonic9_13_babble_10dB.wav,supertonic:9,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_supertonic9_14_clean.wav,supertonic:9,en,clean,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic9_14_echo_15dB.wav,supertonic:9,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_supertonic9_15_clean.wav,supertonic:9,en,clean,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_supertonic9_15_white_10dB.wav,supertonic:9,en,white_10dB,argument,"VOX, look for flu medicine",0,2.08
+trained@0.9,en_supertonic9_16_clean.wav,supertonic:9,en,clean,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic9_16_babble_10dB.wav,supertonic:9,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_supertonic9_17_clean.wav,supertonic:9,en,clean,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_supertonic9_17_echo_15dB.wav,supertonic:9,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",1,2.00
+trained@0.9,en_supertonic9_18_clean.wav,supertonic:9,en,clean,command,"VOX, exit",0,
+trained@0.9,en_supertonic9_18_white_10dB.wav,supertonic:9,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_supertonic9_19_clean.wav,supertonic:9,en,clean,command,"VOX, quit",0,
+trained@0.9,en_supertonic9_19_babble_10dB.wav,supertonic:9,en,babble_10dB,command,"VOX, quit",1,1.28
+trained@0.9,en_supertonic9_20_clean.wav,supertonic:9,en,clean,command,"VOX, stop",0,
+trained@0.9,en_supertonic9_20_echo_15dB.wav,supertonic:9,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_supertonic9_21_clean.wav,supertonic:9,en,clean,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic9_21_white_10dB.wav,supertonic:9,en,white_10dB,command,"VOX, goodbye",0,
+trained@0.9,en_supertonic9_22_clean.wav,supertonic:9,en,clean,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic9_22_babble_10dB.wav,supertonic:9,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_supertonic9_23_clean.wav,supertonic:9,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic9_23_echo_15dB.wav,supertonic:9,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_supertonic9_24_clean.wav,supertonic:9,en,clean,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic9_24_white_10dB.wav,supertonic:9,en,white_10dB,invalid,"VOX, what is your name?",0,
+trained@0.9,en_supertonic9_25_clean.wav,supertonic:9,en,clean,invalid,"VOX, open the door",1,0.96
+trained@0.9,en_supertonic9_25_babble_10dB.wav,supertonic:9,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_supertonic9_26_clean.wav,supertonic:9,en,clean,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic9_26_echo_15dB.wav,supertonic:9,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_supertonic9_27_clean.wav,supertonic:9,en,clean,similar,"Box, what time is it?",1,0.88
+trained@0.9,en_supertonic9_27_white_10dB.wav,supertonic:9,en,white_10dB,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_supertonic9_28_clean.wav,supertonic:9,en,clean,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic9_28_babble_10dB.wav,supertonic:9,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_supertonic9_29_clean.wav,supertonic:9,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_supertonic9_29_echo_15dB.wav,supertonic:9,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_supertonic9_30_clean.wav,supertonic:9,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic9_30_white_10dB.wav,supertonic:9,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_supertonic9_31_clean.wav,supertonic:9,en,clean,similar,he walks and talks,0,
+trained@0.9,en_supertonic9_31_babble_10dB.wav,supertonic:9,en,babble_10dB,similar,he walks and talks,1,1.84
+trained@0.9,en_supertonic9_32_clean.wav,supertonic:9,en,clean,similar,the ox is slow,0,
+trained@0.9,en_supertonic9_32_echo_15dB.wav,supertonic:9,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_supertonic9_33_clean.wav,supertonic:9,en,clean,other,what time is it now?,0,
+trained@0.9,en_supertonic9_33_white_10dB.wav,supertonic:9,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_supertonic9_34_clean.wav,supertonic:9,en,clean,other,open Google,0,
+trained@0.9,en_supertonic9_34_babble_10dB.wav,supertonic:9,en,babble_10dB,other,open Google,0,
+trained@0.9,en_supertonic9_35_clean.wav,supertonic:9,en,clean,other,I will close the bank account,0,
+trained@0.9,en_supertonic9_35_echo_15dB.wav,supertonic:9,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r760_00_clean.wav,en_US-libritts_r:760,en,clean,wake,VOX,1,0.88
+trained@0.9,en_en_USlibritts_r760_00_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,wake,VOX,1,0.96
+trained@0.9,en_en_USlibritts_r760_01_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_en_USlibritts_r760_01_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_en_USlibritts_r760_02_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_en_USlibritts_r760_02_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,command,"VOX, what time is it?",0,
+trained@0.9,en_en_USlibritts_r760_03_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, what is the time?",1,0.88
+trained@0.9,en_en_USlibritts_r760_03_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_en_USlibritts_r760_04_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, what day is it today?",1,0.88
+trained@0.9,en_en_USlibritts_r760_04_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,command,"VOX, what day is it today?",1,1.20
+trained@0.9,en_en_USlibritts_r760_05_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_en_USlibritts_r760_05_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,command,"VOX, what is the date today?",1,1.12
+trained@0.9,en_en_USlibritts_r760_06_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, hi",1,0.88
+trained@0.9,en_en_USlibritts_r760_06_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_en_USlibritts_r760_07_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, hello",1,0.88
+trained@0.9,en_en_USlibritts_r760_07_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_en_USlibritts_r760_08_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, good morning",1,0.96
+trained@0.9,en_en_USlibritts_r760_08_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,command,"VOX, good morning",1,1.04
+trained@0.9,en_en_USlibritts_r760_09_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_en_USlibritts_r760_09_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,command,"VOX, good afternoon",1,1.20
+trained@0.9,en_en_USlibritts_r760_10_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, open Google",1,0.88
+trained@0.9,en_en_USlibritts_r760_10_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_en_USlibritts_r760_11_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, open Wikipedia",1,0.88
+trained@0.9,en_en_USlibritts_r760_11_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,command,"VOX, open Wikipedia",1,1.12
+trained@0.9,en_en_USlibritts_r760_12_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, open YouTube",1,0.96
+trained@0.9,en_en_USlibritts_r760_12_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,command,"VOX, open YouTube",0,
+trained@0.9,en_en_USlibritts_r760_13_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, open ChatGPT",1,0.88
+trained@0.9,en_en_USlibritts_r760_13_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_en_USlibritts_r760_14_clean.wav,en_US-libritts_r:760,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_en_USlibritts_r760_14_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,argument,"VOX, search for movies this weekend",1,1.12
+trained@0.9,en_en_USlibritts_r760_15_clean.wav,en_US-libritts_r:760,en,clean,argument,"VOX, look for flu medicine",1,0.88
+trained@0.9,en_en_USlibritts_r760_15_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,argument,"VOX, look for flu medicine",1,1.04
+trained@0.9,en_en_USlibritts_r760_16_clean.wav,en_US-libritts_r:760,en,clean,argument,"VOX, search bus schedule",1,0.88
+trained@0.9,en_en_USlibritts_r760_16_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_en_USlibritts_r760_17_clean.wav,en_US-libritts_r:760,en,clean,argument,"VOX, search for how to grow tomatoes",1,0.88
+trained@0.9,en_en_USlibritts_r760_17_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",1,1.04
+trained@0.9,en_en_USlibritts_r760_18_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, exit",1,0.88
+trained@0.9,en_en_USlibritts_r760_18_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,command,"VOX, exit",1,0.88
+trained@0.9,en_en_USlibritts_r760_19_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, quit",1,0.88
+trained@0.9,en_en_USlibritts_r760_19_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,command,"VOX, quit",1,1.20
+trained@0.9,en_en_USlibritts_r760_20_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, stop",1,1.04
+trained@0.9,en_en_USlibritts_r760_20_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,command,"VOX, stop",1,0.96
+trained@0.9,en_en_USlibritts_r760_21_clean.wav,en_US-libritts_r:760,en,clean,command,"VOX, goodbye",1,0.88
+trained@0.9,en_en_USlibritts_r760_21_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,command,"VOX, goodbye",1,0.96
+trained@0.9,en_en_USlibritts_r760_22_clean.wav,en_US-libritts_r:760,en,clean,invalid,"VOX, play some music",1,0.88
+trained@0.9,en_en_USlibritts_r760_22_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,invalid,"VOX, play some music",1,1.04
+trained@0.9,en_en_USlibritts_r760_23_clean.wav,en_US-libritts_r:760,en,clean,invalid,"VOX, turn on the light",1,0.88
+trained@0.9,en_en_USlibritts_r760_23_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,invalid,"VOX, turn on the light",1,1.04
+trained@0.9,en_en_USlibritts_r760_24_clean.wav,en_US-libritts_r:760,en,clean,invalid,"VOX, what is your name?",1,0.88
+trained@0.9,en_en_USlibritts_r760_24_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,invalid,"VOX, what is your name?",1,0.88
+trained@0.9,en_en_USlibritts_r760_25_clean.wav,en_US-libritts_r:760,en,clean,invalid,"VOX, open the door",1,0.88
+trained@0.9,en_en_USlibritts_r760_25_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_en_USlibritts_r760_26_clean.wav,en_US-libritts_r:760,en,clean,invalid,"VOX, delete my files",1,0.88
+trained@0.9,en_en_USlibritts_r760_26_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_USlibritts_r760_27_clean.wav,en_US-libritts_r:760,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_en_USlibritts_r760_27_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,similar,"Box, what time is it?",1,1.04
+trained@0.9,en_en_USlibritts_r760_28_clean.wav,en_US-libritts_r:760,en,clean,similar,"Fox, open Google",1,1.04
+trained@0.9,en_en_USlibritts_r760_28_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_en_USlibritts_r760_29_clean.wav,en_US-libritts_r:760,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_en_USlibritts_r760_29_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_en_USlibritts_r760_30_clean.wav,en_US-libritts_r:760,en,clean,similar,vote for me tomorrow,1,0.96
+trained@0.9,en_en_USlibritts_r760_30_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_en_USlibritts_r760_31_clean.wav,en_US-libritts_r:760,en,clean,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r760_31_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r760_32_clean.wav,en_US-libritts_r:760,en,clean,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r760_32_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r760_33_clean.wav,en_US-libritts_r:760,en,clean,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r760_33_white_10dB.wav,en_US-libritts_r:760,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r760_34_clean.wav,en_US-libritts_r:760,en,clean,other,open Google,0,
+trained@0.9,en_en_USlibritts_r760_34_babble_10dB.wav,en_US-libritts_r:760,en,babble_10dB,other,open Google,0,
+trained@0.9,en_en_USlibritts_r760_35_clean.wav,en_US-libritts_r:760,en,clean,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r760_35_echo_15dB.wav,en_US-libritts_r:760,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r800_00_clean.wav,en_US-libritts_r:800,en,clean,wake,VOX,1,0.88
+trained@0.9,en_en_USlibritts_r800_00_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,wake,VOX,1,1.12
+trained@0.9,en_en_USlibritts_r800_01_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, what time is it now?",1,0.88
+trained@0.9,en_en_USlibritts_r800_01_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_en_USlibritts_r800_02_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, what time is it?",1,0.88
+trained@0.9,en_en_USlibritts_r800_02_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,command,"VOX, what time is it?",0,
+trained@0.9,en_en_USlibritts_r800_03_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_en_USlibritts_r800_03_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,command,"VOX, what is the time?",0,
+trained@0.9,en_en_USlibritts_r800_04_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, what day is it today?",1,0.96
+trained@0.9,en_en_USlibritts_r800_04_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_en_USlibritts_r800_05_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, what is the date today?",1,1.20
+trained@0.9,en_en_USlibritts_r800_05_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,command,"VOX, what is the date today?",0,
+trained@0.9,en_en_USlibritts_r800_06_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, hi",1,0.96
+trained@0.9,en_en_USlibritts_r800_06_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,command,"VOX, hi",1,0.88
+trained@0.9,en_en_USlibritts_r800_07_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, hello",1,0.96
+trained@0.9,en_en_USlibritts_r800_07_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_en_USlibritts_r800_08_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, good morning",1,0.96
+trained@0.9,en_en_USlibritts_r800_08_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_en_USlibritts_r800_09_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, good afternoon",1,0.88
+trained@0.9,en_en_USlibritts_r800_09_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,command,"VOX, good afternoon",1,1.20
+trained@0.9,en_en_USlibritts_r800_10_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, open Google",1,0.88
+trained@0.9,en_en_USlibritts_r800_10_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,command,"VOX, open Google",1,1.20
+trained@0.9,en_en_USlibritts_r800_11_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, open Wikipedia",1,0.96
+trained@0.9,en_en_USlibritts_r800_11_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,command,"VOX, open Wikipedia",1,1.20
+trained@0.9,en_en_USlibritts_r800_12_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, open YouTube",1,0.96
+trained@0.9,en_en_USlibritts_r800_12_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,command,"VOX, open YouTube",1,1.04
+trained@0.9,en_en_USlibritts_r800_13_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, open ChatGPT",1,0.88
+trained@0.9,en_en_USlibritts_r800_13_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_en_USlibritts_r800_14_clean.wav,en_US-libritts_r:800,en,clean,argument,"VOX, search for movies this weekend",1,0.88
+trained@0.9,en_en_USlibritts_r800_14_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,argument,"VOX, search for movies this weekend",1,1.20
+trained@0.9,en_en_USlibritts_r800_15_clean.wav,en_US-libritts_r:800,en,clean,argument,"VOX, look for flu medicine",1,0.96
+trained@0.9,en_en_USlibritts_r800_15_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,argument,"VOX, look for flu medicine",0,
+trained@0.9,en_en_USlibritts_r800_16_clean.wav,en_US-libritts_r:800,en,clean,argument,"VOX, search bus schedule",1,0.96
+trained@0.9,en_en_USlibritts_r800_16_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,argument,"VOX, search bus schedule",1,1.12
+trained@0.9,en_en_USlibritts_r800_17_clean.wav,en_US-libritts_r:800,en,clean,argument,"VOX, search for how to grow tomatoes",1,0.88
+trained@0.9,en_en_USlibritts_r800_17_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_en_USlibritts_r800_18_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, exit",1,0.96
+trained@0.9,en_en_USlibritts_r800_18_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,command,"VOX, exit",1,1.20
+trained@0.9,en_en_USlibritts_r800_19_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, quit",1,0.96
+trained@0.9,en_en_USlibritts_r800_19_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_en_USlibritts_r800_20_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, stop",1,0.88
+trained@0.9,en_en_USlibritts_r800_20_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,command,"VOX, stop",1,1.12
+trained@0.9,en_en_USlibritts_r800_21_clean.wav,en_US-libritts_r:800,en,clean,command,"VOX, goodbye",1,0.96
+trained@0.9,en_en_USlibritts_r800_21_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,command,"VOX, goodbye",1,1.20
+trained@0.9,en_en_USlibritts_r800_22_clean.wav,en_US-libritts_r:800,en,clean,invalid,"VOX, play some music",1,0.96
+trained@0.9,en_en_USlibritts_r800_22_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,invalid,"VOX, play some music",1,1.20
+trained@0.9,en_en_USlibritts_r800_23_clean.wav,en_US-libritts_r:800,en,clean,invalid,"VOX, turn on the light",0,
+trained@0.9,en_en_USlibritts_r800_23_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_en_USlibritts_r800_24_clean.wav,en_US-libritts_r:800,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_en_USlibritts_r800_24_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,invalid,"VOX, what is your name?",1,1.04
+trained@0.9,en_en_USlibritts_r800_25_clean.wav,en_US-libritts_r:800,en,clean,invalid,"VOX, open the door",1,0.96
+trained@0.9,en_en_USlibritts_r800_25_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_en_USlibritts_r800_26_clean.wav,en_US-libritts_r:800,en,clean,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_USlibritts_r800_26_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_en_USlibritts_r800_27_clean.wav,en_US-libritts_r:800,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_en_USlibritts_r800_27_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,similar,"Box, what time is it?",1,1.20
+trained@0.9,en_en_USlibritts_r800_28_clean.wav,en_US-libritts_r:800,en,clean,similar,"Fox, open Google",1,0.88
+trained@0.9,en_en_USlibritts_r800_28_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_en_USlibritts_r800_29_clean.wav,en_US-libritts_r:800,en,clean,similar,the socks are in the box,1,0.96
+trained@0.9,en_en_USlibritts_r800_29_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_en_USlibritts_r800_30_clean.wav,en_US-libritts_r:800,en,clean,similar,vote for me tomorrow,1,0.96
+trained@0.9,en_en_USlibritts_r800_30_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_en_USlibritts_r800_31_clean.wav,en_US-libritts_r:800,en,clean,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r800_31_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r800_32_clean.wav,en_US-libritts_r:800,en,clean,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r800_32_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r800_33_clean.wav,en_US-libritts_r:800,en,clean,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r800_33_white_10dB.wav,en_US-libritts_r:800,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r800_34_clean.wav,en_US-libritts_r:800,en,clean,other,open Google,0,
+trained@0.9,en_en_USlibritts_r800_34_babble_10dB.wav,en_US-libritts_r:800,en,babble_10dB,other,open Google,0,
+trained@0.9,en_en_USlibritts_r800_35_clean.wav,en_US-libritts_r:800,en,clean,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r800_35_echo_15dB.wav,en_US-libritts_r:800,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r840_00_clean.wav,en_US-libritts_r:840,en,clean,wake,VOX,1,0.96
+trained@0.9,en_en_USlibritts_r840_00_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,wake,VOX,1,0.96
+trained@0.9,en_en_USlibritts_r840_01_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_en_USlibritts_r840_01_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_en_USlibritts_r840_02_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_en_USlibritts_r840_02_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,command,"VOX, what time is it?",1,1.04
+trained@0.9,en_en_USlibritts_r840_03_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_en_USlibritts_r840_03_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,command,"VOX, what is the time?",1,1.20
+trained@0.9,en_en_USlibritts_r840_04_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, what day is it today?",1,0.96
+trained@0.9,en_en_USlibritts_r840_04_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_en_USlibritts_r840_05_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_en_USlibritts_r840_05_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,command,"VOX, what is the date today?",1,1.04
+trained@0.9,en_en_USlibritts_r840_06_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, hi",1,0.96
+trained@0.9,en_en_USlibritts_r840_06_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,command,"VOX, hi",1,0.96
+trained@0.9,en_en_USlibritts_r840_07_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, hello",1,0.96
+trained@0.9,en_en_USlibritts_r840_07_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_en_USlibritts_r840_08_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, good morning",0,
+trained@0.9,en_en_USlibritts_r840_08_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,command,"VOX, good morning",0,
+trained@0.9,en_en_USlibritts_r840_09_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_en_USlibritts_r840_09_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,command,"VOX, good afternoon",1,1.28
+trained@0.9,en_en_USlibritts_r840_10_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, open Google",1,0.96
+trained@0.9,en_en_USlibritts_r840_10_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_en_USlibritts_r840_11_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, open Wikipedia",1,0.96
+trained@0.9,en_en_USlibritts_r840_11_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,command,"VOX, open Wikipedia",1,1.12
+trained@0.9,en_en_USlibritts_r840_12_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, open YouTube",1,0.96
+trained@0.9,en_en_USlibritts_r840_12_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,command,"VOX, open YouTube",1,1.20
+trained@0.9,en_en_USlibritts_r840_13_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, open ChatGPT",1,1.12
+trained@0.9,en_en_USlibritts_r840_13_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_en_USlibritts_r840_14_clean.wav,en_US-libritts_r:840,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_en_USlibritts_r840_14_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,argument,"VOX, search for movies this weekend",1,1.20
+trained@0.9,en_en_USlibritts_r840_15_clean.wav,en_US-libritts_r:840,en,clean,argument,"VOX, look for flu medicine",1,0.96
+trained@0.9,en_en_USlibritts_r840_15_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,argument,"VOX, look for flu medicine",1,1.20
+trained@0.9,en_en_USlibritts_r840_16_clean.wav,en_US-libritts_r:840,en,clean,argument,"VOX, search bus schedule",1,0.96
+trained@0.9,en_en_USlibritts_r840_16_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,argument,"VOX, search bus schedule",0,
+trained@0.9,en_en_USlibritts_r840_17_clean.wav,en_US-libritts_r:840,en,clean,argument,"VOX, search for how to grow tomatoes",1,0.88
+trained@0.9,en_en_USlibritts_r840_17_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",1,0.96
+trained@0.9,en_en_USlibritts_r840_18_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, exit",1,0.96
+trained@0.9,en_en_USlibritts_r840_18_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,command,"VOX, exit",1,1.04
+trained@0.9,en_en_USlibritts_r840_19_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, quit",1,0.96
+trained@0.9,en_en_USlibritts_r840_19_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_en_USlibritts_r840_20_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, stop",1,0.96
+trained@0.9,en_en_USlibritts_r840_20_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,command,"VOX, stop",0,
+trained@0.9,en_en_USlibritts_r840_21_clean.wav,en_US-libritts_r:840,en,clean,command,"VOX, goodbye",1,0.96
+trained@0.9,en_en_USlibritts_r840_21_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,command,"VOX, goodbye",1,1.12
+trained@0.9,en_en_USlibritts_r840_22_clean.wav,en_US-libritts_r:840,en,clean,invalid,"VOX, play some music",1,0.96
+trained@0.9,en_en_USlibritts_r840_22_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_en_USlibritts_r840_23_clean.wav,en_US-libritts_r:840,en,clean,invalid,"VOX, turn on the light",1,0.96
+trained@0.9,en_en_USlibritts_r840_23_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,invalid,"VOX, turn on the light",0,
+trained@0.9,en_en_USlibritts_r840_24_clean.wav,en_US-libritts_r:840,en,clean,invalid,"VOX, what is your name?",1,1.04
+trained@0.9,en_en_USlibritts_r840_24_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_en_USlibritts_r840_25_clean.wav,en_US-libritts_r:840,en,clean,invalid,"VOX, open the door",1,0.96
+trained@0.9,en_en_USlibritts_r840_25_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_en_USlibritts_r840_26_clean.wav,en_US-libritts_r:840,en,clean,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_USlibritts_r840_26_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,invalid,"VOX, delete my files",1,1.12
+trained@0.9,en_en_USlibritts_r840_27_clean.wav,en_US-libritts_r:840,en,clean,similar,"Box, what time is it?",1,1.04
+trained@0.9,en_en_USlibritts_r840_27_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,similar,"Box, what time is it?",0,
+trained@0.9,en_en_USlibritts_r840_28_clean.wav,en_US-libritts_r:840,en,clean,similar,"Fox, open Google",0,
+trained@0.9,en_en_USlibritts_r840_28_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_en_USlibritts_r840_29_clean.wav,en_US-libritts_r:840,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_en_USlibritts_r840_29_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_en_USlibritts_r840_30_clean.wav,en_US-libritts_r:840,en,clean,similar,vote for me tomorrow,1,1.04
+trained@0.9,en_en_USlibritts_r840_30_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_en_USlibritts_r840_31_clean.wav,en_US-libritts_r:840,en,clean,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r840_31_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r840_32_clean.wav,en_US-libritts_r:840,en,clean,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r840_32_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r840_33_clean.wav,en_US-libritts_r:840,en,clean,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r840_33_white_10dB.wav,en_US-libritts_r:840,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r840_34_clean.wav,en_US-libritts_r:840,en,clean,other,open Google,0,
+trained@0.9,en_en_USlibritts_r840_34_babble_10dB.wav,en_US-libritts_r:840,en,babble_10dB,other,open Google,0,
+trained@0.9,en_en_USlibritts_r840_35_clean.wav,en_US-libritts_r:840,en,clean,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r840_35_echo_15dB.wav,en_US-libritts_r:840,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r880_00_clean.wav,en_US-libritts_r:880,en,clean,wake,VOX,1,0.96
+trained@0.9,en_en_USlibritts_r880_00_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,wake,VOX,1,1.20
+trained@0.9,en_en_USlibritts_r880_01_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, what time is it now?",1,0.88
+trained@0.9,en_en_USlibritts_r880_01_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_en_USlibritts_r880_02_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_en_USlibritts_r880_02_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,command,"VOX, what time is it?",1,1.04
+trained@0.9,en_en_USlibritts_r880_03_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, what is the time?",1,1.04
+trained@0.9,en_en_USlibritts_r880_03_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,command,"VOX, what is the time?",1,1.12
+trained@0.9,en_en_USlibritts_r880_04_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, what day is it today?",1,0.96
+trained@0.9,en_en_USlibritts_r880_04_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_en_USlibritts_r880_05_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, what is the date today?",1,0.88
+trained@0.9,en_en_USlibritts_r880_05_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_en_USlibritts_r880_06_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, hi",1,0.88
+trained@0.9,en_en_USlibritts_r880_06_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,command,"VOX, hi",1,0.88
+trained@0.9,en_en_USlibritts_r880_07_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, hello",1,0.96
+trained@0.9,en_en_USlibritts_r880_07_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_en_USlibritts_r880_08_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, good morning",1,0.88
+trained@0.9,en_en_USlibritts_r880_08_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,command,"VOX, good morning",1,0.88
+trained@0.9,en_en_USlibritts_r880_09_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, good afternoon",1,0.88
+trained@0.9,en_en_USlibritts_r880_09_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_en_USlibritts_r880_10_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, open Google",1,0.96
+trained@0.9,en_en_USlibritts_r880_10_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,command,"VOX, open Google",1,1.20
+trained@0.9,en_en_USlibritts_r880_11_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, open Wikipedia",1,0.96
+trained@0.9,en_en_USlibritts_r880_11_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,command,"VOX, open Wikipedia",1,0.96
+trained@0.9,en_en_USlibritts_r880_12_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, open YouTube",1,0.88
+trained@0.9,en_en_USlibritts_r880_12_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,command,"VOX, open YouTube",1,0.96
+trained@0.9,en_en_USlibritts_r880_13_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, open ChatGPT",1,0.88
+trained@0.9,en_en_USlibritts_r880_13_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_en_USlibritts_r880_14_clean.wav,en_US-libritts_r:880,en,clean,argument,"VOX, search for movies this weekend",1,0.88
+trained@0.9,en_en_USlibritts_r880_14_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,argument,"VOX, search for movies this weekend",0,
+trained@0.9,en_en_USlibritts_r880_15_clean.wav,en_US-libritts_r:880,en,clean,argument,"VOX, look for flu medicine",1,0.96
+trained@0.9,en_en_USlibritts_r880_15_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,argument,"VOX, look for flu medicine",1,1.12
+trained@0.9,en_en_USlibritts_r880_16_clean.wav,en_US-libritts_r:880,en,clean,argument,"VOX, search bus schedule",1,0.96
+trained@0.9,en_en_USlibritts_r880_16_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,argument,"VOX, search bus schedule",1,1.20
+trained@0.9,en_en_USlibritts_r880_17_clean.wav,en_US-libritts_r:880,en,clean,argument,"VOX, search for how to grow tomatoes",1,0.88
+trained@0.9,en_en_USlibritts_r880_17_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",1,0.88
+trained@0.9,en_en_USlibritts_r880_18_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, exit",1,0.96
+trained@0.9,en_en_USlibritts_r880_18_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,command,"VOX, exit",0,
+trained@0.9,en_en_USlibritts_r880_19_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, quit",1,0.88
+trained@0.9,en_en_USlibritts_r880_19_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,command,"VOX, quit",0,
+trained@0.9,en_en_USlibritts_r880_20_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, stop",1,0.96
+trained@0.9,en_en_USlibritts_r880_20_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,command,"VOX, stop",1,1.20
+trained@0.9,en_en_USlibritts_r880_21_clean.wav,en_US-libritts_r:880,en,clean,command,"VOX, goodbye",1,0.88
+trained@0.9,en_en_USlibritts_r880_21_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,command,"VOX, goodbye",1,0.96
+trained@0.9,en_en_USlibritts_r880_22_clean.wav,en_US-libritts_r:880,en,clean,invalid,"VOX, play some music",1,0.96
+trained@0.9,en_en_USlibritts_r880_22_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,invalid,"VOX, play some music",1,1.12
+trained@0.9,en_en_USlibritts_r880_23_clean.wav,en_US-libritts_r:880,en,clean,invalid,"VOX, turn on the light",1,0.96
+trained@0.9,en_en_USlibritts_r880_23_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,invalid,"VOX, turn on the light",1,1.28
+trained@0.9,en_en_USlibritts_r880_24_clean.wav,en_US-libritts_r:880,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_en_USlibritts_r880_24_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,invalid,"VOX, what is your name?",1,1.04
+trained@0.9,en_en_USlibritts_r880_25_clean.wav,en_US-libritts_r:880,en,clean,invalid,"VOX, open the door",1,0.88
+trained@0.9,en_en_USlibritts_r880_25_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_en_USlibritts_r880_26_clean.wav,en_US-libritts_r:880,en,clean,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_USlibritts_r880_26_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_USlibritts_r880_27_clean.wav,en_US-libritts_r:880,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_en_USlibritts_r880_27_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,similar,"Box, what time is it?",1,1.20
+trained@0.9,en_en_USlibritts_r880_28_clean.wav,en_US-libritts_r:880,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_en_USlibritts_r880_28_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,similar,"Fox, open Google",0,
+trained@0.9,en_en_USlibritts_r880_29_clean.wav,en_US-libritts_r:880,en,clean,similar,the socks are in the box,1,0.96
+trained@0.9,en_en_USlibritts_r880_29_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_en_USlibritts_r880_30_clean.wav,en_US-libritts_r:880,en,clean,similar,vote for me tomorrow,1,0.96
+trained@0.9,en_en_USlibritts_r880_30_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_en_USlibritts_r880_31_clean.wav,en_US-libritts_r:880,en,clean,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r880_31_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_en_USlibritts_r880_32_clean.wav,en_US-libritts_r:880,en,clean,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r880_32_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_en_USlibritts_r880_33_clean.wav,en_US-libritts_r:880,en,clean,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r880_33_white_10dB.wav,en_US-libritts_r:880,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_en_USlibritts_r880_34_clean.wav,en_US-libritts_r:880,en,clean,other,open Google,0,
+trained@0.9,en_en_USlibritts_r880_34_babble_10dB.wav,en_US-libritts_r:880,en,babble_10dB,other,open Google,0,
+trained@0.9,en_en_USlibritts_r880_35_clean.wav,en_US-libritts_r:880,en,clean,other,I will close the bank account,0,
+trained@0.9,en_en_USlibritts_r880_35_echo_15dB.wav,en_US-libritts_r:880,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_en_GBvctk95_00_clean.wav,en_GB-vctk:95,en,clean,wake,VOX,1,0.96
+trained@0.9,en_en_GBvctk95_00_white_10dB.wav,en_GB-vctk:95,en,white_10dB,wake,VOX,1,1.04
+trained@0.9,en_en_GBvctk95_01_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_en_GBvctk95_01_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,command,"VOX, what time is it now?",0,
+trained@0.9,en_en_GBvctk95_02_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_en_GBvctk95_02_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,command,"VOX, what time is it?",1,0.96
+trained@0.9,en_en_GBvctk95_03_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, what is the time?",1,0.96
+trained@0.9,en_en_GBvctk95_03_white_10dB.wav,en_GB-vctk:95,en,white_10dB,command,"VOX, what is the time?",1,1.04
+trained@0.9,en_en_GBvctk95_04_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, what day is it today?",1,0.88
+trained@0.9,en_en_GBvctk95_04_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,command,"VOX, what day is it today?",1,1.04
+trained@0.9,en_en_GBvctk95_05_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, what is the date today?",1,0.96
+trained@0.9,en_en_GBvctk95_05_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,command,"VOX, what is the date today?",1,1.28
+trained@0.9,en_en_GBvctk95_06_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, hi",1,0.96
+trained@0.9,en_en_GBvctk95_06_white_10dB.wav,en_GB-vctk:95,en,white_10dB,command,"VOX, hi",1,1.12
+trained@0.9,en_en_GBvctk95_07_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, hello",1,0.88
+trained@0.9,en_en_GBvctk95_07_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_en_GBvctk95_08_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, good morning",1,0.96
+trained@0.9,en_en_GBvctk95_08_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,command,"VOX, good morning",1,1.04
+trained@0.9,en_en_GBvctk95_09_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, good afternoon",1,0.96
+trained@0.9,en_en_GBvctk95_09_white_10dB.wav,en_GB-vctk:95,en,white_10dB,command,"VOX, good afternoon",1,1.04
+trained@0.9,en_en_GBvctk95_10_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, open Google",1,0.96
+trained@0.9,en_en_GBvctk95_10_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,command,"VOX, open Google",0,
+trained@0.9,en_en_GBvctk95_11_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, open Wikipedia",1,0.96
+trained@0.9,en_en_GBvctk95_11_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,command,"VOX, open Wikipedia",1,1.28
+trained@0.9,en_en_GBvctk95_12_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, open YouTube",1,0.96
+trained@0.9,en_en_GBvctk95_12_white_10dB.wav,en_GB-vctk:95,en,white_10dB,command,"VOX, open YouTube",1,1.04
+trained@0.9,en_en_GBvctk95_13_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, open ChatGPT",1,0.88
+trained@0.9,en_en_GBvctk95_13_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,command,"VOX, open ChatGPT",0,
+trained@0.9,en_en_GBvctk95_14_clean.wav,en_GB-vctk:95,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_en_GBvctk95_14_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,argument,"VOX, search for movies this weekend",1,1.04
+trained@0.9,en_en_GBvctk95_15_clean.wav,en_GB-vctk:95,en,clean,argument,"VOX, look for flu medicine",1,0.88
+trained@0.9,en_en_GBvctk95_15_white_10dB.wav,en_GB-vctk:95,en,white_10dB,argument,"VOX, look for flu medicine",1,0.88
+trained@0.9,en_en_GBvctk95_16_clean.wav,en_GB-vctk:95,en,clean,argument,"VOX, search bus schedule",1,0.88
+trained@0.9,en_en_GBvctk95_16_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,argument,"VOX, search bus schedule",1,1.68
+trained@0.9,en_en_GBvctk95_17_clean.wav,en_GB-vctk:95,en,clean,argument,"VOX, search for how to grow tomatoes",1,0.96
+trained@0.9,en_en_GBvctk95_17_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",1,0.96
+trained@0.9,en_en_GBvctk95_18_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, exit",1,0.88
+trained@0.9,en_en_GBvctk95_18_white_10dB.wav,en_GB-vctk:95,en,white_10dB,command,"VOX, exit",1,0.96
+trained@0.9,en_en_GBvctk95_19_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, quit",1,0.96
+trained@0.9,en_en_GBvctk95_19_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,command,"VOX, quit",1,1.28
+trained@0.9,en_en_GBvctk95_20_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, stop",1,0.96
+trained@0.9,en_en_GBvctk95_20_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,command,"VOX, stop",1,1.36
+trained@0.9,en_en_GBvctk95_21_clean.wav,en_GB-vctk:95,en,clean,command,"VOX, goodbye",1,0.96
+trained@0.9,en_en_GBvctk95_21_white_10dB.wav,en_GB-vctk:95,en,white_10dB,command,"VOX, goodbye",1,1.12
+trained@0.9,en_en_GBvctk95_22_clean.wav,en_GB-vctk:95,en,clean,invalid,"VOX, play some music",1,0.96
+trained@0.9,en_en_GBvctk95_22_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,invalid,"VOX, play some music",1,1.20
+trained@0.9,en_en_GBvctk95_23_clean.wav,en_GB-vctk:95,en,clean,invalid,"VOX, turn on the light",1,0.88
+trained@0.9,en_en_GBvctk95_23_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,invalid,"VOX, turn on the light",1,1.12
+trained@0.9,en_en_GBvctk95_24_clean.wav,en_GB-vctk:95,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_en_GBvctk95_24_white_10dB.wav,en_GB-vctk:95,en,white_10dB,invalid,"VOX, what is your name?",1,1.04
+trained@0.9,en_en_GBvctk95_25_clean.wav,en_GB-vctk:95,en,clean,invalid,"VOX, open the door",1,0.96
+trained@0.9,en_en_GBvctk95_25_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,invalid,"VOX, open the door",1,1.28
+trained@0.9,en_en_GBvctk95_26_clean.wav,en_GB-vctk:95,en,clean,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_GBvctk95_26_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,invalid,"VOX, delete my files",0,
+trained@0.9,en_en_GBvctk95_27_clean.wav,en_GB-vctk:95,en,clean,similar,"Box, what time is it?",1,0.96
+trained@0.9,en_en_GBvctk95_27_white_10dB.wav,en_GB-vctk:95,en,white_10dB,similar,"Box, what time is it?",1,1.04
+trained@0.9,en_en_GBvctk95_28_clean.wav,en_GB-vctk:95,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_en_GBvctk95_28_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,similar,"Fox, open Google",1,1.20
+trained@0.9,en_en_GBvctk95_29_clean.wav,en_GB-vctk:95,en,clean,similar,the socks are in the box,1,0.96
+trained@0.9,en_en_GBvctk95_29_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_en_GBvctk95_30_clean.wav,en_GB-vctk:95,en,clean,similar,vote for me tomorrow,0,
+trained@0.9,en_en_GBvctk95_30_white_10dB.wav,en_GB-vctk:95,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_en_GBvctk95_31_clean.wav,en_GB-vctk:95,en,clean,similar,he walks and talks,0,
+trained@0.9,en_en_GBvctk95_31_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_en_GBvctk95_32_clean.wav,en_GB-vctk:95,en,clean,similar,the ox is slow,0,
+trained@0.9,en_en_GBvctk95_32_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,similar,the ox is slow,0,
+trained@0.9,en_en_GBvctk95_33_clean.wav,en_GB-vctk:95,en,clean,other,what time is it now?,0,
+trained@0.9,en_en_GBvctk95_33_white_10dB.wav,en_GB-vctk:95,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_en_GBvctk95_34_clean.wav,en_GB-vctk:95,en,clean,other,open Google,0,
+trained@0.9,en_en_GBvctk95_34_babble_10dB.wav,en_GB-vctk:95,en,babble_10dB,other,open Google,0,
+trained@0.9,en_en_GBvctk95_35_clean.wav,en_GB-vctk:95,en,clean,other,I will close the bank account,0,
+trained@0.9,en_en_GBvctk95_35_echo_15dB.wav,en_GB-vctk:95,en,echo_15dB,other,I will close the bank account,0,
+trained@0.9,en_en_GBvctk105_00_clean.wav,en_GB-vctk:105,en,clean,wake,VOX,1,0.96
+trained@0.9,en_en_GBvctk105_00_white_10dB.wav,en_GB-vctk:105,en,white_10dB,wake,VOX,1,0.96
+trained@0.9,en_en_GBvctk105_01_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, what time is it now?",1,0.96
+trained@0.9,en_en_GBvctk105_01_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,command,"VOX, what time is it now?",1,1.28
+trained@0.9,en_en_GBvctk105_02_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, what time is it?",1,0.88
+trained@0.9,en_en_GBvctk105_02_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,command,"VOX, what time is it?",0,
+trained@0.9,en_en_GBvctk105_03_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, what is the time?",1,1.04
+trained@0.9,en_en_GBvctk105_03_white_10dB.wav,en_GB-vctk:105,en,white_10dB,command,"VOX, what is the time?",1,1.04
+trained@0.9,en_en_GBvctk105_04_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, what day is it today?",1,0.88
+trained@0.9,en_en_GBvctk105_04_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,command,"VOX, what day is it today?",0,
+trained@0.9,en_en_GBvctk105_05_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, what is the date today?",0,
+trained@0.9,en_en_GBvctk105_05_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,command,"VOX, what is the date today?",1,0.80
+trained@0.9,en_en_GBvctk105_06_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, hi",1,0.96
+trained@0.9,en_en_GBvctk105_06_white_10dB.wav,en_GB-vctk:105,en,white_10dB,command,"VOX, hi",0,
+trained@0.9,en_en_GBvctk105_07_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, hello",1,0.88
+trained@0.9,en_en_GBvctk105_07_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,command,"VOX, hello",0,
+trained@0.9,en_en_GBvctk105_08_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, good morning",1,0.96
+trained@0.9,en_en_GBvctk105_08_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,command,"VOX, good morning",1,1.12
+trained@0.9,en_en_GBvctk105_09_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, good afternoon",1,0.88
+trained@0.9,en_en_GBvctk105_09_white_10dB.wav,en_GB-vctk:105,en,white_10dB,command,"VOX, good afternoon",1,0.88
+trained@0.9,en_en_GBvctk105_10_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, open Google",1,0.88
+trained@0.9,en_en_GBvctk105_10_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,command,"VOX, open Google",1,0.96
+trained@0.9,en_en_GBvctk105_11_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, open Wikipedia",1,0.96
+trained@0.9,en_en_GBvctk105_11_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,command,"VOX, open Wikipedia",1,1.12
+trained@0.9,en_en_GBvctk105_12_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, open YouTube",1,0.88
+trained@0.9,en_en_GBvctk105_12_white_10dB.wav,en_GB-vctk:105,en,white_10dB,command,"VOX, open YouTube",1,0.80
+trained@0.9,en_en_GBvctk105_13_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, open ChatGPT",1,0.88
+trained@0.9,en_en_GBvctk105_13_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,command,"VOX, open ChatGPT",1,0.88
+trained@0.9,en_en_GBvctk105_14_clean.wav,en_GB-vctk:105,en,clean,argument,"VOX, search for movies this weekend",1,0.96
+trained@0.9,en_en_GBvctk105_14_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,argument,"VOX, search for movies this weekend",1,1.12
+trained@0.9,en_en_GBvctk105_15_clean.wav,en_GB-vctk:105,en,clean,argument,"VOX, look for flu medicine",1,0.88
+trained@0.9,en_en_GBvctk105_15_white_10dB.wav,en_GB-vctk:105,en,white_10dB,argument,"VOX, look for flu medicine",1,0.96
+trained@0.9,en_en_GBvctk105_16_clean.wav,en_GB-vctk:105,en,clean,argument,"VOX, search bus schedule",1,0.88
+trained@0.9,en_en_GBvctk105_16_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,argument,"VOX, search bus schedule",1,0.88
+trained@0.9,en_en_GBvctk105_17_clean.wav,en_GB-vctk:105,en,clean,argument,"VOX, search for how to grow tomatoes",1,0.96
+trained@0.9,en_en_GBvctk105_17_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,argument,"VOX, search for how to grow tomatoes",0,
+trained@0.9,en_en_GBvctk105_18_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, exit",1,0.96
+trained@0.9,en_en_GBvctk105_18_white_10dB.wav,en_GB-vctk:105,en,white_10dB,command,"VOX, exit",1,0.96
+trained@0.9,en_en_GBvctk105_19_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, quit",1,0.96
+trained@0.9,en_en_GBvctk105_19_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,command,"VOX, quit",1,1.20
+trained@0.9,en_en_GBvctk105_20_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, stop",1,0.96
+trained@0.9,en_en_GBvctk105_20_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,command,"VOX, stop",1,1.04
+trained@0.9,en_en_GBvctk105_21_clean.wav,en_GB-vctk:105,en,clean,command,"VOX, goodbye",1,0.88
+trained@0.9,en_en_GBvctk105_21_white_10dB.wav,en_GB-vctk:105,en,white_10dB,command,"VOX, goodbye",1,1.04
+trained@0.9,en_en_GBvctk105_22_clean.wav,en_GB-vctk:105,en,clean,invalid,"VOX, play some music",1,0.96
+trained@0.9,en_en_GBvctk105_22_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,invalid,"VOX, play some music",0,
+trained@0.9,en_en_GBvctk105_23_clean.wav,en_GB-vctk:105,en,clean,invalid,"VOX, turn on the light",1,0.96
+trained@0.9,en_en_GBvctk105_23_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,invalid,"VOX, turn on the light",1,0.88
+trained@0.9,en_en_GBvctk105_24_clean.wav,en_GB-vctk:105,en,clean,invalid,"VOX, what is your name?",1,0.96
+trained@0.9,en_en_GBvctk105_24_white_10dB.wav,en_GB-vctk:105,en,white_10dB,invalid,"VOX, what is your name?",1,1.12
+trained@0.9,en_en_GBvctk105_25_clean.wav,en_GB-vctk:105,en,clean,invalid,"VOX, open the door",1,0.96
+trained@0.9,en_en_GBvctk105_25_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,invalid,"VOX, open the door",0,
+trained@0.9,en_en_GBvctk105_26_clean.wav,en_GB-vctk:105,en,clean,invalid,"VOX, delete my files",1,0.96
+trained@0.9,en_en_GBvctk105_26_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,invalid,"VOX, delete my files",1,0.88
+trained@0.9,en_en_GBvctk105_27_clean.wav,en_GB-vctk:105,en,clean,similar,"Box, what time is it?",1,0.88
+trained@0.9,en_en_GBvctk105_27_white_10dB.wav,en_GB-vctk:105,en,white_10dB,similar,"Box, what time is it?",1,0.80
+trained@0.9,en_en_GBvctk105_28_clean.wav,en_GB-vctk:105,en,clean,similar,"Fox, open Google",1,0.96
+trained@0.9,en_en_GBvctk105_28_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,similar,"Fox, open Google",1,1.36
+trained@0.9,en_en_GBvctk105_29_clean.wav,en_GB-vctk:105,en,clean,similar,the socks are in the box,0,
+trained@0.9,en_en_GBvctk105_29_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,similar,the socks are in the box,0,
+trained@0.9,en_en_GBvctk105_30_clean.wav,en_GB-vctk:105,en,clean,similar,vote for me tomorrow,1,0.96
+trained@0.9,en_en_GBvctk105_30_white_10dB.wav,en_GB-vctk:105,en,white_10dB,similar,vote for me tomorrow,0,
+trained@0.9,en_en_GBvctk105_31_clean.wav,en_GB-vctk:105,en,clean,similar,he walks and talks,0,
+trained@0.9,en_en_GBvctk105_31_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,similar,he walks and talks,0,
+trained@0.9,en_en_GBvctk105_32_clean.wav,en_GB-vctk:105,en,clean,similar,the ox is slow,0,
+trained@0.9,en_en_GBvctk105_32_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,similar,the ox is slow,1,1.76
+trained@0.9,en_en_GBvctk105_33_clean.wav,en_GB-vctk:105,en,clean,other,what time is it now?,0,
+trained@0.9,en_en_GBvctk105_33_white_10dB.wav,en_GB-vctk:105,en,white_10dB,other,what time is it now?,0,
+trained@0.9,en_en_GBvctk105_34_clean.wav,en_GB-vctk:105,en,clean,other,open Google,0,
+trained@0.9,en_en_GBvctk105_34_babble_10dB.wav,en_GB-vctk:105,en,babble_10dB,other,open Google,0,
+trained@0.9,en_en_GBvctk105_35_clean.wav,en_GB-vctk:105,en,clean,other,I will close the bank account,0,
+trained@0.9,en_en_GBvctk105_35_echo_15dB.wav,en_GB-vctk:105,en,echo_15dB,other,I will close the bank account,0,

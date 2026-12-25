@@ -8,6 +8,6 @@ trained@0.3,tune,vox,echo_15dB,78,84,0.9286,0.8528,0.9669,,,
 trained@0.3,tune,vox,white_10dB,89,96,0.9271,0.8571,0.9642,,,
 trained@0.3,tune,similar,all,78,120,0.6500,0.5612,0.7295,,,
 trained@0.3,tune,other,all,7,72,0.0972,0.0479,0.1874,,,
-trained@0.3,tune,real_speech,fleurs_pt_br_dev,52,0,52.0000,0.0000,1.0000,1.29,40.28,50.75
-trained@0.3,tune,real_speech,fleurs_en_us_dev,29,0,29.0000,0.0000,1.0000,1.05,27.73,37.81
-trained@0.3,tune,real_speech,all,81,0,81.0000,0.0000,1.0000,2.34,34.66,41.70
+trained@0.3,tune,real_speech,fleurs_pt_br_dev,52,0,,,,1.29,40.28,50.75
+trained@0.3,tune,real_speech,fleurs_en_us_dev,29,0,,,,1.05,27.73,37.81
+trained@0.3,tune,real_speech,all,81,0,,,,2.34,34.66,41.70

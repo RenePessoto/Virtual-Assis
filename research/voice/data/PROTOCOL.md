@@ -30,3 +30,9 @@ latency up to 2 s; lower idle consumption; fully offline.
 accents and punctuation of arguments are ignored; every other difference counts. Saying
 a command after "Fox", "Box" or "Voz" counts as undue. Nothing is adjusted after seeing
 the validation.
+
+---
+
+**Note added after the validation.** The text above was not changed. One statement was
+wrong: most validation sentences are new, not repeated. Of its 71 sentences, 20 are also
+in the tuning set and 51 are not.

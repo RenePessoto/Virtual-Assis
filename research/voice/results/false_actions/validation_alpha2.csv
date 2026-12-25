@@ -1,0 +1,5 @@
+pipeline,source,hours,actions,spoken_answers,actions_per_hour_limit95
+alpha2,fleurs_pt_br_test,3.24,0,0,0.92
+alpha2,fleurs_en_us_test,1.77,0,0,1.69
+alpha2,mls_pt_test,0.87,0,0,3.46
+alpha2,ls_test,0.79,0,0,3.77

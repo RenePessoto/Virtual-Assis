@@ -264,7 +264,7 @@ class WhisperGrammar:
         encoded = self._model.encode(padded)
         array = np.array(encoded)
         free = []
-        for lang, start in self._start.items():
+        for start in self._start.values():
             result = self._model.model.generate(
                 encoded,
                 [start],

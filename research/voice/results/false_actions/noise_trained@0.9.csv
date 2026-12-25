@@ -1,0 +1,5 @@
+pipeline,source,hours,actions,spoken_answers,actions_per_hour_limit95
+trained@0.9,silence,0.17,0,0,17.97
+trained@0.9,white_noise,0.17,0,0,17.97
+trained@0.9,hum,0.17,0,0,17.97
+trained@0.9,clicks,0.17,0,0,17.97

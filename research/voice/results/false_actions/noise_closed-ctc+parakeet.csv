@@ -1,0 +1,5 @@
+pipeline,source,hours,actions,spoken_answers,actions_per_hour_limit95
+closed-ctc+parakeet,silence,0.17,0,0,17.97
+closed-ctc+parakeet,white_noise,0.17,0,0,17.97
+closed-ctc+parakeet,hum,0.17,0,0,17.97
+closed-ctc+parakeet,clicks,0.17,0,14,17.97

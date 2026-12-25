@@ -8,6 +8,6 @@ kws-zh-en@0.05,tune,vox,echo_15dB,0,84,0.0000,0.0000,0.0437,,,
 kws-zh-en@0.05,tune,vox,white_10dB,2,96,0.0208,0.0057,0.0728,,,
 kws-zh-en@0.05,tune,similar,all,8,120,0.0667,0.0342,0.1261,,,
 kws-zh-en@0.05,tune,other,all,0,72,0.0000,0.0000,0.0507,,,
-kws-zh-en@0.05,tune,real_speech,fleurs_pt_br_dev,0,0,0.0000,0.0000,1.0000,1.29,0.00,2.32
-kws-zh-en@0.05,tune,real_speech,fleurs_en_us_dev,0,0,0.0000,0.0000,1.0000,1.05,0.00,2.86
-kws-zh-en@0.05,tune,real_speech,all,0,0,0.0000,0.0000,1.0000,2.34,0.00,1.28
+kws-zh-en@0.05,tune,real_speech,fleurs_pt_br_dev,0,0,,,,1.29,0.00,2.32
+kws-zh-en@0.05,tune,real_speech,fleurs_en_us_dev,0,0,,,,1.05,0.00,2.86
+kws-zh-en@0.05,tune,real_speech,all,0,0,,,,2.34,0.00,1.28

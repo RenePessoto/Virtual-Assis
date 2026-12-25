@@ -1,7 +1,8 @@
-"""Streaming speech features from openWakeWord's two Apache-2.0 models.
+"""Streaming speech features from two models distributed with openWakeWord.
 
 Only the melspectrogram and the Google speech embedding are used. The pretrained wake
-word models and the published negative features are CC BY-NC-SA and are not used.
+word models and the published negative features are CC BY-NC-SA and are not used. See
+LICENSES.md about the status of these two files.
 """
 
 import numpy as np

@@ -10,7 +10,6 @@ no microphone is opened and no command is carried out.
 import sys
 
 import numpy as np
-import psutil
 from common import (
     AUDIO,
     HERE,
@@ -64,11 +63,7 @@ def files(folder: str, limit: int | None = None) -> list:
 
 
 def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
-    process, detail, rows = (
-        psutil.Process(),
-        [],
-        read_csv(HERE / 'data' / f'{data}.csv'),
-    )
+    detail, rows = [], read_csv(HERE / 'data' / f'{data}.csv')
     for row in rows:
         moments = detector.detect(load(AUDIO / data / row['file']))
         ok = (
@@ -101,9 +96,9 @@ def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
                 'part': part,
                 'activated': hits,
                 'total': total,
-                'rate': f'{hits / max(total, 1):.4f}',
-                'low95': f'{low:.4f}',
-                'high95': f'{high:.4f}',
+                'rate': f'{hits / total:.4f}' if total else '',
+                'low95': f'{low:.4f}' if total else '',
+                'high95': f'{high:.4f}' if total else '',
                 'hours': '',
                 'per_hour': '',
                 'per_hour_limit95': '',
@@ -129,16 +124,14 @@ def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
                 for p in chosen
                 if detector.detect(np.pad(load(p), (RATE // 2, RATE // 2)))
             ]
-            print('   words', folder, sorted(hits))
             add('real_words', folder, len(hits), len(chosen))
-    total_events, total_hours, spent = 0, 0.0, 0.0
+    total_events, total_hours = 0, 0.0
     for folder in REAL[data]:
-        events, seconds, before = 0, 0.0, sum(process.cpu_times()[:2])
+        events, seconds = 0, 0.0
         for path in files(folder):
             samples = load(path)
             seconds += len(samples) / RATE
             events += len(detector.detect(samples))
-        spent += sum(process.cpu_times()[:2]) - before
         hours = seconds / 3600
         total_events, total_hours = total_events + events, total_hours + hours
         add(
@@ -159,11 +152,14 @@ def evaluate(name: str, detector, data: str) -> tuple[list[dict], list[dict]]:
         per_hour=f'{total_events / total_hours:.2f}',
         per_hour_limit95=f'{rate_limit(total_events, total_hours):.2f}',
     )
+    counts = {
+        kind: sum(d['activated'] for d in detail if d['kind'] == kind)
+        for kind in ('similar', 'other')
+    }
+    rates = ' '.join(f'{row["part"]} {row["rate"]}' for row in summary[:3])
     print(
-        f'{name:22} VOX {summary[0]["rate"]} pt {summary[1]["rate"]} en {summary[2]["rate"]}'
-        f' similar {sum(d["activated"] for d in detail if d["kind"] == "similar")}'
-        f' other {sum(d["activated"] for d in detail if d["kind"] == "other")}'
-        f' false/h {total_events / total_hours:.2f} in {total_hours:.1f} h, CPU {spent / total_hours / 36:.2f}%',
+        f'{name:26} VOX {rates}, {counts},',
+        f'{total_events / total_hours:.2f} false/h in {total_hours:.1f} h',
         flush=True,
     )
     return detail, summary

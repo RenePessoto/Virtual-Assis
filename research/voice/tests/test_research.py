@@ -3,6 +3,7 @@
 Usage: python -m pytest research/voice/tests
 """
 
+import itertools
 import re
 import sys
 from pathlib import Path
@@ -15,6 +16,7 @@ sys.path.insert(0, str(HERE))
 
 from commands import judge  # noqa: E402
 from common import mix, rate_limit, read_csv, rms, wilson  # noqa: E402
+from ctc_grammar import CtcPhrases  # noqa: E402
 from detectors import spaced  # noqa: E402
 from errors import classify  # noqa: E402
 from recognizers import after_wake  # noqa: E402
@@ -102,4 +104,23 @@ def test_experiments_cannot_listen_act_or_send_audio():
         r'PyAudio|sounddevice|speech_recognition|webbrowser|requests|urllib|socket'
     )
     for path in HERE.glob('*.py'):
-        assert not re.search(forbidden, path.read_text(encoding='utf-8')), path.name
+        text = path.read_text(encoding='utf-8')
+        if path.name == 'fetch.py':  # downloads the public files, and nothing else
+            text = text.replace('import urllib.request', '')
+            text = text.replace('urllib.request.urlretrieve(', '')
+        assert not re.search(forbidden, text), path.name
+
+
+def test_ctc_grammar_agrees_with_listing_every_path():
+    rng = np.random.default_rng(3)
+    chances = np.log(rng.dirichlet(np.ones(4), size=6))
+    phrases = [[1], [1, 2], [2, 2], [3, 1, 3]]
+    expected = []
+    for phrase in phrases:
+        total = 0.0
+        for path in itertools.product(range(4), repeat=6):
+            letters = [key for key, _ in itertools.groupby(path) if key]
+            if letters == phrase:
+                total += np.exp(sum(chances[i, c] for i, c in enumerate(path)))
+        expected.append(np.log(total))
+    assert CtcPhrases(phrases).score(chances) == pytest.approx(expected)
