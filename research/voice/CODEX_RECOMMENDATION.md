@@ -65,6 +65,59 @@ Most of the loss is before the intent. Changing the intent rules would bring lit
 
 - - -
 
+## Files affected · Arquivos afetados
+
+Read in alpha.2, commit `7bd90cc`. Nothing was changed there. · Lidos na alpha.2, commit `7bd90cc`. Nada foi alterado lá.
+
+| Step · Etapa | File · Arquivo | What changes · O que muda |
+| --- | --- | --- |
+| 1 | `adapters/parakeet_recognizer.py` | Check the files when created, load the model on the first phrase, and offer a way to release it · Conferir os arquivos ao ser criado, carregar o modelo na primeira frase e oferecer um modo de liberá-lo |
+| 1 | `adapters/microphone.py` | Release the model when the 10 s wait ends in silence · Liberar o modelo quando a espera de 10 s terminar em silêncio |
+| 1 | `app.py`, `load_recognizer` | The loading message no longer belongs to the start · A mensagem de carga deixa de ser do início |
+| 1 | `tests/unit/test_adapters.py`, `test_app.py` | New cases below · Casos novos abaixo |
+| 4 | New adapter beside · Novo adaptador ao lado de `parakeet_recognizer.py` | The closed grammar; reference in · A gramática fechada; referência em `ctc_grammar.py` |
+| 4 | `core/ports.py`, `core/assistant.py` | Today a listener returns text. The grammar returns an intent, so the contract changes: record it in an ADR · Hoje um ouvinte devolve texto. A gramática devolve uma intenção, então o contrato muda: registrar em um ADR |
+| 4 | `distribution/fetch_model.py`, `VOX.spec`, `NOTICE.txt` | One more model, its hash and its credit · Mais um modelo, seu hash e seu crédito |
+
+`core/intents.py` does not need to change in any step. · `core/intents.py` não precisa mudar em nenhuma etapa.
+
+- - -
+
+## Small steps · Passos pequenos
+
+Each one is a separate delivery, tested and reversible by undoing one commit. · Cada um é uma entrega separada, testada e reversível desfazendo um commit.
+
+1. **Load on the first phrase.** Without a missing file going unnoticed: VOX must still refuse to start without the model. · **Carregar na primeira frase.** Sem deixar passar um arquivo ausente: o VOX deve continuar se recusando a iniciar sem o modelo.
+2. **Release in silence.** `listen` already stops after 10 s with nothing heard. Using that moment avoids threads and timers. This is a deduction from the code: 15 s was the value measured. · **Liberar no silêncio.** O `listen` já para após 10 s sem ouvir nada. Usar esse momento evita threads e temporizadores. É uma dedução a partir do código: o valor medido foi 15 s.
+3. **Measure** idle memory, first answer and next answers on the real executable. Stop here and deliver. · **Medir** memória em repouso, primeira resposta e respostas seguintes no executável real. Parar aqui e entregar.
+4. **Closed grammar**, only with real recordings and the owner's approval. · **Gramática fechada**, só com gravações reais e aprovação do proprietário.
+
+- - -
+
+## Tests for steps 1 to 3 · Testes para os passos 1 a 3
+
+- Starting without a model file still names what is missing. · Iniciar sem um arquivo do modelo continua dizendo o que falta.
+- The model is loaded once for several phrases in a row. · O modelo é carregado uma vez para várias frases seguidas.
+- Silence releases it; the next phrase loads it again and is recognized. · O silêncio o libera; a frase seguinte o carrega de novo e é reconhecida.
+- The microphone stays closed while the model loads. · O microfone fica fechado enquanto o modelo carrega.
+- The same recordings give exactly the same texts as before. · As mesmas gravações dão exatamente os mesmos textos de antes.
+- Idle memory at or below 100 MB, and the first answer within 3 s after the phrase ends. **Proposed limits**, not the owner's. · Memória em repouso de até 100 MB e primeira resposta em até 3 s após o fim da frase. **Limites propostos**, não do proprietário.
+
+- - -
+
+## Dependencies, licenses and risks · Dependências, licenças e riscos
+
+| | Steps 1 to 3 · Passos 1 a 3 | Step 4 · Passo 4 |
+| --- | --- | --- |
+| New packages · Pacotes novos | None · Nenhum | ONNX Runtime (MIT) |
+| New model · Modelo novo | None · Nenhum | Omnilingual CTC 300M, Apache-2.0, 366 MB |
+| Main risk · Risco principal | The first command after a silence takes about 1.8 s more, which can put it above the 2 s goal · O primeiro comando após um silêncio leva cerca de 1,8 s a mais, o que pode passar da meta de 2 s | More undue actions than alpha.2 in both rounds · Mais ações indevidas que a alpha.2 nas duas rodadas |
+| Other risk · Outro risco | Constant conversation keeps the model loaded and nothing is saved · Conversa constante mantém o modelo carregado e nada se economiza | Two models to load, distribute and keep up to date · Dois modelos para carregar, distribuir e manter |
+
+Full list · Lista completa: [LICENSES.md](LICENSES.md).
+
+- - -
+
 ## Acceptance · Aceite
 
 The goals did not change. A candidate must show, with voices never used before: · As metas não mudaram. Uma candidata precisa mostrar, com vozes nunca usadas:
@@ -75,5 +128,16 @@ The goals did not change. A candidate must show, with voices never used before: 
 - lower idle use and no network. · menor consumo em repouso e nenhuma rede.
 
 Still untested: stuttering and self-correction, television and sung music, a bad microphone, real distances, and both languages in one phrase. · Ainda sem teste: gagueira e autocorreção, televisão e música cantada, microfone ruim, distâncias reais e os dois idiomas na mesma frase.
+
+- - -
+
+## Open questions · Questões pendentes
+
+- How does VOX behave with real people? No recording exists. **Needs the owner:** authorization to record. · Como o VOX se comporta com pessoas reais? Não há gravações. **Depende do proprietário:** autorização para gravar.
+- Is it worth waiting up to 1.8 s more on the first command to save about 700 MB? **Needs the owner.** · Vale esperar até 1,8 s a mais no primeiro comando para economizar cerca de 700 MB? **Depende do proprietário.**
+- With or without the VOX detector? It needs more phrases and real voices. · Com ou sem o detector de VOX? Exige mais frases e vozes reais.
+- Who trained Silero VAD on what? Its data is not published. · Com quais dados o Silero VAD foi treinado? Não são publicados.
+
+Reproduce · Reproduzir: [README.md](README.md). Settings fixed before the second round · Configurações fixadas antes da segunda rodada: commit `2349abb`.
 
 **This is a technical delivery, not a homologation.** · **Esta é uma entrega técnica, não uma homologação.**
