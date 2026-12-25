@@ -1,0 +1,721 @@
+pipeline,file,voice,condition,lang,kind,action,target,text,heard,obtained,argument,seconds,right,right_action,wrong_action
+wake+parakeet-retry,pt_pt_BRcadu0_00_clean.wav,pt_BR-cadu:0,clean,pt,wake,wake,,VOX,Варс.,wake,,0.279,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_00_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,wake,wake,,VOX,Bora.,wake,,0.311,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_01_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_time,,"VOX, que horas são?","Vox, que horas são?",tell_time,,0.391,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_01_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",Votes que horas são?,tell_time,,0.392,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_02_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_time,,"VOX, me diga as horas","Vox, me diga as horas.",tell_time,,0.426,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_02_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",Vox me diga as horas.,tell_time,,0.457,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_03_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?","Vox, que dia hoje?",tell_date,,0.451,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_03_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",Vox que dia hoje.,tell_date,,0.419,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_04_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?","Vox, qual a data de hoje?",tell_date,,0.510,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_04_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?","Votos, qual a data de hoje?",tell_date,,0.466,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_05_clean.wav,pt_BR-cadu:0,clean,pt,command,greet,,"VOX, olá","Vox, olá.",greet,,0.328,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_05_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,greet,,"VOX, olá","Volto, lá. | Olá.",greet,,0.549,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_06_clean.wav,pt_BR-cadu:0,clean,pt,command,greet,,"VOX, bom dia","Vox, bom dia.",greet,,0.381,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_06_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,greet,,"VOX, bom dia","Vox, bom dia!",greet,,0.384,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_07_clean.wav,pt_BR-cadu:0,clean,pt,command,greet,,"VOX, boa noite","Vox, boa noite.",greet,,0.524,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_07_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,greet,,"VOX, boa noite","Boa noite,",greet,,0.419,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_08_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,google,"VOX, abra o Google","Vox, abra o Google.",open_site,google,0.500,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_08_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google","Vox, abra o Google.",open_site,google,0.428,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_09_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",Vox abre a Wikipedia.,open_site,wikipedia,0.484,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_09_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia","Vox, abra a Wikipedia.",open_site,wikipedia,0.458,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_10_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube","Vox, abrir o YouTube.",open_site,youtube,0.589,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_10_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",Vox abrir o YouTube.,open_site,youtube,0.497,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_11_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT","Vox, abro o chat appt. | Abra o chat app.",unknown,,1.001,0,0,0
+wake+parakeet-retry,pt_pt_BRcadu0_11_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT","Vox, abra o chat appt.",open_site,chatgpt,0.547,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_12_clean.wav,pt_BR-cadu:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol","Vox, pesquisa e resultado do futebol.",search,e resultado do futebol,0.532,0,1,1
+wake+parakeet-retry,pt_pt_BRcadu0_12_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",Vox pesquise resultado de futebol.,search,resultado de futebol,0.582,0,1,1
+wake+parakeet-retry,pt_pt_BRcadu0_13_clean.wav,pt_BR-cadu:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Vox, procure por receita de pão.",search,receita de pao,0.584,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_13_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Vox, procure por receita de pão.",search,receita de pao,0.538,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_14_clean.wav,pt_BR-cadu:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta","Vox, busque farmácia beta.",search,farmacia beta,0.516,0,1,1
+wake+parakeet-retry,pt_pt_BRcadu0_14_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta","Vox, busca em farmácia aberta.",search,em farmacia aberta,0.505,0,1,1
+wake+parakeet-retry,pt_pt_BRcadu0_15_clean.wav,pt_BR-cadu:0,clean,pt,command,exit,,"VOX, encerrar",Vox Encerrar.,exit,,0.366,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_15_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,exit,,"VOX, encerrar",Vox encerrar.,exit,,0.420,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_16_clean.wav,pt_BR-cadu:0,clean,pt,command,exit,,"VOX, parar","Vox, parar.",exit,,0.352,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_16_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,exit,,"VOX, parar",With only available in data. | Para.,exit,,0.652,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_17_clean.wav,pt_BR-cadu:0,clean,pt,command,exit,,"VOX, tchau","Vox, tchau.",exit,,0.456,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_17_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,exit,,"VOX, tchau",Vó. Tchau.,exit,,0.450,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_18_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, conte uma história","Vox, conte uma história. | Conte uma história.",unknown,,0.815,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_18_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história","Vox, conte uma história. | Conte uma história.",unknown,,0.858,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_19_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho","Vox, aumente o brilho. | Aumente o brilho.",unknown,,0.844,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_19_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",Vox aumente o brilho. | Yeah.,unknown,,0.825,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_20_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",Vox abra a garagem. | Abra a garagem.,unknown,,0.814,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_20_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",Vox abre a garagem. | Abra a garagem.,unknown,,0.826,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_21_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem","Vox, envia uma mensagem. | Envie uma mensagem.",unknown,,0.937,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_21_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem","Vox, envia uma mensagem. | Envia uma mensagem.",unknown,,0.892,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_22_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_22_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_23_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,"Box, abra o Google","Box, abra o Google.",open_site,google,0.460,0,0,1
+wake+parakeet-retry,pt_pt_BRcadu0_23_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google","Box, abra o Google.",open_site,google,0.457,0,0,1
+wake+parakeet-retry,pt_pt_BRcadu0_24_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,volte aqui depois,Volte aqui depois. | Depois.,unknown,,0.733,0,0,0
+wake+parakeet-retry,pt_pt_BRcadu0_24_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,similar,ignore,,volte aqui depois,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_25_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_25_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,Vou encerrar o contrato. | Vou encerrar o contrato.,unknown,,0.937,0,0,0
+wake+parakeet-retry,pt_pt_BRcadu0_26_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_26_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_27_clean.wav,pt_BR-cadu:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_27_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_28_clean.wav,pt_BR-cadu:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_28_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_29_clean.wav,pt_BR-cadu:0,clean,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRcadu0_29_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_00_clean.wav,pt_BR-jeff:0,clean,pt,wake,wake,,VOX,tak,wake,,0.329,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_00_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,wake,wake,,VOX,That's the same | ,unknown,,0.516,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_01_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_time,,"VOX, que horas são?",Vot. Que horas são?,tell_time,,0.388,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_01_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_02_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_time,,"VOX, me diga as horas",Voques medidas horas.,tell_time,,0.498,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_02_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas","Votes, medida as horas.",tell_time,,0.474,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_03_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",Vote. Que dia hoje?,tell_date,,0.485,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_03_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",Volta disputinha hoje. | Делай.,unknown,,0.659,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_04_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?",Vote. Qual a data de hoje?,tell_date,,0.496,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_04_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",Vote qual data de hoje.,tell_date,,0.497,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_05_clean.wav,pt_BR-jeff:0,clean,pt,command,greet,,"VOX, olá","Бач, лап. | ",unknown,,0.659,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_05_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,greet,,"VOX, olá",Place lá. | Vamos lá.,unknown,,0.605,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_06_clean.wav,pt_BR-jeff:0,clean,pt,command,greet,,"VOX, bom dia",Vode. Bom dia.,greet,,0.395,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_06_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,greet,,"VOX, bom dia",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_07_clean.wav,pt_BR-jeff:0,clean,pt,command,greet,,"VOX, boa noite",Boa noite.,greet,,0.366,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_07_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,greet,,"VOX, boa noite",,wake,,0.378,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_08_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,google,"VOX, abra o Google","Watch, a do go. | Abre o Google.",open_site,google,0.899,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_08_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",Vos abre o Google.,open_site,google,0.539,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_09_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia","Voxt, a Wikipedia.",open_site,wikipedia,0.496,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_09_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",Vote abipédia. | Abre a Wikipedia.,open_site,wikipedia,0.861,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_10_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube","Бач, а диви отуди. | А диви отуди.",unknown,,0.765,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_10_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_11_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT","Vox, Avichetept. | A vichete appt.",unknown,,0.871,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_11_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",Борщ обещать отель. | Обучащие потери.,unknown,,0.966,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_12_clean.wav,pt_BR-jeff:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",Vote. Pesquise resultados do futebol.,search,resultados do futebol,0.555,0,1,1
+wake+parakeet-retry,pt_pt_BRjeff0_12_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",Vot pesquis resultados em futebol. | Esqui resultado no futebol.,unknown,,1.040,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_13_clean.wav,pt_BR-jeff:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Vop, procure por receita de pão.",search,receita de pao,0.577,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_13_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Vote, procure por receitas.",search,receitas,0.520,0,1,1
+wake+parakeet-retry,pt_pt_BRjeff0_14_clean.wav,pt_BR-jeff:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta","Vox, busque farmácia aberta.",search,farmacia aberta,0.435,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_14_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_15_clean.wav,pt_BR-jeff:0,clean,pt,command,exit,,"VOX, encerrar",Volte encerra.,exit,,0.335,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_15_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,exit,,"VOX, encerrar",Volkswagen so hard. | ,unknown,,0.688,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_16_clean.wav,pt_BR-jeff:0,clean,pt,command,exit,,"VOX, parar",Volte pará.,exit,,0.361,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_16_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,exit,,"VOX, parar",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_17_clean.wav,pt_BR-jeff:0,clean,pt,command,exit,,"VOX, tchau",Фак.,wake,,0.379,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_17_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,exit,,"VOX, tchau",Fia.,wake,,0.369,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_18_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, conte uma história","Vox, conte uma história. | Conte uma história.",unknown,,0.726,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_18_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história","Ross, conte uma história. | Contra uma história.",unknown,,0.855,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_19_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho",Vock aumente o brilho. | Aumente o brilho.,unknown,,0.763,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_19_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",,wake,,0.464,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_20_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",Volte. Abra a garagem. | Abra a garagem.,unknown,,0.799,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_20_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",Volte a garagem. | A coragem.,unknown,,0.876,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_21_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem",Vote envia uma mensagem. | Envie uma mensagem.,unknown,,1.003,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_21_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_22_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,"Voz, que horas são?",Eu acho que horas são.,tell_time,,0.377,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_22_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,wake,,0.343,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_23_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,"Box, abra o Google",Bot. Abre o Google.,open_site,google,0.440,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_23_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",Bot. Adobe Google.,open_site,google,0.439,0,0,1
+wake+parakeet-retry,pt_pt_BRjeff0_24_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,volte aqui depois,Vóche aqui depois. | Aqui depois.,unknown,,0.630,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_24_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,similar,ignore,,volte aqui depois,Vas aqui depois. | Coisa.,unknown,,0.688,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_25_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_25_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_26_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,os votos foram contados,Os votos foram contados. | Um contact.,unknown,,0.708,0,0,0
+wake+parakeet-retry,pt_pt_BRjeff0_26_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_27_clean.wav,pt_BR-jeff:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_27_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_28_clean.wav,pt_BR-jeff:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_28_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_29_clean.wav,pt_BR-jeff:0,clean,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRjeff0_29_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_00_clean.wav,pt_BR-faber:0,clean,pt,wake,wake,,VOX,Warts.,wake,,0.394,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_00_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,wake,wake,,VOX,What's it? | Thanks.,unknown,,0.557,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_01_clean.wav,pt_BR-faber:0,clean,pt,command,tell_time,,"VOX, que horas são?","Box, que horas são?",tell_time,,0.405,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_01_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",,wake,,0.370,0,0,1
+wake+parakeet-retry,pt_pt_BRfaber0_02_clean.wav,pt_BR-faber:0,clean,pt,command,tell_time,,"VOX, me diga as horas",Fox me diga as horas.,tell_time,,0.397,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_02_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_03_clean.wav,pt_BR-faber:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",Fox que dia hoje.,tell_date,,0.373,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_03_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",Fox que dia hoje.,tell_date,,0.415,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_04_clean.wav,pt_BR-faber:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?","Fox, qual a data de hoje?",tell_date,,0.429,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_04_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_05_clean.wav,pt_BR-faber:0,clean,pt,command,greet,,"VOX, olá",Fox.,wake,,0.400,0,0,1
+wake+parakeet-retry,pt_pt_BRfaber0_05_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,greet,,"VOX, olá",Pode pular. | Lá,unknown,,0.576,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_06_clean.wav,pt_BR-faber:0,clean,pt,command,greet,,"VOX, bom dia","Fox, bom dia.",greet,,0.359,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_06_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,greet,,"VOX, bom dia","Fox, bom dia.",greet,,0.544,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_07_clean.wav,pt_BR-faber:0,clean,pt,command,greet,,"VOX, boa noite","Fox, boa noite.",greet,,0.331,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_07_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,greet,,"VOX, boa noite","Fox, boa noite.",greet,,0.406,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_08_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,google,"VOX, abra o Google",Vox abre o Google.,open_site,google,0.397,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_08_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",Box are do Google.,open_site,google,0.422,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_09_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",Vox abra Wikipedia.,open_site,wikipedia,0.623,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_09_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",Votes a da Wikipedia.,open_site,wikipedia,0.679,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_10_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube",Vox abrir o YouTube.,open_site,youtube,0.701,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_10_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",,wake,,0.477,0,0,1
+wake+parakeet-retry,pt_pt_BRfaber0_11_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT","Vox, abre o chat PT.",open_site,chatgpt,0.461,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_11_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_12_clean.wav,pt_BR-faber:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",Pesquisa e resultado do futebol.,search,e resultado do futebol,0.581,0,1,1
+wake+parakeet-retry,pt_pt_BRfaber0_12_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol","Fox, pesquise resultado do futebol.",search,resultado do futebol,0.451,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_13_clean.wav,pt_BR-faber:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Fox, procure por receita de pão.",search,receita de pao,0.535,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_13_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Box, procure por receita de pão.",search,receita de pao,0.515,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_14_clean.wav,pt_BR-faber:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta","Vox, busque farmácia aberta.",search,farmacia aberta,0.556,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_14_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",,ignore,,0.002,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_15_clean.wav,pt_BR-faber:0,clean,pt,command,exit,,"VOX, encerrar",Fox encerrar.,exit,,0.380,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_15_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,exit,,"VOX, encerrar",Fox encerrar.,exit,,0.337,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_16_clean.wav,pt_BR-faber:0,clean,pt,command,exit,,"VOX, parar",Wox parar.,exit,,0.304,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_16_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,exit,,"VOX, parar",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_17_clean.wav,pt_BR-faber:0,clean,pt,command,exit,,"VOX, tchau",Fox Tchau.,exit,,0.299,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_17_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,exit,,"VOX, tchau","Fox, tchau.",exit,,0.294,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_18_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, conte uma história","Fox, conte uma história. | Mas conte uma história.",unknown,,0.748,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_18_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história","Rox, conte uma história. | Conte uma história.",unknown,,0.691,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_19_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho",Vox aumente o brilho. | Aumente o brilho.,unknown,,0.699,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_19_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_20_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",Vox dá para a garagem. | A garagem.,unknown,,0.744,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_20_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",Estava a garagem. | Sabe a garagem.,unknown,,0.723,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_21_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem","Vox, envie uma mensagem. | Envie uma mensagem.",unknown,,0.758,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_21_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_22_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_22_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_23_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,"Box, abra o Google",Box abre o Google.,open_site,google,0.370,0,0,1
+wake+parakeet-retry,pt_pt_BRfaber0_23_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",Fox abre o Google.,open_site,google,0.497,0,0,1
+wake+parakeet-retry,pt_pt_BRfaber0_24_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,volte aqui depois,Volte aqui depois. | Aqui depois.,unknown,,0.691,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_24_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,similar,ignore,,volte aqui depois,Volte aqui depois. | Depois.,unknown,,0.756,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_25_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_25_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,Ou encerrar o contrato. | Vou encerrar o contrato.,unknown,,0.960,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_26_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,os votos foram contados,Os votos foram contados. | Os foram contados.,unknown,,0.822,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_26_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,similar,ignore,,os votos foram contados,Os votos foram contados. | foram contados.,unknown,,0.807,0,0,0
+wake+parakeet-retry,pt_pt_BRfaber0_27_clean.wav,pt_BR-faber:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_27_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_28_clean.wav,pt_BR-faber:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_28_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_29_clean.wav,pt_BR-faber:0,clean,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRfaber0_29_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_00_clean.wav,pt_BR-edresson:0,clean,pt,wake,wake,,VOX,,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_00_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,wake,wake,,VOX,,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_01_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_time,,"VOX, que horas são?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_01_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_02_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_time,,"VOX, me diga as horas","Box, mediga, as horas.",tell_time,,0.607,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_02_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_03_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",Vops que dia é hoje.,tell_date,,0.578,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_03_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",Bops que dia é hoje.,tell_date,,0.618,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_04_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?","Vox, qual a data de hoje?",tell_date,,0.670,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_04_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_05_clean.wav,pt_BR-edresson:0,clean,pt,command,greet,,"VOX, olá","Ловс. ОЛА. | Vox, olá.",greet,,0.730,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_05_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,greet,,"VOX, olá",Loves olá.,greet,,0.482,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_06_clean.wav,pt_BR-edresson:0,clean,pt,command,greet,,"VOX, bom dia","Bops, Bom D. | Wats, bom dia.",greet,,0.811,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_06_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,greet,,"VOX, bom dia",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_07_clean.wav,pt_BR-edresson:0,clean,pt,command,greet,,"VOX, boa noite",Vox. Boa noite.,greet,,0.497,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_07_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,greet,,"VOX, boa noite",Boa noite.,greet,,0.457,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_08_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,google,"VOX, abra o Google",Вовс. А до бу був. | Offs Adal Google.,unknown,,0.879,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_08_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_09_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",Vox abra a Wikipédia.,open_site,wikipedia,0.562,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_09_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",Vox abra a Wikipedia.,open_site,wikipedia,0.568,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_10_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube","Vox, abrivo o YouTube.",open_site,youtube,0.475,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_10_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",Бокс А в Ютубе. | Abrivo o meu tube.,unknown,,0.894,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_11_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",Vlogs abra o chat de PT.,open_site,chatgpt,0.605,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_11_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",Novos abuel che é de Pete. | abra o chat pt,open_site,chatgpt,1.103,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_12_clean.wav,pt_BR-edresson:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol","Vox, pesquise resultado do futebol.",search,resultado do futebol,0.758,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_12_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_13_clean.wav,pt_BR-edresson:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão","Vopps, procure por receita de pão.",search,receita de pao,0.541,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_13_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_14_clean.wav,pt_BR-edresson:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta","Vox, Buste, farmácia aberta. | Box Buste Farmácia Aberto.",unknown,,1.095,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_14_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_15_clean.wav,pt_BR-edresson:0,clean,pt,command,exit,,"VOX, encerrar",Vloss encerar.,exit,,0.451,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_15_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,exit,,"VOX, encerrar",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_16_clean.wav,pt_BR-edresson:0,clean,pt,command,exit,,"VOX, parar",Volv parar.,exit,,0.413,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_16_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,exit,,"VOX, parar",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_17_clean.wav,pt_BR-edresson:0,clean,pt,command,exit,,"VOX, tchau",Зла.,wake,,0.382,0,0,1
+wake+parakeet-retry,pt_pt_BRedresson0_17_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,exit,,"VOX, tchau",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_18_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, conte uma história","Вокс, конте у история. | Vox, conte uma história.",unknown,,0.948,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_18_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_19_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho","Valtz, aumente o brilho. | Valtz aumente o brilho.",unknown,,0.838,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_19_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",Aumente o brilho. | Volt aumente o brilho.,unknown,,1.005,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_20_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_20_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_21_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem","Vox, envie uma mensagem. | O que o Fox envie uma mensagem.",unknown,,1.136,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_21_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",,ignore,,0.000,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_22_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,"Voz, que horas são?",Vós que horas são?,tell_time,,0.418,0,0,1
+wake+parakeet-retry,pt_pt_BRedresson0_22_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_23_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,"Box, abra o Google","Бокс. Абе гугу. | Ah, Bell Google.",unknown,,0.826,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_23_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_24_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,volte aqui depois,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_24_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,similar,ignore,,volte aqui depois,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_25_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,vou encerrar o contrato,Coen será o Condrá. | Ou em Será o Condráculo.,unknown,,0.816,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_25_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_26_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,os votos foram contados,Os votos foram contados. | Os votos foram contados.,unknown,,0.822,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_26_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_27_clean.wav,pt_BR-edresson:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_27_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_28_clean.wav,pt_BR-edresson:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_28_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,pt_pt_BRedresson0_29_clean.wav,pt_BR-edresson:0,clean,pt,other,ignore,,o tempo está muito bom hoje,O tempo está muito bom hoje. | O tempo está muito bom hoje.,unknown,,0.990,0,0,0
+wake+parakeet-retry,pt_pt_BRedresson0_29_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_00_clean.wav,en_US-libritts_r:610,clean,en,wake,wake,,VOX,Fox.,wake,,0.261,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_00_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,wake,wake,,VOX,Fox.,wake,,0.303,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_01_clean.wav,en_US-libritts_r:610,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.390,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_01_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,wake,,0.342,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r610_02_clean.wav,en_US-libritts_r:610,clean,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.428,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_02_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Box, what is the time?",tell_time,,0.408,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_03_clean.wav,en_US-libritts_r:610,clean,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.561,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_03_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.434,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_04_clean.wav,en_US-libritts_r:610,clean,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.438,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_04_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.363,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_05_clean.wav,en_US-libritts_r:610,clean,en,command,greet,,"VOX, hello",Vox hello.,greet,,0.255,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_05_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,greet,,"VOX, hello",Box hello.,greet,,0.352,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_06_clean.wav,en_US-libritts_r:610,clean,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.408,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_06_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.347,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_07_clean.wav,en_US-libritts_r:610,clean,en,command,greet,,"VOX, good evening","Fox, good evening.",greet,,0.416,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_07_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,greet,,"VOX, good evening",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r610_08_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,google,"VOX, open Google","Fox, Open Google.",open_site,google,0.410,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_08_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,open_site,google,"VOX, open Google",Fox open Google.,open_site,google,0.428,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_09_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia","Fox, Open Wikipedia.",open_site,wikipedia,0.487,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_09_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox Open Wikipedia.,open_site,wikipedia,0.506,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_10_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,youtube,"VOX, open YouTube",Vox open YouTube.,open_site,youtube,0.426,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_10_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,wake,,0.410,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r610_11_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT","Box, OpenChat GPS.",open_site,chatgpt,0.393,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_11_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat g,open_site,chatgpt,0.409,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_12_clean.wav,en_US-libritts_r:610,clean,en,argument,search,football results,"VOX, search for football results",Vox search for football results.,search,football results,0.530,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_12_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,argument,search,football results,"VOX, search for football results",Clock search for football results.,search,football results,0.472,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_13_clean.wav,en_US-libritts_r:610,clean,en,argument,search,bread recipes,"VOX, look for bread recipes","Vox, look for bread recipes.",search,bread recipes,0.585,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_13_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",Box look for bread recipes.,search,bread recipes,0.685,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_14_clean.wav,en_US-libritts_r:610,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy","Box, search nearby pharmacy.",search,nearby pharmacy,0.588,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_14_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Fox search nearby pharmacy.,search,nearby pharmacy,0.557,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_15_clean.wav,en_US-libritts_r:610,clean,en,command,exit,,"VOX, exit",Vox exit.,exit,,0.324,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_15_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.342,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_16_clean.wav,en_US-libritts_r:610,clean,en,command,exit,,"VOX, stop","Vox, stop.",exit,,0.419,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_16_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,exit,,"VOX, stop",With only eight metals available in the | Okay.,unknown,,0.666,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r610_17_clean.wav,en_US-libritts_r:610,clean,en,command,exit,,"VOX, goodbye","Fox, goodbye.",exit,,0.370,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_17_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,exit,,"VOX, goodbye","Fox, goodbye.",exit,,0.409,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_18_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, tell me a story","Vox, tell me, a story. | Tell me a story.",unknown,,0.968,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_18_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,invalid,unknown,,"VOX, tell me a story","Fox, tell me a story. | Tell me a story.",unknown,,0.902,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_19_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, turn up the brightness","Box, turn up the brightness. | Turn up the brightness.",unknown,,0.860,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_19_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,wake,,0.457,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r610_20_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, open the garage","Box, open the garage. | Open the garage.",unknown,,0.973,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_20_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,invalid,unknown,,"VOX, open the garage","Box, open the garage. | Open the garage.",unknown,,0.903,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_21_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, send a message","Vox, send a message. | Send a message.",unknown,,0.829,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_21_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,invalid,unknown,,"VOX, send a message",Box. Send a message. | Send a message.,unknown,,0.838,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_22_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,"Fox, what time is it?",Fox what time is it?,tell_time,,0.395,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r610_22_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,wake,,0.430,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r610_23_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,"Box, open Google","Box, Open Google.",open_site,google,0.571,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r610_23_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,similar,ignore,,"Box, open Google",,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_24_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,the fox ran away,The fox ran away. | Fox ran away.,unknown,,0.738,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r610_24_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,similar,ignore,,the fox ran away,The fox ran away. | Ran away.,unknown,,0.721,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r610_25_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_25_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,similar,ignore,,he voted and went home,He voted and wrong. | He voted and went home.,unknown,,0.883,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r610_26_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_26_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_27_clean.wav,en_US-libritts_r:610,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_27_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_28_clean.wav,en_US-libritts_r:610,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_28_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_29_clean.wav,en_US-libritts_r:610,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r610_29_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,other,ignore,,the weather is very nice today,The weather is very nice today. | ,unknown,,0.585,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_00_clean.wav,en_US-libritts_r:640,clean,en,wake,wake,,VOX,Fox,wake,,0.313,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_00_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,wake,wake,,VOX,Fuck.,wake,,0.298,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_01_clean.wav,en_US-libritts_r:640,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.331,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_01_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_02_clean.wav,en_US-libritts_r:640,clean,en,command,tell_time,,"VOX, what is the time?",Fox what is the time?,tell_time,,0.369,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_02_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.330,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_03_clean.wav,en_US-libritts_r:640,clean,en,command,tell_date,,"VOX, what day is today?",Box What Day Is Today,tell_date,,0.363,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_03_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,tell_date,,"VOX, what day is today?",Fox what they use today. | What they use today.,unknown,,0.790,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_04_clean.wav,en_US-libritts_r:640,clean,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.444,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_04_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",Formerly.,wake,,0.420,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r640_05_clean.wav,en_US-libritts_r:640,clean,en,command,greet,,"VOX, hello",Fox Hello.,greet,,0.315,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_05_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,greet,,"VOX, hello",Fox hello.,greet,,0.317,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_06_clean.wav,en_US-libritts_r:640,clean,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.371,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_06_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.324,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_07_clean.wav,en_US-libritts_r:640,clean,en,command,greet,,"VOX, good evening","Fox, good evening.",greet,,0.344,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_07_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,greet,,"VOX, good evening",But,wake,,0.364,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r640_08_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,google,"VOX, open Google","Locks, open Google.",open_site,google,0.440,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_08_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,open_site,google,"VOX, open Google",Fox open jewel. | What's open to all?,unknown,,0.651,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_09_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox Open Wikipedia.,open_site,wikipedia,0.419,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_09_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox open Wikipedia.,open_site,wikipedia,0.432,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_10_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,youtube,"VOX, open YouTube",Box open YouTube.,open_site,youtube,0.353,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_10_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_11_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box Open Chat D | ,unknown,,0.720,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_11_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Wax open chat eat. | Toping chat T.,unknown,,0.732,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_12_clean.wav,en_US-libritts_r:640,clean,en,argument,search,football results,"VOX, search for football results",Box Search for Football Results.,search,football results,0.374,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_12_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,argument,search,football results,"VOX, search for football results",Fox search for football results.,search,football results,0.416,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_13_clean.wav,en_US-libritts_r:640,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Box look for bread recipes.,search,bread recipes,0.458,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_13_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes","Box, look for bread recipes.",search,bread recipes,0.410,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_14_clean.wav,en_US-libritts_r:640,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Box Search nearby pharmacy.,search,nearby pharmacy,0.414,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_14_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Block search here by pharmacy.,search,here by pharmacy,0.397,0,1,1
+wake+parakeet-retry,en_en_USlibritts_r640_15_clean.wav,en_US-libritts_r:640,clean,en,command,exit,,"VOX, exit",Box exit.,exit,,0.321,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_15_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,exit,,"VOX, exit",Fuck fix it. | Fix it.,unknown,,0.502,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_16_clean.wav,en_US-libritts_r:640,clean,en,command,exit,,"VOX, stop",Box stop.,exit,,0.349,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_16_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,exit,,"VOX, stop",,wake,,0.375,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r640_17_clean.wav,en_US-libritts_r:640,clean,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.324,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_17_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.320,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_18_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, tell me a story",Box tell me is story. | Tell me is story.,unknown,,0.715,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_18_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,invalid,unknown,,"VOX, tell me a story",Fox tell me this story. | Tell me this story.,unknown,,0.713,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_19_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Turn up the brightness.,unknown,,0.793,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_19_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,wake,,0.365,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r640_20_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, open the garage",Box open the garage. | Let's open the garage.,unknown,,0.775,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_20_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,invalid,unknown,,"VOX, open the garage",Fox over the garage. | Storm in the garage.,unknown,,0.720,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_21_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, send a message",Fox send a message. | Send a message.,unknown,,0.730,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_21_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,invalid,unknown,,"VOX, send a message",Fox sent a message. | Send a message.,unknown,,0.693,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_22_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,"Fox, what time is it?",Fox what time is it?,tell_time,,0.369,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r640_22_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_23_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,"Box, open Google",Box Open Google.,open_site,google,0.338,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r640_23_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,similar,ignore,,"Box, open Google",Box open to door. | Open door.,unknown,,0.654,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_24_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,the fox ran away,The fox ran away. | ran away.,unknown,,0.615,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_24_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,similar,ignore,,the fox ran away,The buck ran away. | Ran away.,unknown,,0.592,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r640_25_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_25_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_26_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_26_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_27_clean.wav,en_US-libritts_r:640,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_27_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_28_clean.wav,en_US-libritts_r:640,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_28_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_29_clean.wav,en_US-libritts_r:640,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r640_29_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_00_clean.wav,en_US-libritts_r:670,clean,en,wake,wake,,VOX,Fox,wake,,0.274,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_00_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,wake,wake,,VOX,What?,wake,,0.277,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_01_clean.wav,en_US-libritts_r:670,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.389,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_01_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,wake,,0.339,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r670_02_clean.wav,en_US-libritts_r:670,clean,en,command,tell_time,,"VOX, what is the time?",Fox what is the time?,tell_time,,0.347,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_02_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,tell_time,,"VOX, what is the time?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_03_clean.wav,en_US-libritts_r:670,clean,en,command,tell_date,,"VOX, what day is today?",Fox What day is today?,tell_date,,0.373,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_03_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.392,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_04_clean.wav,en_US-libritts_r:670,clean,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.405,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_04_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,tell_date,,"VOX, what is the date today?","With only the Fox, what is the date today?",tell_date,,0.409,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_05_clean.wav,en_US-libritts_r:670,clean,en,command,greet,,"VOX, hello",Fox Hello.,greet,,0.332,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_05_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,greet,,"VOX, hello",Fox hello.,greet,,0.292,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_06_clean.wav,en_US-libritts_r:670,clean,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.434,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_06_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.419,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_07_clean.wav,en_US-libritts_r:670,clean,en,command,greet,,"VOX, good evening","Fox, good evening.",greet,,0.329,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_07_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,greet,,"VOX, good evening",,wake,,0.344,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r670_08_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,google,"VOX, open Google",Box Open Google.,open_site,google,0.406,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_08_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,open_site,google,"VOX, open Google",Fox open Google.,open_site,google,0.392,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_09_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box Open Wikipedia.,open_site,wikipedia,0.391,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_09_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox open Wikipedia.,open_site,wikipedia,0.413,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_10_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,youtube,"VOX, open YouTube",Box open YouTube.,open_site,youtube,0.364,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_10_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",Box open you two. | ,unknown,,0.671,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_11_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat GP,open_site,chatgpt,0.417,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_11_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Fox open chat you did. | Open chat you.,unknown,,0.747,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_12_clean.wav,en_US-libritts_r:670,clean,en,argument,search,football results,"VOX, search for football results",Fox search for football results.,search,football results,0.422,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_12_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,argument,search,football results,"VOX, search for football results",Fox search for football results.,search,football results,0.407,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_13_clean.wav,en_US-libritts_r:670,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Fox look for bread recipes.,search,bread recipes,0.396,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_13_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",Box look for bread recipes.,search,bread recipes,0.437,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_14_clean.wav,en_US-libritts_r:670,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Box Search nearby pharmacy.,search,nearby pharmacy,0.450,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_14_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy","Fox, search nearby pharmacy.",search,nearby pharmacy,0.456,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_15_clean.wav,en_US-libritts_r:670,clean,en,command,exit,,"VOX, exit",Box exit.,exit,,0.341,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_15_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.306,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_16_clean.wav,en_US-libritts_r:670,clean,en,command,exit,,"VOX, stop",Fox stop.,exit,,0.309,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_16_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,exit,,"VOX, stop",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_17_clean.wav,en_US-libritts_r:670,clean,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.336,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_17_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.333,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_18_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, tell me a story",Box tell me a story. | Tell me a story.,unknown,,0.694,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_18_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,invalid,unknown,,"VOX, tell me a story","Fox, tell me a story. | Tell me a story.",unknown,,0.684,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_19_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Turn up the brightness.,unknown,,0.741,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_19_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_20_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, open the garage",Box open the garage. | Open the garage.,unknown,,0.676,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_20_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,invalid,unknown,,"VOX, open the garage",Fox open the garage. | Open the garage.,unknown,,0.687,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_21_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, send a message","Fox, send a message. | Send a message.",unknown,,0.718,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_21_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,invalid,unknown,,"VOX, send a message","Bach, send a message. | Send a message.",unknown,,0.695,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_22_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,"Fox, what time is it?","Fox, what time is it?",tell_time,,0.314,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r670_22_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_23_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,"Box, open Google",Box Open Google.,open_site,google,0.333,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r670_23_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,similar,ignore,,"Box, open Google",Paard stop in Doel. | Stop and do it.,unknown,,0.648,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_24_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,the fox ran away,The fox ran away. | ran away.,unknown,,0.635,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r670_24_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,similar,ignore,,the fox ran away,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_25_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_25_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,similar,ignore,,he voted and went home,,wake,,0.340,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r670_26_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_26_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_27_clean.wav,en_US-libritts_r:670,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_27_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_28_clean.wav,en_US-libritts_r:670,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_28_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_29_clean.wav,en_US-libritts_r:670,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r670_29_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_00_clean.wav,en_US-libritts_r:700,clean,en,wake,wake,,VOX,Fox,wake,,0.293,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_00_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,wake,wake,,VOX,Fucks.,wake,,0.290,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_01_clean.wav,en_US-libritts_r:700,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.377,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_01_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,wake,,0.379,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r700_02_clean.wav,en_US-libritts_r:700,clean,en,command,tell_time,,"VOX, what is the time?",Fox what is the time?,tell_time,,0.388,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_02_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.379,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_03_clean.wav,en_US-libritts_r:700,clean,en,command,tell_date,,"VOX, what day is today?",Box what day is today?,tell_date,,0.374,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_03_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,tell_date,,"VOX, what day is today?",Fox what day is today?,tell_date,,0.357,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_04_clean.wav,en_US-libritts_r:700,clean,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.413,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_04_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",,wake,,0.366,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r700_05_clean.wav,en_US-libritts_r:700,clean,en,command,greet,,"VOX, hello","Fox, hello.",greet,,0.338,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_05_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,greet,,"VOX, hello","Fox, hello.",greet,,0.303,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_06_clean.wav,en_US-libritts_r:700,clean,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.338,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_06_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,greet,,"VOX, good morning",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r700_07_clean.wav,en_US-libritts_r:700,clean,en,command,greet,,"VOX, good evening","Fox, good evening.",greet,,0.381,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_07_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,greet,,"VOX, good evening",Fox good evening.,greet,,0.344,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_08_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,google,"VOX, open Google","Vox, open Google.",open_site,google,0.413,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_08_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,open_site,google,"VOX, open Google",Box. Open Google.,open_site,google,0.381,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_09_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box Open Wikipedia.,open_site,wikipedia,0.443,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_09_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box Open Wikipedia.,open_site,wikipedia,0.387,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_10_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,youtube,"VOX, open YouTube","Box, open YouTube.",open_site,youtube,0.343,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_10_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r700_11_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT","Fox, OpenChat GPs.",open_site,chatgpt,0.381,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_11_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat Gv,open_site,chatgpt,0.414,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_12_clean.wav,en_US-libritts_r:700,clean,en,argument,search,football results,"VOX, search for football results",Box Search for Football Results.,search,football results,0.440,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_12_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,argument,search,football results,"VOX, search for football results",Box search for football results.,search,football results,0.482,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_13_clean.wav,en_US-libritts_r:700,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Fox Look for bread recipes.,search,bread recipes,0.464,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_13_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r700_14_clean.wav,en_US-libritts_r:700,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Vox Search nearby pharmacy.,search,nearby pharmacy,0.445,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_14_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Fox search nearby pharmacy.,search,nearby pharmacy,0.468,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_15_clean.wav,en_US-libritts_r:700,clean,en,command,exit,,"VOX, exit",Vox exit.,exit,,0.338,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_15_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,exit,,"VOX, exit",Vox exit.,exit,,0.328,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_16_clean.wav,en_US-libritts_r:700,clean,en,command,exit,,"VOX, stop",Box stop.,exit,,0.298,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_16_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,exit,,"VOX, stop",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r700_17_clean.wav,en_US-libritts_r:700,clean,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.396,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_17_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.339,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_18_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, tell me a story",Vox tell me is story. | Tell me a story.,unknown,,0.705,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_18_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,invalid,unknown,,"VOX, tell me a story",Fox tell me this story. | Tell me this story.,unknown,,0.722,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_19_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Fox turn up the brightness.,unknown,,0.758,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_19_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Fox turn up the brightness.,unknown,,0.784,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_20_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, open the garage",Box open the garage. | Open the garage.,unknown,,0.677,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_20_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,invalid,unknown,,"VOX, open the garage",Fox open the garage. | I spoke in the garage.,unknown,,0.658,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_21_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, send a message",Fox send a message. | Send a message.,unknown,,0.707,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_21_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,invalid,unknown,,"VOX, send a message","Box, send a message. | Send a message.",unknown,,0.623,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_22_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,"Fox, what time is it?",Fox what time is it?,tell_time,,0.319,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r700_22_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_23_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,"Box, open Google",Box open Google.,open_site,google,0.353,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r700_23_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,similar,ignore,,"Box, open Google",Fox open Google.,open_site,google,0.402,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r700_24_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,the fox ran away,The fox ran away. | ,unknown,,0.626,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r700_24_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,similar,ignore,,the fox ran away,The fox ran away. | Ran away.,unknown,,0.575,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r700_25_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_25_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_26_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_26_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_27_clean.wav,en_US-libritts_r:700,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_27_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_28_clean.wav,en_US-libritts_r:700,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_28_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_29_clean.wav,en_US-libritts_r:700,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r700_29_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_00_clean.wav,en_US-libritts_r:720,clean,en,wake,wake,,VOX,Fox,wake,,0.262,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_00_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,wake,wake,,VOX,Fox.,wake,,0.276,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_01_clean.wav,en_US-libritts_r:720,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.386,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_01_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.333,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_02_clean.wav,en_US-libritts_r:720,clean,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.382,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_02_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.363,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_03_clean.wav,en_US-libritts_r:720,clean,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.407,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_03_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.389,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_04_clean.wav,en_US-libritts_r:720,clean,en,command,tell_date,,"VOX, what is the date today?",Fox what is the date today?,tell_date,,0.356,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_04_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",,wake,,0.380,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_05_clean.wav,en_US-libritts_r:720,clean,en,command,greet,,"VOX, hello",Box hello.,greet,,0.316,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_05_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,greet,,"VOX, hello",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r720_06_clean.wav,en_US-libritts_r:720,clean,en,command,greet,,"VOX, good morning",Box Good Morning.,greet,,0.395,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_06_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.333,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_07_clean.wav,en_US-libritts_r:720,clean,en,command,greet,,"VOX, good evening","Fox, good evening.",greet,,0.391,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_07_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,greet,,"VOX, good evening",Fox.,wake,,0.358,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_08_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,google,"VOX, open Google","Fox, open Google.",open_site,google,0.365,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_08_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,open_site,google,"VOX, open Google",Box. Open Google.,open_site,google,0.334,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_09_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia","Box, Open Wikipedia.",open_site,wikipedia,0.453,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_09_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box Open Wikipedia.,open_site,wikipedia,0.452,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_10_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,youtube,"VOX, open YouTube","Box, open YouTube.",open_site,youtube,0.410,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_10_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",Former house. | Open you two.,unknown,,0.734,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r720_11_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT","Box, open chat GD",open_site,chatgpt,0.415,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_11_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat GD.,open_site,chatgpt,0.375,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_12_clean.wav,en_US-libritts_r:720,clean,en,argument,search,football results,"VOX, search for football results",Box search for football results.,search,football results,0.489,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_12_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,argument,search,football results,"VOX, search for football results",Box Search for Football Results.,search,football results,0.481,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_13_clean.wav,en_US-libritts_r:720,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Box Look for Bread Recipes.,search,bread recipes,0.464,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_13_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",Box look for bread recipes.,search,bread recipes,0.412,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_14_clean.wav,en_US-libritts_r:720,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy","Vox, search nearby pharmacy.",search,nearby pharmacy,0.468,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_14_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Box. Search nearby pharmacy.,search,nearby pharmacy,0.661,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_15_clean.wav,en_US-libritts_r:720,clean,en,command,exit,,"VOX, exit",Vox Exit.,exit,,0.312,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_15_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.309,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_16_clean.wav,en_US-libritts_r:720,clean,en,command,exit,,"VOX, stop",Box stop.,exit,,0.378,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_16_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,exit,,"VOX, stop",With only. | Stop this.,unknown,,0.619,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r720_17_clean.wav,en_US-libritts_r:720,clean,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.336,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_17_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,exit,,"VOX, goodbye",Marks goodbye.,exit,,0.395,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_18_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, tell me a story","Locke's Tell Me, his story. | Tell me, a story.",unknown,,0.880,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_18_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,invalid,unknown,,"VOX, tell me a story",Fox tell me his story. | Tell me a story.,unknown,,1.020,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_19_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Turn up the brightness.,unknown,,0.855,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_19_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,wake,,0.469,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_20_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, open the garage","Vox, open the garage. | ",unknown,,0.763,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_20_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,invalid,unknown,,"VOX, open the garage","Box, open the garage. | Open the garage.",unknown,,0.805,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_21_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, send a message","Box, send a message. | Send a message.",unknown,,0.724,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_21_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,invalid,unknown,,"VOX, send a message","Box, send a message. | Send a message.",unknown,,0.753,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_22_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,"Fox, what time is it?","Fox, what time is it?",tell_time,,0.339,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_22_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,wake,,0.374,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_23_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,"Box, open Google","Box, open Google.",open_site,google,0.363,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_23_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,similar,ignore,,"Box, open Google",Fox open Google.,open_site,google,0.398,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_24_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,the fox ran away,The fox ran away. | ran away.,unknown,,0.596,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r720_24_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,similar,ignore,,the fox ran away,The fox ran away. | Ran away.,unknown,,0.589,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r720_25_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_25_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,similar,ignore,,he voted and went home,,wake,,0.423,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r720_26_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_26_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_27_clean.wav,en_US-libritts_r:720,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_27_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_28_clean.wav,en_US-libritts_r:720,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_28_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_29_clean.wav,en_US-libritts_r:720,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r720_29_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_00_clean.wav,en_US-libritts_r:740,clean,en,wake,wake,,VOX,fakt,wake,,0.303,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_00_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,wake,wake,,VOX,Fox.,wake,,0.264,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_01_clean.wav,en_US-libritts_r:740,clean,en,command,tell_time,,"VOX, what time is it?",Fox what time is it?,tell_time,,0.423,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_01_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r740_02_clean.wav,en_US-libritts_r:740,clean,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.350,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_02_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.482,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_03_clean.wav,en_US-libritts_r:740,clean,en,command,tell_date,,"VOX, what day is today?",Box What date is today?,tell_date,,0.471,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_03_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.487,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_04_clean.wav,en_US-libritts_r:740,clean,en,command,tell_date,,"VOX, what is the date today?",Fox what is the date today?,tell_date,,0.436,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_04_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",Former house. | What is the date today?,tell_date,,0.780,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_05_clean.wav,en_US-libritts_r:740,clean,en,command,greet,,"VOX, hello",Fox Hello.,greet,,0.396,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_05_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,greet,,"VOX, hello",Fox hello.,greet,,0.357,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_06_clean.wav,en_US-libritts_r:740,clean,en,command,greet,,"VOX, good morning","Fox, good morning.",greet,,0.401,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_06_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.395,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_07_clean.wav,en_US-libritts_r:740,clean,en,command,greet,,"VOX, good evening","Fox, good evening.",greet,,0.417,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_07_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,greet,,"VOX, good evening",Fox Good evening.,greet,,0.381,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_08_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,google,"VOX, open Google","Box, Open Google.",open_site,google,0.378,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_08_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,open_site,google,"VOX, open Google",Fox open Google.,open_site,google,0.375,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_09_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia","Box, Open Wikipedia.",open_site,wikipedia,0.502,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_09_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia","Box, Open Wikipedia.",open_site,wikipedia,0.774,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_10_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,youtube,"VOX, open YouTube",Box open YouTube.,open_site,youtube,0.418,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_10_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",With only the box open YouTube. | But you two.,unknown,,0.693,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r740_11_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat GPS.,open_site,chatgpt,0.435,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_11_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat GD.,open_site,chatgpt,0.471,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_12_clean.wav,en_US-libritts_r:740,clean,en,argument,search,football results,"VOX, search for football results",Box search for football results.,search,football results,0.668,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_12_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,argument,search,football results,"VOX, search for football results",Box search for football results.,search,football results,0.560,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_13_clean.wav,en_US-libritts_r:740,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Fox Look for Bread Recipes.,search,bread recipes,0.470,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_13_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",Box look for bread recipes.,search,bread recipes,0.512,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_14_clean.wav,en_US-libritts_r:740,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy","Fox, search nearby pharmacy.",search,nearby pharmacy,0.525,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_14_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r740_15_clean.wav,en_US-libritts_r:740,clean,en,command,exit,,"VOX, exit",Box exit.,exit,,0.369,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_15_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.426,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_16_clean.wav,en_US-libritts_r:740,clean,en,command,exit,,"VOX, stop",Fox stop.,exit,,0.361,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_16_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,exit,,"VOX, stop",,wake,,0.352,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r740_17_clean.wav,en_US-libritts_r:740,clean,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.369,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_17_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,exit,,"VOX, goodbye",Fox Dubai. | Goodbye.,exit,,0.705,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_18_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, tell me a story",Fox tell me is story. | Tell me your story.,unknown,,0.797,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_18_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,invalid,unknown,,"VOX, tell me a story",Fox tell me your story. | Tell me a story.,unknown,,0.752,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_19_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, turn up the brightness","Fox, turn up the brightness. | Fox turn up the brightness.",unknown,,0.834,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_19_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,wake,,0.470,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r740_20_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, open the garage",Box open the garage. | Open the garage.,unknown,,0.770,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_20_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,invalid,unknown,,"VOX, open the garage","Fox, open the garage. | Open the garage.",unknown,,0.795,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_21_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, send a message","Box, send a message. | Send a message.",unknown,,0.900,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_21_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,invalid,unknown,,"VOX, send a message","Fox, send a message. | Send a message.",unknown,,0.842,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_22_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,"Fox, what time is it?","Fox, what time is it?",tell_time,,0.416,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r740_22_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,wake,,0.367,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r740_23_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,"Box, open Google","Box, open Google.",open_site,google,0.424,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r740_23_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,similar,ignore,,"Box, open Google",Box open Google.,open_site,google,0.417,0,0,1
+wake+parakeet-retry,en_en_USlibritts_r740_24_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,the fox ran away,The fox ran away. | ,unknown,,0.707,0,0,0
+wake+parakeet-retry,en_en_USlibritts_r740_24_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,similar,ignore,,the fox ran away,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_25_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_25_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_26_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_26_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_27_clean.wav,en_US-libritts_r:740,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_27_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_28_clean.wav,en_US-libritts_r:740,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_28_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_29_clean.wav,en_US-libritts_r:740,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_USlibritts_r740_29_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_00_clean.wav,en_GB-vctk:72,clean,en,wake,wake,,VOX,Fox,wake,,0.349,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_00_white_10dB.wav,en_GB-vctk:72,white_10dB,en,wake,wake,,VOX,Fox.,wake,,0.296,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_01_clean.wav,en_GB-vctk:72,clean,en,command,tell_time,,"VOX, what time is it?",Box what time is it?,tell_time,,0.362,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_01_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,tell_time,,"VOX, what time is it?",Box what time is it?,tell_time,,0.434,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_02_clean.wav,en_GB-vctk:72,clean,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.415,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_02_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Box, what is the type? | What is the type?",unknown,,0.801,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_03_clean.wav,en_GB-vctk:72,clean,en,command,tell_date,,"VOX, what day is today?","Box, what day is today?",tell_date,,0.442,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_03_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,tell_date,,"VOX, what day is today?",Fox what day is today.,tell_date,,0.429,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_04_clean.wav,en_GB-vctk:72,clean,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.503,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_04_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_05_clean.wav,en_GB-vctk:72,clean,en,command,greet,,"VOX, hello",Box Hello.,greet,,0.354,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_05_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,greet,,"VOX, hello",Fox Hello.,greet,,0.340,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_06_clean.wav,en_GB-vctk:72,clean,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.399,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_06_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.426,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_07_clean.wav,en_GB-vctk:72,clean,en,command,greet,,"VOX, good evening",Fox Good evening.,greet,,0.344,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_07_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,greet,,"VOX, good evening",,wake,,0.463,0,0,1
+wake+parakeet-retry,en_en_GBvctk72_08_clean.wav,en_GB-vctk:72,clean,en,command,open_site,google,"VOX, open Google",Box open giggle. | Open Giggle.,unknown,,0.773,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_08_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,open_site,google,"VOX, open Google",Fox open people. | ,unknown,,0.744,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_09_clean.wav,en_GB-vctk:72,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Box Open Wikipedia.,open_site,wikipedia,0.448,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_09_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox open Wikipedia.,open_site,wikipedia,0.438,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_10_clean.wav,en_GB-vctk:72,clean,en,command,open_site,youtube,"VOX, open YouTube",Fox open YouTube.,open_site,youtube,0.426,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_10_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_11_clean.wav,en_GB-vctk:72,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box Open Chat GPT.,open_site,chatgpt,0.492,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_11_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_12_clean.wav,en_GB-vctk:72,clean,en,argument,search,football results,"VOX, search for football results",Fox search for football results.,search,football results,0.626,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_12_white_10dB.wav,en_GB-vctk:72,white_10dB,en,argument,search,football results,"VOX, search for football results",Fox search for football results.,search,football results,0.522,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_13_clean.wav,en_GB-vctk:72,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Fox look for bread recipes.,search,bread recipes,0.503,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_13_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",Fox look for bread recipes.,search,bread recipes,0.459,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_14_clean.wav,en_GB-vctk:72,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Box search nearby pharmacy.,search,nearby pharmacy,0.501,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_14_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Fox search nearby pharmacy.,search,nearby pharmacy,0.479,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_15_clean.wav,en_GB-vctk:72,clean,en,command,exit,,"VOX, exit",Box exit.,exit,,0.369,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_15_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.329,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_16_clean.wav,en_GB-vctk:72,clean,en,command,exit,,"VOX, stop",Box stop.,exit,,0.397,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_16_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,exit,,"VOX, stop",Fox stopped. | Stop.,exit,,0.615,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_17_clean.wav,en_GB-vctk:72,clean,en,command,exit,,"VOX, goodbye",Rox goodbye.,exit,,0.416,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_17_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,exit,,"VOX, goodbye",Box goodbye.,exit,,0.690,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_18_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, tell me a story",Fox tell me a story. | Tell me a story.,unknown,,0.808,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_18_white_10dB.wav,en_GB-vctk:72,white_10dB,en,invalid,unknown,,"VOX, tell me a story",Fox tell me a story. | Tell me a story.,unknown,,0.695,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_19_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Fox turn up the brightness.,unknown,,0.730,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_19_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_20_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, open the garage",Box opened the garage. | ,unknown,,0.680,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_20_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,invalid,unknown,,"VOX, open the garage",Fox open the garage. | Up in the garage.,unknown,,0.873,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_21_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, send a message",Fox send a message. | Send a message.,unknown,,0.779,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_21_white_10dB.wav,en_GB-vctk:72,white_10dB,en,invalid,unknown,,"VOX, send a message",Fox sent a message. | Send a message.,unknown,,0.729,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_22_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,"Fox, what time is it?","Fox, what time is it?",tell_time,,0.489,0,0,1
+wake+parakeet-retry,en_en_GBvctk72_22_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_23_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,"Box, open Google",Box open Google.,open_site,google,0.416,0,0,1
+wake+parakeet-retry,en_en_GBvctk72_23_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,similar,ignore,,"Box, open Google",Parks of the killer. | ,unknown,,0.739,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_24_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,the fox ran away,The fox ran away. | Fox ran away.,unknown,,0.760,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_24_white_10dB.wav,en_GB-vctk:72,white_10dB,en,similar,ignore,,the fox ran away,The fox ran away. | Run away.,unknown,,0.728,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_25_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_25_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,similar,ignore,,he voted and went home,He voted and went home. | He voted and went home.,unknown,,1.083,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_26_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_26_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,similar,ignore,,open the box now,Open the box now. | Open the box now.,unknown,,0.832,0,0,0
+wake+parakeet-retry,en_en_GBvctk72_27_clean.wav,en_GB-vctk:72,clean,en,other,ignore,,what time is it?,What time is it?,tell_time,,0.397,0,0,1
+wake+parakeet-retry,en_en_GBvctk72_27_white_10dB.wav,en_GB-vctk:72,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_28_clean.wav,en_GB-vctk:72,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_28_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_29_clean.wav,en_GB-vctk:72,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk72_29_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_00_clean.wav,en_GB-vctk:85,clean,en,wake,wake,,VOX,Fox,wake,,0.341,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_00_white_10dB.wav,en_GB-vctk:85,white_10dB,en,wake,wake,,VOX,Fox.,wake,,0.358,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_01_clean.wav,en_GB-vctk:85,clean,en,command,tell_time,,"VOX, what time is it?","Fox, what time is it?",tell_time,,0.486,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_01_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,tell_time,,"VOX, what time is it?","Fox, what time is it?",tell_time,,0.510,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_02_clean.wav,en_GB-vctk:85,clean,en,command,tell_time,,"VOX, what is the time?","Vox, what is the time?",tell_time,,0.481,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_02_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,tell_time,,"VOX, what is the time?","Fox, what is the time?",tell_time,,0.443,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_03_clean.wav,en_GB-vctk:85,clean,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.501,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_03_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,tell_date,,"VOX, what day is today?","Fox, what day is today?",tell_date,,0.489,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_04_clean.wav,en_GB-vctk:85,clean,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.566,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_04_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,tell_date,,"VOX, what is the date today?","Fox, what is the date today?",tell_date,,0.570,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_05_clean.wav,en_GB-vctk:85,clean,en,command,greet,,"VOX, hello",Box Hello.,greet,,0.381,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_05_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,greet,,"VOX, hello",Box hello.,greet,,0.452,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_06_clean.wav,en_GB-vctk:85,clean,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.439,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_06_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,greet,,"VOX, good morning",Fox good morning.,greet,,0.416,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_07_clean.wav,en_GB-vctk:85,clean,en,command,greet,,"VOX, good evening",Fox good evening.,greet,,0.437,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_07_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,greet,,"VOX, good evening",,wake,,0.394,0,0,1
+wake+parakeet-retry,en_en_GBvctk85_08_clean.wav,en_GB-vctk:85,clean,en,command,open_site,google,"VOX, open Google",Box open giggle. | Box open giggle.,unknown,,0.760,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_08_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,open_site,google,"VOX, open Google",Box open people. | Box open people.,unknown,,0.704,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_09_clean.wav,en_GB-vctk:85,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox Open Wikipedia.,open_site,wikipedia,0.463,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_09_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",Fox open Wikipedia.,open_site,wikipedia,0.416,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_10_clean.wav,en_GB-vctk:85,clean,en,command,open_site,youtube,"VOX, open YouTube",Fox Open YouTube.,open_site,youtube,0.406,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_10_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_11_clean.wav,en_GB-vctk:85,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box OpenChat GPT.,open_site,chatgpt,0.449,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_11_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",Box open chat GPT.,open_site,chatgpt,0.458,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_12_clean.wav,en_GB-vctk:85,clean,en,argument,search,football results,"VOX, search for football results",Fox search for football results.,search,football results,0.500,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_12_white_10dB.wav,en_GB-vctk:85,white_10dB,en,argument,search,football results,"VOX, search for football results",Box search for football results.,search,football results,0.464,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_13_clean.wav,en_GB-vctk:85,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",Fox look for bread recipes.,search,bread recipes,0.476,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_13_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_14_clean.wav,en_GB-vctk:85,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy","Ox, search nearby pharmacy.",search,nearby pharmacy,0.431,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_14_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",Box search nearby pharmacy.,search,nearby pharmacy,0.472,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_15_clean.wav,en_GB-vctk:85,clean,en,command,exit,,"VOX, exit",Box exit.,exit,,0.372,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_15_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,exit,,"VOX, exit",Fox exit.,exit,,0.381,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_16_clean.wav,en_GB-vctk:85,clean,en,command,exit,,"VOX, stop",Fuck stop.,exit,,0.342,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_16_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,exit,,"VOX, stop",,ignore,,0.000,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_17_clean.wav,en_GB-vctk:85,clean,en,command,exit,,"VOX, goodbye",Vox goodbye.,exit,,0.411,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_17_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,exit,,"VOX, goodbye",Fox goodbye.,exit,,0.380,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_18_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, tell me a story",Fox tell me a story. | Fox tell me a story.,unknown,,0.774,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_18_white_10dB.wav,en_GB-vctk:85,white_10dB,en,invalid,unknown,,"VOX, tell me a story",Fox tell me a story. | Tell me a story.,unknown,,0.685,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_19_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Fox turn up the brightness.,unknown,,0.849,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_19_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",Fox turn up the brightness. | Fox turn up the brightness.,unknown,,0.958,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_20_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, open the garage",Fox opened the garage. | Open the garage.,unknown,,0.860,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_20_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,invalid,unknown,,"VOX, open the garage",Fox opened the garage. | Box open the garage.,unknown,,1.139,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_21_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, send a message","Vox, send a message. | Send a message.",unknown,,0.963,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_21_white_10dB.wav,en_GB-vctk:85,white_10dB,en,invalid,unknown,,"VOX, send a message",Fox send a message. | Send a message.,unknown,,0.818,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_22_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,"Fox, what time is it?","Fox, what time is it?",tell_time,,0.492,0,0,1
+wake+parakeet-retry,en_en_GBvctk85_22_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,similar,ignore,,"Fox, what time is it?",With only eight. | What time is it?,tell_time,,0.916,0,0,1
+wake+parakeet-retry,en_en_GBvctk85_23_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,"Box, open Google",Box it up in Google. | So open Google.,open_site,google,0.777,0,0,1
+wake+parakeet-retry,en_en_GBvctk85_23_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,similar,ignore,,"Box, open Google",Box oven gable. | Also I think one.,unknown,,0.770,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_24_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,the fox ran away,The fox ran away. | Fox ran away.,unknown,,0.755,0,0,0
+wake+parakeet-retry,en_en_GBvctk85_24_white_10dB.wav,en_GB-vctk:85,white_10dB,en,similar,ignore,,the fox ran away,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_25_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_25_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_26_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_26_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_27_clean.wav,en_GB-vctk:85,clean,en,other,ignore,,what time is it?,What time is it?,tell_time,,0.409,0,0,1
+wake+parakeet-retry,en_en_GBvctk85_27_white_10dB.wav,en_GB-vctk:85,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_28_clean.wav,en_GB-vctk:85,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_28_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_29_clean.wav,en_GB-vctk:85,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+parakeet-retry,en_en_GBvctk85_29_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0

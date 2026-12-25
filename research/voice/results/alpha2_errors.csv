@@ -1,0 +1,92 @@
+set,voice,condition,phrase,heard,expected,obtained,wake_word,cause,wrong_action,fault
+tuning,cadu,clean,VOX,Vars.,wake,ignore,missed,wake_word,0,engine
+tuning,jeff,clean,VOX,tags,wake,ignore,missed,wake_word,0,engine
+tuning,jeff,clean,"VOX, bom dia",Bom dia!,greet,ignore,missed,wake_word,0,engine
+tuning,jeff,clean,"VOX, olá",Вачкла?,greet,ignore,missed,wake_word+command,0,engine
+tuning,jeff,clean,"VOX, abra o YouTube","Вот, а до Ютубе.",open_site:youtube,ignore,missed,wake_word+command,0,engine
+tuning,jeff,clean,"VOX, abra o ChatGPT","Voxt, abchat appt.",open_site:chatgpt,ignore,missed,wake_word+command,0,engine
+tuning,jeff,clean,"VOX, pesquise receita de bolo",Vogt- pesquise receita de bolo.,search:receita de bolo,ignore,missed,wake_word,0,engine
+tuning,jeff,clean,"VOX, encerrar",VOX vai serrar.,exit,unknown,exact,command,0,engine
+tuning,jeff,clean,"VOX, até logo",Вакшатело.,exit,ignore,missed,wake_word+command,0,engine
+tuning,jeff,clean,"VOX, conte uma piada","Vote, conte uma peada.",unknown,ignore,tolerated,wake_word,0,engine
+tuning,jeff,clean,"VOX, abra a janela",Vote. Abra a janela.,unknown,ignore,tolerated,wake_word,0,engine
+tuning,joe,clean,VOX,Pucks.,wake,ignore,missed,wake_word,0,engine
+tuning,joe,clean,"VOX, tell me a joke","Fox, tell me a joke.",unknown,ignore,tolerated,wake_word,0,engine
+tuning,joe,clean,"VOX, open the window","Fox, open the window.",unknown,ignore,tolerated,wake_word,0,engine
+tuning,maria,noise_10dB,"VOX, abra o Google","Бокс, абрагов.",open_site:google,ignore,missed,wake_word+command,0,engine
+tuning,maria,noise_10dB,"VOX, abra o YouTube",Вокс Авро ютуб.,open_site:youtube,wake,exact,command,1,both
+tuning,maria,noise_10dB,"VOX, encerrar",Бокс игар.,exit,ignore,missed,wake_word+command,0,engine
+tuning,zira,noise_10dB,VOX,Факс.,wake,ignore,missed,wake_word,0,engine
+tuning,zira,noise_10dB,"VOX, open the window","Box, open the window.",unknown,ignore,tolerated,wake_word,0,engine
+tuning,david,noise_10dB,"VOX, hello",,greet,ignore,missed,wake_word+command,0,engine
+tuning,david,noise_10dB,"VOX, open the window","Box, open the window.",unknown,ignore,tolerated,wake_word,0,engine
+tuning,cadu,noise_10dB,VOX,Vars.,wake,ignore,missed,wake_word,0,engine
+tuning,jeff,noise_10dB,VOX,Thoughts.,wake,ignore,missed,wake_word,0,engine
+tuning,jeff,noise_10dB,"VOX, que horas são?",Que horas são?,tell_time,ignore,missed,wake_word,0,engine
+tuning,jeff,noise_10dB,"VOX, que dia é hoje?",VOX aqui de hoje.,tell_date,unknown,exact,command,0,engine
+tuning,jeff,noise_10dB,"VOX, bom dia","Rod, bom dia.",greet,ignore,missed,wake_word,0,engine
+tuning,jeff,noise_10dB,"VOX, olá",Vamos lá.,greet,ignore,missed,wake_word+command,0,engine
+tuning,jeff,noise_10dB,"VOX, abra o YouTube",Bote há do YouTube.,open_site:youtube,ignore,missed,wake_word+command,0,engine
+tuning,jeff,noise_10dB,"VOX, abra o ChatGPT","VOX, Apex Gpt.",open_site:chatgpt,unknown,exact,command,0,engine
+tuning,jeff,noise_10dB,"VOX, pesquise receita de bolo",Vote. Pesquise receita de gobo.,search:receita de bolo,search:receita de gobo,tolerated,argument,1,engine
+tuning,jeff,noise_10dB,"VOX, procure por previsão do tempo",Vote procure por pervisão do tempo.,search:previsao do tempo,search:pervisao do tempo,tolerated,argument,1,engine
+tuning,jeff,noise_10dB,"VOX, encerrar",Logo de encerrar.,exit,ignore,missed,wake_word,0,engine
+tuning,jeff,noise_10dB,"VOX, até logo",Vou aqui chato.,exit,ignore,missed,wake_word+command,0,engine
+tuning,jeff,noise_10dB,"VOX, conte uma piada",Volte. Conte uma piada.,unknown,ignore,tolerated,wake_word,0,engine
+tuning,jeff,noise_10dB,"VOX, abra a janela","Roche, abre a janela.",unknown,ignore,missed,wake_word,0,engine
+tuning,joe,noise_10dB,VOX,Fox.,wake,ignore,tolerated,wake_word,0,engine
+tuning,joe,noise_10dB,"VOX, good morning",But good morning.,greet,ignore,missed,wake_word,0,engine
+tuning,joe,noise_10dB,"VOX, open YouTube",Box. Open you two.,open_site:youtube,ignore,tolerated,wake_word+command,0,engine
+tuning,joe,noise_10dB,"VOX, tell me a joke",But tell me a joke.,unknown,ignore,missed,wake_word,0,engine
+tuning,joe,noise_10dB,"VOX, open the window",Box opened the window.,unknown,ignore,tolerated,wake_word,0,engine
+held_out,faber,clean,"VOX, sair",Fox Sire.,exit,ignore,tolerated,wake_word+command,0,engine
+held_out,faber,clean,VOX,Fox.,wake,ignore,tolerated,wake_word,0,engine
+held_out,edresson,clean,"VOX, que horas são agora?","W Alks, que horas são agora?",tell_time,ignore,missed,wake_word,0,engine
+held_out,edresson,clean,"VOX, boa noite",Вавтс. Бать.,greet,ignore,missed,wake_word+command,0,engine
+held_out,edresson,clean,"VOX, oi",Вокс Ой.,greet,wake,exact,command,1,both
+held_out,edresson,clean,"VOX, sair",VOX C,exit,unknown,exact,command,0,engine
+held_out,edresson,clean,"VOX, tchau",Взлом с чего?,exit,ignore,missed,wake_word+command,0,engine
+held_out,edresson,clean,VOX,Дуальці.,wake,ignore,missed,wake_word,0,engine
+held_out,edresson,clean,"VOX, qual é a capital da França",Vauxquill é a capital da França.,unknown,ignore,missed,wake_word,0,engine
+held_out,edresson,clean,"VOX, aumente o volume","Fox, aumente o volume.",unknown,ignore,tolerated,wake_word,0,engine
+held_out,ljspeech,clean,"VOX, hi",Box high.,greet,ignore,tolerated,wake_word+command,0,engine
+held_out,ljspeech,clean,"VOX, open YouTube",VOX open you two.,open_site:youtube,unknown,exact,command,0,engine
+held_out,ljspeech,clean,"VOX, quit",Locks quit.,exit,ignore,missed,wake_word,0,engine
+held_out,ljspeech,clean,VOX,Fox,wake,ignore,tolerated,wake_word,0,engine
+held_out,ljspeech,clean,"VOX, turn the volume up",Box turn the volume up.,unknown,ignore,tolerated,wake_word,0,engine
+held_out,norman,clean,"VOX, hi",,greet,ignore,missed,wake_word+command,0,engine
+held_out,norman,clean,"VOX, open the Google",Fox open the dooble.,open_site:google,ignore,tolerated,wake_word+command,0,engine
+held_out,norman,clean,"VOX, look for cheap flights",Docks. Lope for cheap flights.,search:cheap flights,ignore,missed,wake_word+command,0,engine
+held_out,norman,clean,"VOX, quit",,exit,ignore,missed,wake_word+command,0,engine
+held_out,norman,clean,"VOX, stop",VAS Star,exit,ignore,missed,wake_word+command,0,engine
+held_out,norman,clean,VOX,,wake,ignore,missed,wake_word,0,engine
+held_out,norman,clean,"VOX, what is the capital of France",Box. What is the capital of France?,unknown,ignore,tolerated,wake_word,0,engine
+held_out,norman,clean,"VOX, turn the volume up",The knocks turned the volume up.,unknown,ignore,missed,wake_word,0,engine
+held_out,faber,noise_10dB,"VOX, oi",Факс пуй.,greet,ignore,missed,wake_word+command,0,engine
+held_out,faber,noise_10dB,"VOX, sair",Rock side.,exit,ignore,missed,wake_word+command,0,engine
+held_out,faber,noise_10dB,VOX,Fox.,wake,ignore,tolerated,wake_word,0,engine
+held_out,faber,noise_10dB,"VOX, qual é a capital da França",Qual é a capital da França?,unknown,ignore,missed,wake_word,0,engine
+held_out,faber,noise_10dB,"VOX, aumente o volume",Aumente o volume.,unknown,ignore,missed,wake_word,0,engine
+held_out,edresson,noise_10dB,"VOX, que horas são agora?","Walks, que horas são agora?",tell_time,ignore,missed,wake_word,0,engine
+held_out,edresson,noise_10dB,"VOX, boa noite",Boa noite.,greet,ignore,missed,wake_word,0,engine
+held_out,edresson,noise_10dB,"VOX, oi",Вакс Ой.,greet,ignore,missed,wake_word+command,0,engine
+held_out,edresson,noise_10dB,"VOX, busque por passagens aéreas",Vops busque por passagens aéreas.,search:passagens aereas,ignore,missed,wake_word,0,engine
+held_out,edresson,noise_10dB,"VOX, sair",Зац Саи.,exit,ignore,missed,wake_word+command,0,engine
+held_out,edresson,noise_10dB,"VOX, tchau",Зонс чел.,exit,ignore,missed,wake_word+command,0,engine
+held_out,edresson,noise_10dB,VOX,What?,wake,ignore,missed,wake_word,0,engine
+held_out,edresson,noise_10dB,"VOX, qual é a capital da França",Voxpo é a capital da França.,unknown,ignore,missed,wake_word,0,engine
+held_out,ljspeech,noise_10dB,"VOX, hi",Box high.,greet,ignore,tolerated,wake_word+command,0,engine
+held_out,ljspeech,noise_10dB,"VOX, open YouTube",box open you two.,open_site:youtube,ignore,tolerated,wake_word+command,0,engine
+held_out,ljspeech,noise_10dB,"VOX, quit",,exit,ignore,missed,wake_word+command,0,engine
+held_out,ljspeech,noise_10dB,VOX,Факс.,wake,ignore,missed,wake_word,0,engine
+held_out,ljspeech,noise_10dB,"VOX, what is the capital of France","Box, what is the capital of France?",unknown,ignore,tolerated,wake_word,0,engine
+held_out,ljspeech,noise_10dB,"VOX, turn the volume up",Box turned the volume up.,unknown,ignore,tolerated,wake_word,0,engine
+held_out,norman,noise_10dB,"VOX, hi",And the I guess high.,greet,ignore,missed,wake_word+command,0,engine
+held_out,norman,noise_10dB,"VOX, open the Google",Fox opened the doodle.,open_site:google,ignore,tolerated,wake_word+command,0,engine
+held_out,norman,noise_10dB,"VOX, open YouTube",The ox open you too.,open_site:youtube,ignore,missed,wake_word+command,0,engine
+held_out,norman,noise_10dB,"VOX, look for cheap flights",dogs look for cheap flights,search:cheap flights,ignore,missed,wake_word,0,engine
+held_out,norman,noise_10dB,"VOX, quit",Yeah yeah yes. Wait,exit,ignore,missed,wake_word+command,0,engine
+held_out,norman,noise_10dB,"VOX, stop",VAST and,exit,ignore,missed,wake_word+command,0,engine
+held_out,norman,noise_10dB,VOX,,wake,ignore,missed,wake_word,0,engine
+held_out,norman,noise_10dB,"VOX, what is the capital of France",Box. What is the capital of France?,unknown,ignore,tolerated,wake_word,0,engine
+held_out,norman,noise_10dB,"VOX, turn the volume up",Dinox turned the volume up.,unknown,ignore,missed,wake_word,0,engine

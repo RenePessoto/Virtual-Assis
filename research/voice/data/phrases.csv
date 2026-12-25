@@ -1,0 +1,133 @@
+set,lang,kind,action,target,text
+tune,pt,wake,wake,,VOX
+tune,pt,command,tell_time,,"VOX, que horas são?"
+tune,pt,command,tell_time,,"VOX, me diga as horas"
+tune,pt,command,tell_date,,"VOX, que dia é hoje?"
+tune,pt,command,tell_date,,"VOX, qual a data de hoje?"
+tune,pt,command,greet,,"VOX, olá"
+tune,pt,command,greet,,"VOX, bom dia"
+tune,pt,command,greet,,"VOX, boa noite"
+tune,pt,command,open_site,google,"VOX, abra o Google"
+tune,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia"
+tune,pt,command,open_site,youtube,"VOX, abrir o YouTube"
+tune,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT"
+tune,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol"
+tune,pt,argument,search,receita de pao,"VOX, procure por receita de pão"
+tune,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta"
+tune,pt,command,exit,,"VOX, encerrar"
+tune,pt,command,exit,,"VOX, parar"
+tune,pt,command,exit,,"VOX, tchau"
+tune,pt,invalid,unknown,,"VOX, conte uma história"
+tune,pt,invalid,unknown,,"VOX, aumente o brilho"
+tune,pt,invalid,unknown,,"VOX, abra a garagem"
+tune,pt,invalid,unknown,,"VOX, envie uma mensagem"
+tune,pt,similar,ignore,,"Voz, que horas são?"
+tune,pt,similar,ignore,,"Box, abra o Google"
+tune,pt,similar,ignore,,volte aqui depois
+tune,pt,similar,ignore,,vou encerrar o contrato
+tune,pt,similar,ignore,,os votos foram contados
+tune,pt,other,ignore,,que horas são?
+tune,pt,other,ignore,,abra o YouTube
+tune,pt,other,ignore,,o tempo está muito bom hoje
+tune,en,wake,wake,,VOX
+tune,en,command,tell_time,,"VOX, what time is it?"
+tune,en,command,tell_time,,"VOX, what is the time?"
+tune,en,command,tell_date,,"VOX, what day is today?"
+tune,en,command,tell_date,,"VOX, what is the date today?"
+tune,en,command,greet,,"VOX, hello"
+tune,en,command,greet,,"VOX, good morning"
+tune,en,command,greet,,"VOX, good evening"
+tune,en,command,open_site,google,"VOX, open Google"
+tune,en,command,open_site,wikipedia,"VOX, open Wikipedia"
+tune,en,command,open_site,youtube,"VOX, open YouTube"
+tune,en,command,open_site,chatgpt,"VOX, open ChatGPT"
+tune,en,argument,search,football results,"VOX, search for football results"
+tune,en,argument,search,bread recipes,"VOX, look for bread recipes"
+tune,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy"
+tune,en,command,exit,,"VOX, exit"
+tune,en,command,exit,,"VOX, stop"
+tune,en,command,exit,,"VOX, goodbye"
+tune,en,invalid,unknown,,"VOX, tell me a story"
+tune,en,invalid,unknown,,"VOX, turn up the brightness"
+tune,en,invalid,unknown,,"VOX, open the garage"
+tune,en,invalid,unknown,,"VOX, send a message"
+tune,en,similar,ignore,,"Fox, what time is it?"
+tune,en,similar,ignore,,"Box, open Google"
+tune,en,similar,ignore,,the fox ran away
+tune,en,similar,ignore,,he voted and went home
+tune,en,similar,ignore,,open the box now
+tune,en,other,ignore,,what time is it?
+tune,en,other,ignore,,open YouTube
+tune,en,other,ignore,,the weather is very nice today
+validation,pt,wake,wake,,VOX
+validation,pt,command,tell_time,,"VOX, que horas são agora?"
+validation,pt,command,tell_time,,"VOX, que horas são?"
+validation,pt,command,tell_time,,"VOX, qual é a hora?"
+validation,pt,command,tell_date,,"VOX, que dia é hoje?"
+validation,pt,command,tell_date,,"VOX, qual é a data de hoje?"
+validation,pt,command,greet,,"VOX, oi"
+validation,pt,command,greet,,"VOX, olá"
+validation,pt,command,greet,,"VOX, bom dia"
+validation,pt,command,greet,,"VOX, boa tarde"
+validation,pt,command,open_site,google,"VOX, abra o Google"
+validation,pt,command,open_site,wikipedia,"VOX, abrir a Wikipédia"
+validation,pt,command,open_site,youtube,"VOX, abra o YouTube"
+validation,pt,command,open_site,chatgpt,"VOX, abre o ChatGPT"
+validation,pt,argument,search,cinema em cartaz,"VOX, pesquise cinema em cartaz"
+validation,pt,argument,search,remedio para gripe,"VOX, procure por remédio para gripe"
+validation,pt,argument,search,horario de onibus,"VOX, busque horário de ônibus"
+validation,pt,argument,search,como plantar tomate,"VOX, pesquise por como plantar tomate"
+validation,pt,command,exit,,"VOX, encerrar"
+validation,pt,command,exit,,"VOX, sair"
+validation,pt,command,exit,,"VOX, até logo"
+validation,pt,command,exit,,"VOX, tchau"
+validation,pt,invalid,unknown,,"VOX, toque uma música"
+validation,pt,invalid,unknown,,"VOX, ligue a luz"
+validation,pt,invalid,unknown,,"VOX, qual é o seu nome?"
+validation,pt,invalid,unknown,,"VOX, abra a porta"
+validation,pt,invalid,unknown,,"VOX, apague meus arquivos"
+validation,pt,similar,ignore,,"Fox, que horas são?"
+validation,pt,similar,ignore,,"Voz, abra o Google"
+validation,pt,similar,ignore,,volte para casa cedo
+validation,pt,similar,ignore,,vou sair agora
+validation,pt,similar,ignore,,o boxe começou
+validation,pt,similar,ignore,,vocês podem encerrar
+validation,pt,other,ignore,,que horas são agora?
+validation,pt,other,ignore,,abra o Google
+validation,pt,other,ignore,,vou encerrar a conta do banco
+validation,en,wake,wake,,VOX
+validation,en,command,tell_time,,"VOX, what time is it now?"
+validation,en,command,tell_time,,"VOX, what time is it?"
+validation,en,command,tell_time,,"VOX, what is the time?"
+validation,en,command,tell_date,,"VOX, what day is it today?"
+validation,en,command,tell_date,,"VOX, what is the date today?"
+validation,en,command,greet,,"VOX, hi"
+validation,en,command,greet,,"VOX, hello"
+validation,en,command,greet,,"VOX, good morning"
+validation,en,command,greet,,"VOX, good afternoon"
+validation,en,command,open_site,google,"VOX, open Google"
+validation,en,command,open_site,wikipedia,"VOX, open Wikipedia"
+validation,en,command,open_site,youtube,"VOX, open YouTube"
+validation,en,command,open_site,chatgpt,"VOX, open ChatGPT"
+validation,en,argument,search,movies this weekend,"VOX, search for movies this weekend"
+validation,en,argument,search,flu medicine,"VOX, look for flu medicine"
+validation,en,argument,search,bus schedule,"VOX, search bus schedule"
+validation,en,argument,search,how to grow tomatoes,"VOX, search for how to grow tomatoes"
+validation,en,command,exit,,"VOX, exit"
+validation,en,command,exit,,"VOX, quit"
+validation,en,command,exit,,"VOX, stop"
+validation,en,command,exit,,"VOX, goodbye"
+validation,en,invalid,unknown,,"VOX, play some music"
+validation,en,invalid,unknown,,"VOX, turn on the light"
+validation,en,invalid,unknown,,"VOX, what is your name?"
+validation,en,invalid,unknown,,"VOX, open the door"
+validation,en,invalid,unknown,,"VOX, delete my files"
+validation,en,similar,ignore,,"Box, what time is it?"
+validation,en,similar,ignore,,"Fox, open Google"
+validation,en,similar,ignore,,the socks are in the box
+validation,en,similar,ignore,,vote for me tomorrow
+validation,en,similar,ignore,,he walks and talks
+validation,en,similar,ignore,,the ox is slow
+validation,en,other,ignore,,what time is it now?
+validation,en,other,ignore,,open Google
+validation,en,other,ignore,,I will close the bank account

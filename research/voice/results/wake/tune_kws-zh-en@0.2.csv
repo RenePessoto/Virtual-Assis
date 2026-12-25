@@ -1,0 +1,13 @@
+detector,set,group,part,activated,total,rate,low95,high95,hours,per_hour,per_hour_limit95
+kws-zh-en@0.2,tune,vox,all,121,528,0.2292,0.1953,0.2669,,,
+kws-zh-en@0.2,tune,vox,pt,42,176,0.2386,0.1817,0.3068,,,
+kws-zh-en@0.2,tune,vox,en,79,352,0.2244,0.1840,0.2709,,,
+kws-zh-en@0.2,tune,vox,babble_10dB,8,84,0.0952,0.0491,0.1768,,,
+kws-zh-en@0.2,tune,vox,clean,112,264,0.4242,0.3661,0.4845,,,
+kws-zh-en@0.2,tune,vox,echo_15dB,0,84,0.0000,0.0000,0.0437,,,
+kws-zh-en@0.2,tune,vox,white_10dB,1,96,0.0104,0.0018,0.0567,,,
+kws-zh-en@0.2,tune,similar,all,8,120,0.0667,0.0342,0.1261,,,
+kws-zh-en@0.2,tune,other,all,0,72,0.0000,0.0000,0.0507,,,
+kws-zh-en@0.2,tune,real_speech,fleurs_pt_br_dev,0,0,0.0000,0.0000,1.0000,1.29,0.00,2.32
+kws-zh-en@0.2,tune,real_speech,fleurs_en_us_dev,0,0,0.0000,0.0000,1.0000,1.05,0.00,2.86
+kws-zh-en@0.2,tune,real_speech,all,0,0,0.0000,0.0000,1.0000,2.34,0.00,1.28

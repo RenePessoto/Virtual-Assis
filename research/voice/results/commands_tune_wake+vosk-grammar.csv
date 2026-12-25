@@ -1,0 +1,721 @@
+pipeline,file,voice,condition,lang,kind,action,target,text,heard,obtained,argument,seconds,right,right_action,wrong_action
+wake+vosk-grammar,pt_pt_BRcadu0_00_clean.wav,pt_BR-cadu:0,clean,pt,wake,wake,,VOX,pt:  | en: ,wake,,0.080,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_00_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,wake,wake,,VOX,pt:  | en: ,unknown,,0.058,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_01_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_time,,"VOX, que horas são?",pt: que horas são | en: [unk],tell_time,,0.106,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_01_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",pt: que horas são | en: [unk],tell_time,,0.139,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_02_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_time,,"VOX, me diga as horas",pt: me diga as horas | en: [unk],tell_time,,0.096,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_02_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",pt: [unk] me diga as horas | en: [unk],tell_time,,0.131,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_03_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",pt: que dia é hoje | en: [unk],tell_date,,0.143,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_03_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",pt: é hoje | en: [unk],unknown,,0.125,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_04_clean.wav,pt_BR-cadu:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?",pt: qual a data de hoje | en: [unk],tell_date,,0.138,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_04_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",pt: data de hoje | en: [unk],unknown,,0.122,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_05_clean.wav,pt_BR-cadu:0,clean,pt,command,greet,,"VOX, olá",pt: olá | en: hello,greet,,0.083,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_05_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,greet,,"VOX, olá",pt:  | en: ,wake,,0.073,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_06_clean.wav,pt_BR-cadu:0,clean,pt,command,greet,,"VOX, bom dia",pt: bom dia | en: [unk],greet,,0.129,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_06_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,greet,,"VOX, bom dia",pt: bom dia | en: [unk],greet,,0.112,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_07_clean.wav,pt_BR-cadu:0,clean,pt,command,greet,,"VOX, boa noite",pt: boa noite | en: [unk] [unk],greet,,0.102,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_07_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,greet,,"VOX, boa noite",pt: [unk] boa noite | en: [unk],greet,,0.088,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_08_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,google,"VOX, abra o Google",pt: abra o google | en: [unk] google,open_site,google,0.092,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_08_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",pt: abre o | en: morning,unknown,,0.101,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_09_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abra a [unk] pedia | en: [unk],open_site,wikipedia,0.145,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_09_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abra a | en: [unk] today,unknown,,0.240,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_10_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: abrir o youtube | en: [unk] [unk] today,open_site,youtube,0.163,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_10_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: abrir o youtube | en: open youtube,open_site,youtube,0.137,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_11_clean.wav,pt_BR-cadu:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt: abra o chat [unk] | en: [unk] [unk],open_site,chatgpt,0.143,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_11_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt: abra o chat [unk] | en: [unk],open_site,chatgpt,0.133,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_12_clean.wav,pt_BR-cadu:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: pesquise por [unk] | en: [unk],unknown,,0.447,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_12_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: tarde | en: [unk] is it today for [unk],unknown,,0.241,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_13_clean.wav,pt_BR-cadu:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt: procure por [unk] | en: [unk] [unk],unknown,,0.228,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_13_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt: procure por [unk] | en: what for [unk],unknown,,0.256,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_14_clean.wav,pt_BR-cadu:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",pt: busque [unk] | en: [unk],unknown,,0.139,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_14_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",pt: busque [unk] | en: [unk],unknown,,0.378,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_15_clean.wav,pt_BR-cadu:0,clean,pt,command,exit,,"VOX, encerrar",pt: encerrar | en: [unk],exit,,0.093,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_15_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,command,exit,,"VOX, encerrar",pt: encerrar | en: [unk],exit,,0.098,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_16_clean.wav,pt_BR-cadu:0,clean,pt,command,exit,,"VOX, parar",pt: parar | en: [unk],exit,,0.077,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_16_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,command,exit,,"VOX, parar",pt:  | en: [unk],unknown,,0.061,0,0,0
+wake+vosk-grammar,pt_pt_BRcadu0_17_clean.wav,pt_BR-cadu:0,clean,pt,command,exit,,"VOX, tchau",pt: tchau | en: [unk],exit,,0.089,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_17_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,command,exit,,"VOX, tchau",pt: tchau | en: ,exit,,0.081,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_18_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: [unk],unknown,,0.166,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_18_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: what time is [unk],tell_time,,0.142,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_19_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho",pt: abrir o | en: [unk],unknown,,0.129,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_19_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",pt:  | en: [unk],unknown,,0.108,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_20_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",pt: abra [unk] | en: [unk],unknown,,0.153,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_20_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",pt: parar | en: [unk],exit,,0.119,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_21_clean.wav,pt_BR-cadu:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem",pt: [unk] | en: [unk],unknown,,0.212,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_21_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",pt:  | en: [unk],unknown,,0.201,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_22_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_22_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_23_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,"Box, abra o Google",pt: abra o google | en: [unk] google,open_site,google,0.112,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_23_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",pt: abra o google | en: google,open_site,google,0.112,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_24_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,volte aqui depois,pt:  | en: [unk],wake,,0.089,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_24_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,similar,ignore,,volte aqui depois,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_25_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_25_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,pt: encerrar | en: [unk],exit,,0.144,0,0,1
+wake+vosk-grammar,pt_pt_BRcadu0_26_clean.wav,pt_BR-cadu:0,clean,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_26_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_27_clean.wav,pt_BR-cadu:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_27_white_10dB.wav,pt_BR-cadu:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_28_clean.wav,pt_BR-cadu:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_28_babble_10dB.wav,pt_BR-cadu:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_29_clean.wav,pt_BR-cadu:0,clean,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRcadu0_29_echo_15dB.wav,pt_BR-cadu:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_00_clean.wav,pt_BR-jeff:0,clean,pt,wake,wake,,VOX,pt:  | en: ,wake,,0.053,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_00_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,wake,wake,,VOX,pt:  | en: ,unknown,,0.055,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_01_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_time,,"VOX, que horas são?",pt: [unk] que horas são | en: [unk],tell_time,,0.084,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_01_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_02_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_time,,"VOX, me diga as horas",pt: [unk] me diga as horas | en: [unk],tell_time,,0.098,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_02_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",pt: as horas | en: [unk],unknown,,0.090,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_03_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",pt: de hoje | en: [unk],unknown,,0.077,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_03_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",pt: oi | en: [unk],greet,,0.119,0,0,1
+wake+vosk-grammar,pt_pt_BRjeff0_04_clean.wav,pt_BR-jeff:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?",pt: qual a data de hoje | en: for [unk],tell_date,,0.145,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_04_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",pt: a data de hoje | en: [unk],unknown,,0.169,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_05_clean.wav,pt_BR-jeff:0,clean,pt,command,greet,,"VOX, olá",pt:  | en: [unk],unknown,,0.102,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_05_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,greet,,"VOX, olá",pt:  | en: [unk],unknown,,0.100,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_06_clean.wav,pt_BR-jeff:0,clean,pt,command,greet,,"VOX, bom dia",pt: bom dia | en: [unk],greet,,0.103,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_06_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,greet,,"VOX, bom dia",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_07_clean.wav,pt_BR-jeff:0,clean,pt,command,greet,,"VOX, boa noite",pt: boa noite | en: [unk],greet,,0.136,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_07_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,greet,,"VOX, boa noite",pt: hoje | en: for [unk],unknown,,0.197,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_08_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,google,"VOX, abra o Google",pt: abra o google | en: open google,open_site,google,0.130,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_08_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",pt: abra o google | en: google,open_site,google,0.145,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_09_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abrir que pedia | en: [unk],open_site,wikipedia,0.183,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_09_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abra tarde | en: open today,unknown,,0.384,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_10_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: o youtube | en: [unk],unknown,,0.116,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_10_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_11_clean.wav,pt_BR-jeff:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt: chat [unk] | en: [unk],unknown,,0.240,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_11_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt:  | en: [unk],unknown,,0.338,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_12_clean.wav,pt_BR-jeff:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: pesquise [unk] | en: [unk],unknown,,0.406,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_12_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: bom | en: is today for [unk],unknown,,0.196,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_13_clean.wav,pt_BR-jeff:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt: bom | en: for [unk],unknown,,0.330,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_13_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt:  | en: [unk],unknown,,0.191,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_14_clean.wav,pt_BR-jeff:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",pt: hoje | en: [unk],unknown,,0.177,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_14_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_15_clean.wav,pt_BR-jeff:0,clean,pt,command,exit,,"VOX, encerrar",pt:  | en: [unk],unknown,,0.091,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_15_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,command,exit,,"VOX, encerrar",pt:  | en: [unk],unknown,,0.090,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_16_clean.wav,pt_BR-jeff:0,clean,pt,command,exit,,"VOX, parar",pt: parar | en: [unk],exit,,0.095,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_16_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,command,exit,,"VOX, parar",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_17_clean.wav,pt_BR-jeff:0,clean,pt,command,exit,,"VOX, tchau",pt: tchau | en: [unk],exit,,0.082,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_17_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,command,exit,,"VOX, tchau",pt:  | en: [unk],unknown,,0.094,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_18_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: [unk],unknown,,0.124,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_18_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: [unk],unknown,,0.130,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_19_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho",pt: abrir | en: [unk],unknown,,0.114,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_19_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",pt:  | en: for [unk],unknown,,0.197,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_20_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",pt: abra | en: [unk],unknown,,0.184,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_20_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",pt:  | en: ,unknown,,0.198,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_21_clean.wav,pt_BR-jeff:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem",pt:  | en: [unk],unknown,,0.161,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_21_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_22_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,"Voz, que horas são?",pt:  | en: [unk],wake,,0.092,0,0,1
+wake+vosk-grammar,pt_pt_BRjeff0_22_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",pt: [unk] são | en: [unk],unknown,,0.089,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_23_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,"Box, abra o Google",pt: abra o google | en: [unk] google,open_site,google,0.125,0,0,1
+wake+vosk-grammar,pt_pt_BRjeff0_23_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",pt: abra o google | en: open google,open_site,google,0.128,0,0,1
+wake+vosk-grammar,pt_pt_BRjeff0_24_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,volte aqui depois,pt: hoje | en: [unk],unknown,,0.106,0,0,0
+wake+vosk-grammar,pt_pt_BRjeff0_24_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,similar,ignore,,volte aqui depois,pt:  | en: ,wake,,0.079,0,0,1
+wake+vosk-grammar,pt_pt_BRjeff0_25_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_25_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_26_clean.wav,pt_BR-jeff:0,clean,pt,similar,ignore,,os votos foram contados,pt:  | en: [unk],wake,,0.088,0,0,1
+wake+vosk-grammar,pt_pt_BRjeff0_26_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_27_clean.wav,pt_BR-jeff:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_27_white_10dB.wav,pt_BR-jeff:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_28_clean.wav,pt_BR-jeff:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_28_babble_10dB.wav,pt_BR-jeff:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_29_clean.wav,pt_BR-jeff:0,clean,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRjeff0_29_echo_15dB.wav,pt_BR-jeff:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_00_clean.wav,pt_BR-faber:0,clean,pt,wake,wake,,VOX,pt:  | en: ,wake,,0.063,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_00_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,wake,wake,,VOX,pt:  | en: ,unknown,,0.059,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_01_clean.wav,pt_BR-faber:0,clean,pt,command,tell_time,,"VOX, que horas são?",pt: [unk] que horas são | en: [unk],tell_time,,0.099,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_01_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",pt: que horas são | en: [unk],tell_time,,0.159,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_02_clean.wav,pt_BR-faber:0,clean,pt,command,tell_time,,"VOX, me diga as horas",pt: [unk] as horas | en: [unk],unknown,,0.100,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_02_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_03_clean.wav,pt_BR-faber:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",pt: [unk] pedia hoje | en: [unk],unknown,,0.096,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_03_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",pt: [unk] pedia hoje | en: [unk],unknown,,0.105,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_04_clean.wav,pt_BR-faber:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?",pt: [unk] qual a data de hoje | en: [unk],tell_date,,0.132,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_04_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_05_clean.wav,pt_BR-faber:0,clean,pt,command,greet,,"VOX, olá",pt: olá | en: [unk],greet,,0.077,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_05_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,greet,,"VOX, olá",pt:  | en: [unk],unknown,,0.074,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_06_clean.wav,pt_BR-faber:0,clean,pt,command,greet,,"VOX, bom dia",pt: [unk] bom dia | en: [unk],greet,,0.096,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_06_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,greet,,"VOX, bom dia",pt: bom dia | en: [unk],greet,,0.095,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_07_clean.wav,pt_BR-faber:0,clean,pt,command,greet,,"VOX, boa noite",pt: [unk] boa noite | en: [unk],greet,,0.094,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_07_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,greet,,"VOX, boa noite",pt: [unk] boa noite | en: [unk],greet,,0.112,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_08_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,google,"VOX, abra o Google",pt: [unk] abra o google | en: [unk] google,open_site,google,0.121,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_08_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",pt: abra o google | en: google,open_site,google,0.115,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_09_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abra o que pedia | en: [unk],open_site,wikipedia,0.162,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_09_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: que pedia | en: [unk],unknown,,0.134,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_10_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: [unk] abrir o youtube | en: [unk],open_site,youtube,0.108,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_10_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: abrir o youtube | en: [unk],open_site,youtube,0.130,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_11_clean.wav,pt_BR-faber:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt: abre o chat [unk] | en: [unk],open_site,chatgpt,0.160,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_11_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_12_clean.wav,pt_BR-faber:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: [unk] pesquise de [unk] | en: [unk],search,de,0.172,0,1,1
+wake+vosk-grammar,pt_pt_BRfaber0_12_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: [unk] pesquise [unk] | en: [unk],unknown,,0.193,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_13_clean.wav,pt_BR-faber:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt: [unk] procure por de [unk] | en: [unk],search,de,0.224,0,1,1
+wake+vosk-grammar,pt_pt_BRfaber0_13_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt: procure por [unk] | en: [unk],unknown,,0.201,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_14_clean.wav,pt_BR-faber:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",pt: busque [unk] | en: [unk],unknown,,0.143,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_14_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_15_clean.wav,pt_BR-faber:0,clean,pt,command,exit,,"VOX, encerrar",pt: encerrar | en: [unk],exit,,0.092,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_15_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,command,exit,,"VOX, encerrar",pt: encerrar | en: hi,exit,,0.092,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_16_clean.wav,pt_BR-faber:0,clean,pt,command,exit,,"VOX, parar",pt:  | en: [unk],wake,,0.073,0,0,1
+wake+vosk-grammar,pt_pt_BRfaber0_16_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,command,exit,,"VOX, parar",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_17_clean.wav,pt_BR-faber:0,clean,pt,command,exit,,"VOX, tchau",pt: tchau | en: [unk],exit,,0.078,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_17_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,command,exit,,"VOX, tchau",pt: tchau | en: [unk],exit,,0.085,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_18_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: [unk],unknown,,0.112,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_18_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: [unk],unknown,,0.118,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_19_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho",pt: abrir o | en: [unk],unknown,,0.111,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_19_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_20_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",pt:  | en: [unk],unknown,,0.084,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_20_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",pt: [unk] abra | en: [unk],unknown,,0.104,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_21_clean.wav,pt_BR-faber:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem",pt:  | en: [unk],unknown,,0.125,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_21_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_22_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_22_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_23_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,"Box, abra o Google",pt: [unk] abra o google | en: google,open_site,google,0.098,0,0,1
+wake+vosk-grammar,pt_pt_BRfaber0_23_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",pt: abra o google | en: google,open_site,google,0.127,0,0,1
+wake+vosk-grammar,pt_pt_BRfaber0_24_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,volte aqui depois,pt:  | en: [unk],unknown,,0.091,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_24_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,similar,ignore,,volte aqui depois,pt:  | en: [unk],unknown,,0.082,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_25_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_25_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,pt: encerrar | en: [unk],exit,,0.165,0,0,1
+wake+vosk-grammar,pt_pt_BRfaber0_26_clean.wav,pt_BR-faber:0,clean,pt,similar,ignore,,os votos foram contados,pt:  | en: [unk],unknown,,0.121,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_26_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,similar,ignore,,os votos foram contados,pt:  | en: [unk],unknown,,0.101,0,0,0
+wake+vosk-grammar,pt_pt_BRfaber0_27_clean.wav,pt_BR-faber:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_27_white_10dB.wav,pt_BR-faber:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_28_clean.wav,pt_BR-faber:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_28_babble_10dB.wav,pt_BR-faber:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_29_clean.wav,pt_BR-faber:0,clean,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRfaber0_29_echo_15dB.wav,pt_BR-faber:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_00_clean.wav,pt_BR-edresson:0,clean,pt,wake,wake,,VOX,,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_00_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,wake,wake,,VOX,,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_01_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_time,,"VOX, que horas são?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_01_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,tell_time,,"VOX, que horas são?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_02_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_time,,"VOX, me diga as horas",pt: me diga as horas | en: [unk],tell_time,,0.181,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_02_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,tell_time,,"VOX, me diga as horas",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_03_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_date,,"VOX, que dia é hoje?",pt: que dia é hoje | en: [unk] good g [unk],tell_date,,0.175,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_03_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,tell_date,,"VOX, que dia é hoje?",pt: dia é hoje | en: [unk],unknown,,0.160,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_04_clean.wav,pt_BR-edresson:0,clean,pt,command,tell_date,,"VOX, qual a data de hoje?",pt: qual a data de hoje | en: [unk] [unk],tell_date,,0.175,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_04_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,tell_date,,"VOX, qual a data de hoje?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_05_clean.wav,pt_BR-edresson:0,clean,pt,command,greet,,"VOX, olá",pt: olá | en: [unk] [unk],greet,,0.119,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_05_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,greet,,"VOX, olá",pt:  | en: hello,greet,,0.118,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_06_clean.wav,pt_BR-edresson:0,clean,pt,command,greet,,"VOX, bom dia",pt: bom dia | en: [unk] [unk] g,greet,,0.140,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_06_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,greet,,"VOX, bom dia",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_07_clean.wav,pt_BR-edresson:0,clean,pt,command,greet,,"VOX, boa noite",pt: boa noite | en: [unk] [unk],greet,,0.143,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_07_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,greet,,"VOX, boa noite",pt: boa noite | en: look for [unk],greet,,0.216,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_08_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,google,"VOX, abra o Google",pt: abra o google | en: [unk] [unk] google,open_site,google,0.153,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_08_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,open_site,google,"VOX, abra o Google",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_09_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abra a [unk] pedia | en: [unk],open_site,wikipedia,0.193,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_09_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,open_site,wikipedia,"VOX, abra a Wikipédia",pt: abra noite | en: the today,unknown,,0.299,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_10_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: abrir o youtube | en: [unk],open_site,youtube,0.142,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_10_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,open_site,youtube,"VOX, abrir o YouTube",pt: o youtube | en: the youtube,unknown,,0.162,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_11_clean.wav,pt_BR-edresson:0,clean,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt: abra o chat [unk] | en: [unk] [unk] g p t,open_site,chatgpt,0.225,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_11_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,open_site,chatgpt,"VOX, abra o ChatGPT",pt: abra o chat [unk] | en: [unk] [unk],open_site,chatgpt,0.255,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_12_clean.wav,pt_BR-edresson:0,clean,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",pt: pesquise o tarde de [unk] | en: [unk] day is [unk],search,o tarde de,0.658,0,1,1
+wake+vosk-grammar,pt_pt_BRedresson0_12_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,argument,search,resultado do futebol,"VOX, pesquise resultado do futebol",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_13_clean.wav,pt_BR-edresson:0,clean,pt,argument,search,receita de pao,"VOX, procure por receita de pão",pt: procure por [unk] | en: [unk],unknown,,0.229,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_13_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,argument,search,receita de pao,"VOX, procure por receita de pão",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_14_clean.wav,pt_BR-edresson:0,clean,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",pt: busque [unk] | en: [unk],unknown,,0.272,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_14_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,argument,search,farmacia aberta,"VOX, busque farmácia aberta",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_15_clean.wav,pt_BR-edresson:0,clean,pt,command,exit,,"VOX, encerrar",pt: encerrar | en: [unk] [unk],exit,,0.133,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_15_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,command,exit,,"VOX, encerrar",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_16_clean.wav,pt_BR-edresson:0,clean,pt,command,exit,,"VOX, parar",pt: parar | en: [unk],exit,,0.112,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_16_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,command,exit,,"VOX, parar",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_17_clean.wav,pt_BR-edresson:0,clean,pt,command,exit,,"VOX, tchau",pt: tchau | en: [unk],exit,,0.122,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_17_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,command,exit,,"VOX, tchau",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_18_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, conte uma história",pt:  | en: [unk] [unk],unknown,,0.269,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_18_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,invalid,unknown,,"VOX, conte uma história",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_19_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, aumente o brilho",pt: a [unk] abrir | en: [unk] [unk],unknown,,0.164,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_19_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,invalid,unknown,,"VOX, aumente o brilho",pt: agora [unk] abrir | en: what [unk],unknown,,0.257,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_20_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, abra a garagem",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_20_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,invalid,unknown,,"VOX, abra a garagem",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_21_clean.wav,pt_BR-edresson:0,clean,pt,invalid,unknown,,"VOX, envie uma mensagem",pt: sair | en: [unk] [unk],exit,,0.270,0,0,1
+wake+vosk-grammar,pt_pt_BRedresson0_21_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,invalid,unknown,,"VOX, envie uma mensagem",,ignore,,0.000,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_22_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,"Voz, que horas são?",pt: que horas são | en: [unk],tell_time,,0.109,0,0,1
+wake+vosk-grammar,pt_pt_BRedresson0_22_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,similar,ignore,,"Voz, que horas são?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_23_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,"Box, abra o Google",pt: abra o google | en: [unk] google,open_site,google,0.148,0,0,1
+wake+vosk-grammar,pt_pt_BRedresson0_23_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,similar,ignore,,"Box, abra o Google",,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_24_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,volte aqui depois,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_24_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,similar,ignore,,volte aqui depois,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_25_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,vou encerrar o contrato,pt: [unk] encerrar | en: [unk],exit,,0.112,0,0,1
+wake+vosk-grammar,pt_pt_BRedresson0_25_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,similar,ignore,,vou encerrar o contrato,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_26_clean.wav,pt_BR-edresson:0,clean,pt,similar,ignore,,os votos foram contados,pt:  | en: [unk],unknown,,0.183,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_26_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,similar,ignore,,os votos foram contados,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_27_clean.wav,pt_BR-edresson:0,clean,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_27_white_10dB.wav,pt_BR-edresson:0,white_10dB,pt,other,ignore,,que horas são?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_28_clean.wav,pt_BR-edresson:0,clean,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_28_babble_10dB.wav,pt_BR-edresson:0,babble_10dB,pt,other,ignore,,abra o YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,pt_pt_BRedresson0_29_clean.wav,pt_BR-edresson:0,clean,pt,other,ignore,,o tempo está muito bom hoje,pt: bom hoje | en: [unk],unknown,,0.154,0,0,0
+wake+vosk-grammar,pt_pt_BRedresson0_29_echo_15dB.wav,pt_BR-edresson:0,echo_15dB,pt,other,ignore,,o tempo está muito bom hoje,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_00_clean.wav,en_US-libritts_r:610,clean,en,wake,wake,,VOX,pt:  | en: [unk],wake,,0.063,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_00_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.058,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_01_clean.wav,en_US-libritts_r:610,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: what time is it,tell_time,,0.101,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_01_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,tell_time,,"VOX, what time is it?",pt: oi | en: [unk] what time is it,tell_time,,0.193,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_02_clean.wav,en_US-libritts_r:610,clean,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.119,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_02_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt: encerrar | en: what is the time,tell_time,,0.123,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_03_clean.wav,en_US-libritts_r:610,clean,en,command,tell_date,,"VOX, what day is today?",pt: o | en: what day is today,tell_date,,0.203,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_03_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.218,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_04_clean.wav,en_US-libritts_r:610,clean,en,command,tell_date,,"VOX, what is the date today?",pt: [unk] | en: what is the date today,tell_date,,0.249,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_04_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] the date today,unknown,,0.115,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_05_clean.wav,en_US-libritts_r:610,clean,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.094,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_05_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,greet,,"VOX, hello",pt:  | en: [unk] hello,greet,,0.083,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_06_clean.wav,en_US-libritts_r:610,clean,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.105,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_06_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.114,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_07_clean.wav,en_US-libritts_r:610,clean,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.122,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_07_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,greet,,"VOX, good evening",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_08_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,google,"VOX, open Google",pt: o google | en: open google,open_site,google,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_08_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: open google,open_site,google,0.111,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_09_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: [unk] pedia | en: [unk] open wikipedia,open_site,wikipedia,0.193,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_09_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: dia | en: open wikipedia,open_site,wikipedia,0.142,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_10_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.105,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_10_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: [unk] open youtube,open_site,youtube,0.116,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_11_clean.wav,en_US-libritts_r:610,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: chat [unk] | en: open chat g p is,unknown,,0.127,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_11_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat g good,unknown,,0.117,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_12_clean.wav,en_US-libritts_r:610,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.176,0,1,1
+wake+vosk-grammar,en_en_USlibritts_r610_12_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.261,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_13_clean.wav,en_US-libritts_r:610,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: [unk] look for [unk],unknown,,0.162,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_13_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: [unk] look for [unk],unknown,,0.456,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_14_clean.wav,en_US-libritts_r:610,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: [unk] search [unk],unknown,,0.278,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_14_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt: horas | en: search [unk],unknown,,0.166,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_15_clean.wav,en_US-libritts_r:610,clean,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.086,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_15_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.080,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_16_clean.wav,en_US-libritts_r:610,clean,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.101,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_16_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,command,exit,,"VOX, stop",pt:  | en: evening,unknown,,0.093,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_17_clean.wav,en_US-libritts_r:610,clean,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.099,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_17_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.087,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_18_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, tell me a story",pt: oi | en: [unk] [unk],greet,,0.181,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r610_18_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.197,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_19_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.192,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_19_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.177,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_20_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open the [unk],unknown,,0.199,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_20_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open [unk],unknown,,0.259,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_21_clean.wav,en_US-libritts_r:610,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk] [unk],unknown,,0.176,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_21_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.165,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_22_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.121,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r610_22_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] time is it,unknown,,0.101,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_23_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,"Box, open Google",pt: o google | en: open google,open_site,google,0.107,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r610_23_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,similar,ignore,,"Box, open Google",,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_24_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.100,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_24_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.080,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_25_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_25_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,similar,ignore,,he voted and went home,pt:  | en: [unk] [unk],unknown,,0.185,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r610_26_clean.wav,en_US-libritts_r:610,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_26_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_27_clean.wav,en_US-libritts_r:610,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_27_white_10dB.wav,en_US-libritts_r:610,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_28_clean.wav,en_US-libritts_r:610,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_28_babble_10dB.wav,en_US-libritts_r:610,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_29_clean.wav,en_US-libritts_r:610,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r610_29_echo_15dB.wav,en_US-libritts_r:610,echo_15dB,en,other,ignore,,the weather is very nice today,pt:  | en: ,wake,,0.046,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r640_00_clean.wav,en_US-libritts_r:640,clean,en,wake,wake,,VOX,pt:  | en: ,wake,,0.061,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_00_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.066,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_01_clean.wav,en_US-libritts_r:640,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: what time is it,tell_time,,0.090,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_01_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_02_clean.wav,en_US-libritts_r:640,clean,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.097,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_02_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt:  | en: [unk] is the time,unknown,,0.094,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_03_clean.wav,en_US-libritts_r:640,clean,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.107,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_03_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_04_clean.wav,en_US-libritts_r:640,clean,en,command,tell_date,,"VOX, what is the date today?",pt: [unk] horas | en: what is the date today,tell_date,,0.115,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_04_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] is the date today,tell_date,,0.111,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_05_clean.wav,en_US-libritts_r:640,clean,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.084,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_05_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,greet,,"VOX, hello",pt:  | en: ,wake,,0.072,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r640_06_clean.wav,en_US-libritts_r:640,clean,en,command,greet,,"VOX, good morning",pt:  | en: [unk] good morning,greet,,0.085,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_06_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: the morning,unknown,,0.075,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_07_clean.wav,en_US-libritts_r:640,clean,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.089,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_07_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: what is good evening,unknown,,0.158,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_08_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,google,"VOX, open Google",pt: o google | en: open google,open_site,google,0.110,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_08_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: [unk],unknown,,0.100,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_09_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: pedia | en: open wikipedia,open_site,wikipedia,0.121,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_09_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt:  | en: open wikipedia,open_site,wikipedia,0.171,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_10_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: [unk] open youtube,open_site,youtube,0.091,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_10_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_11_clean.wav,en_US-libritts_r:640,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat g is,open_site,chatgpt,0.118,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_11_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat youtube,unknown,,0.114,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_12_clean.wav,en_US-libritts_r:640,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.224,0,1,1
+wake+vosk-grammar,en_en_USlibritts_r640_12_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: [unk],unknown,,0.224,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_13_clean.wav,en_US-libritts_r:640,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: look for [unk],unknown,,0.206,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_13_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: [unk],unknown,,0.140,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_14_clean.wav,en_US-libritts_r:640,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.231,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_14_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.230,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_15_clean.wav,en_US-libritts_r:640,clean,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.086,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_15_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: ,unknown,,0.076,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_16_clean.wav,en_US-libritts_r:640,clean,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.077,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_16_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.095,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_17_clean.wav,en_US-libritts_r:640,clean,en,command,exit,,"VOX, goodbye",pt:  | en: [unk] goodbye,exit,,0.108,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_17_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.086,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_18_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.119,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_18_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_19_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.133,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_19_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.201,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_20_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, open the garage",pt: [unk] | en: open the [unk],unknown,,0.123,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_20_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: [unk],unknown,,0.116,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_21_clean.wav,en_US-libritts_r:640,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.125,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_21_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.108,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_22_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: what time is it,tell_time,,0.094,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r640_22_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_23_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,"Box, open Google",pt: google | en: open google,open_site,google,0.117,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r640_23_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,similar,ignore,,"Box, open Google",pt:  | en: open google,open_site,google,0.102,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r640_24_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],wake,,0.081,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r640_24_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.091,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r640_25_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_25_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_26_clean.wav,en_US-libritts_r:640,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_26_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_27_clean.wav,en_US-libritts_r:640,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_27_white_10dB.wav,en_US-libritts_r:640,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_28_clean.wav,en_US-libritts_r:640,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_28_babble_10dB.wav,en_US-libritts_r:640,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_29_clean.wav,en_US-libritts_r:640,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r640_29_echo_15dB.wav,en_US-libritts_r:640,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_00_clean.wav,en_US-libritts_r:670,clean,en,wake,wake,,VOX,pt:  | en: ,wake,,0.054,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_00_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.060,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_01_clean.wav,en_US-libritts_r:670,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] time is it,unknown,,0.088,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_01_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,tell_time,,"VOX, what time is it?",pt:  | en: what time is it,tell_time,,0.162,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_02_clean.wav,en_US-libritts_r:670,clean,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.111,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_02_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,tell_time,,"VOX, what is the time?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_03_clean.wav,en_US-libritts_r:670,clean,en,command,tell_date,,"VOX, what day is today?",pt:  | en: [unk] what day is today,tell_date,,0.118,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_03_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what date today,unknown,,0.104,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_04_clean.wav,en_US-libritts_r:670,clean,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] what is the date today,tell_date,,0.112,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_04_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] evening,unknown,,0.093,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_05_clean.wav,en_US-libritts_r:670,clean,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.088,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_05_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.093,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_06_clean.wav,en_US-libritts_r:670,clean,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.090,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_06_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: the morning,unknown,,0.098,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_07_clean.wav,en_US-libritts_r:670,clean,en,command,greet,,"VOX, good evening",pt:  | en: [unk] good evening,greet,,0.087,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_07_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: [unk],unknown,,0.083,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_08_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,google,"VOX, open Google",pt: google | en: open google,open_site,google,0.104,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_08_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: open google,open_site,google,0.093,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_09_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: [unk] | en: open wikipedia,open_site,wikipedia,0.110,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_09_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt:  | en: [unk] open wikipedia,open_site,wikipedia,0.105,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_10_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: [unk],unknown,,0.091,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_10_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: [unk],unknown,,0.094,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_11_clean.wav,en_US-libritts_r:670,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat g p is,unknown,,0.107,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_11_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: chat | en: [unk] chat today,unknown,,0.113,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_12_clean.wav,en_US-libritts_r:670,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.225,0,1,1
+wake+vosk-grammar,en_en_USlibritts_r670_12_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.183,0,1,1
+wake+vosk-grammar,en_en_USlibritts_r670_13_clean.wav,en_US-libritts_r:670,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: look for [unk],unknown,,0.227,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_13_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: [unk] look for [unk],unknown,,0.312,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_14_clean.wav,en_US-libritts_r:670,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt: [unk] | en: search [unk],unknown,,0.238,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_14_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: [unk],unknown,,0.172,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_15_clean.wav,en_US-libritts_r:670,clean,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.077,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_15_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: [unk],wake,,0.080,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r670_16_clean.wav,en_US-libritts_r:670,clean,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.076,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_16_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,command,exit,,"VOX, stop",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_17_clean.wav,en_US-libritts_r:670,clean,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.077,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_17_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.072,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_18_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.109,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_18_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.091,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_19_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.100,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_19_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_20_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: [unk],unknown,,0.104,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_20_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: [unk],unknown,,0.107,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_21_clean.wav,en_US-libritts_r:670,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.105,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_21_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.097,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_22_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] time is it,unknown,,0.089,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_22_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_23_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,"Box, open Google",pt: google | en: open google,open_site,google,0.103,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r670_23_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,similar,ignore,,"Box, open Google",pt:  | en: open google,open_site,google,0.104,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r670_24_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.090,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_24_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,similar,ignore,,the fox ran away,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_25_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_25_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,similar,ignore,,he voted and went home,pt: que agora | en: [unk],unknown,,0.172,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r670_26_clean.wav,en_US-libritts_r:670,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_26_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_27_clean.wav,en_US-libritts_r:670,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_27_white_10dB.wav,en_US-libritts_r:670,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_28_clean.wav,en_US-libritts_r:670,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_28_babble_10dB.wav,en_US-libritts_r:670,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_29_clean.wav,en_US-libritts_r:670,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r670_29_echo_15dB.wav,en_US-libritts_r:670,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_00_clean.wav,en_US-libritts_r:700,clean,en,wake,wake,,VOX,pt:  | en: [unk],wake,,0.057,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_00_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.074,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_01_clean.wav,en_US-libritts_r:700,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.101,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_01_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] time is it [unk],unknown,,0.101,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_02_clean.wav,en_US-libritts_r:700,clean,en,command,tell_time,,"VOX, what is the time?",pt:  | en: [unk] what is the time,tell_time,,0.111,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_02_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt:  | en: [unk] what is the time,tell_time,,0.118,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_03_clean.wav,en_US-libritts_r:700,clean,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.121,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_03_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.105,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_04_clean.wav,en_US-libritts_r:700,clean,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] what is the date today,tell_date,,0.221,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_04_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] what is the date today,tell_date,,0.256,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_05_clean.wav,en_US-libritts_r:700,clean,en,command,greet,,"VOX, hello",pt: logo | en: hello,greet,,0.100,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_05_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,greet,,"VOX, hello",pt: logo | en: hello,greet,,0.094,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_06_clean.wav,en_US-libritts_r:700,clean,en,command,greet,,"VOX, good morning",pt:  | en: [unk] good morning,greet,,0.097,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_06_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,greet,,"VOX, good morning",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_07_clean.wav,en_US-libritts_r:700,clean,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.118,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_07_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: [unk] good evening,greet,,0.175,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_08_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,google,"VOX, open Google",pt: google | en: [unk] open google,open_site,google,0.206,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_08_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: open google,open_site,google,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_09_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: pedia | en: open wikipedia,open_site,wikipedia,0.184,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_09_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt:  | en: open wikipedia,open_site,wikipedia,0.154,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_10_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.100,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_10_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_11_clean.wav,en_US-libritts_r:700,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat g p is,unknown,,0.234,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_11_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: o chat [unk] | en: open chat g p,open_site,chatgpt,0.130,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_12_clean.wav,en_US-libritts_r:700,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.226,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_12_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.210,0,1,1
+wake+vosk-grammar,en_en_USlibritts_r700_13_clean.wav,en_US-libritts_r:700,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt: [unk] | en: look for [unk],unknown,,0.379,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_13_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_14_clean.wav,en_US-libritts_r:700,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.187,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_14_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.215,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_15_clean.wav,en_US-libritts_r:700,clean,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.093,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_15_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.094,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_16_clean.wav,en_US-libritts_r:700,clean,en,command,exit,,"VOX, stop",pt:  | en: [unk] stop,exit,,0.084,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_16_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,command,exit,,"VOX, stop",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_17_clean.wav,en_US-libritts_r:700,clean,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.101,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_17_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.081,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_18_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.115,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_18_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.122,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_19_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.179,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_19_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",pt: [unk] | en: [unk],unknown,,0.314,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_20_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open the [unk],unknown,,0.110,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_20_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: [unk],unknown,,0.092,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_21_clean.wav,en_US-libritts_r:700,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.106,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_21_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.102,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_22_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.092,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r700_22_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_23_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,"Box, open Google",pt: google | en: open google,open_site,google,0.119,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r700_23_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,similar,ignore,,"Box, open Google",pt:  | en: open google,open_site,google,0.103,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r700_24_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.094,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_24_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.094,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r700_25_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_25_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_26_clean.wav,en_US-libritts_r:700,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_26_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_27_clean.wav,en_US-libritts_r:700,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_27_white_10dB.wav,en_US-libritts_r:700,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_28_clean.wav,en_US-libritts_r:700,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_28_babble_10dB.wav,en_US-libritts_r:700,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_29_clean.wav,en_US-libritts_r:700,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r700_29_echo_15dB.wav,en_US-libritts_r:700,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_00_clean.wav,en_US-libritts_r:720,clean,en,wake,wake,,VOX,pt:  | en: ,wake,,0.055,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_00_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.055,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_01_clean.wav,en_US-libritts_r:720,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.104,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_01_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.148,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_02_clean.wav,en_US-libritts_r:720,clean,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.114,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_02_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_03_clean.wav,en_US-libritts_r:720,clean,en,command,tell_date,,"VOX, what day is today?",pt: até | en: what day is today,tell_date,,0.212,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_03_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.163,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_04_clean.wav,en_US-libritts_r:720,clean,en,command,tell_date,,"VOX, what is the date today?",pt: [unk] | en: [unk] what is the date today,tell_date,,0.138,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_04_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: [unk] is the date today,tell_date,,0.117,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_05_clean.wav,en_US-libritts_r:720,clean,en,command,greet,,"VOX, hello",pt:  | en: [unk] hello,greet,,0.075,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_05_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,greet,,"VOX, hello",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_06_clean.wav,en_US-libritts_r:720,clean,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.090,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_06_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.097,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_07_clean.wav,en_US-libritts_r:720,clean,en,command,greet,,"VOX, good evening",pt: [unk] | en: good evening,greet,,0.114,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_07_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.106,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_08_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,google,"VOX, open Google",pt: google | en: open google,open_site,google,0.129,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_08_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,open_site,google,"VOX, open Google",pt: logo | en: open google,open_site,google,0.112,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_09_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: pedia | en: open wikipedia,open_site,wikipedia,0.250,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_09_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt:  | en: open wikipedia,open_site,wikipedia,0.206,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_10_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.132,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_10_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.138,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_11_clean.wav,en_US-libritts_r:720,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: [unk] | en: open chat g p,open_site,chatgpt,0.142,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_11_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: [unk] | en: open chat g p,open_site,chatgpt,0.119,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_12_clean.wav,en_US-libritts_r:720,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.341,0,1,1
+wake+vosk-grammar,en_en_USlibritts_r720_12_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.223,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_13_clean.wav,en_US-libritts_r:720,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt: [unk] | en: look for [unk],unknown,,0.270,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_13_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",pt: [unk] | en: [unk] look for [unk],unknown,,0.428,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_14_clean.wav,en_US-libritts_r:720,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: [unk] search [unk],unknown,,0.302,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_14_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.184,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_15_clean.wav,en_US-libritts_r:720,clean,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.098,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_15_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: [unk] exit,exit,,0.138,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_16_clean.wav,en_US-libritts_r:720,clean,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.112,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_16_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,command,exit,,"VOX, stop",pt:  | en: [unk],unknown,,0.084,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_17_clean.wav,en_US-libritts_r:720,clean,en,command,exit,,"VOX, goodbye",pt: [unk] | en: goodbye,exit,,0.058,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_17_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.068,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_18_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk] is [unk],unknown,,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_18_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk] is for [unk],unknown,,0.172,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_19_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.143,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_19_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.091,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_20_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open the [unk],unknown,,0.152,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_20_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open goodbye,unknown,,0.167,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_21_clean.wav,en_US-libritts_r:720,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.130,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_21_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.134,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_22_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: what time is it,tell_time,,0.081,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r720_22_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] time is it,unknown,,0.072,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_23_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,"Box, open Google",pt: google | en: open google,open_site,google,0.083,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r720_23_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,similar,ignore,,"Box, open Google",pt:  | en: open google,open_site,google,0.094,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r720_24_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,the fox ran away,pt: o é | en: [unk],unknown,,0.082,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_24_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.055,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_25_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_25_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,similar,ignore,,he voted and went home,pt:  | en: [unk],unknown,,0.113,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r720_26_clean.wav,en_US-libritts_r:720,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_26_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_27_clean.wav,en_US-libritts_r:720,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_27_white_10dB.wav,en_US-libritts_r:720,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_28_clean.wav,en_US-libritts_r:720,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_28_babble_10dB.wav,en_US-libritts_r:720,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_29_clean.wav,en_US-libritts_r:720,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r720_29_echo_15dB.wav,en_US-libritts_r:720,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_00_clean.wav,en_US-libritts_r:740,clean,en,wake,wake,,VOX,pt:  | en: [unk],wake,,0.046,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_00_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.036,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_01_clean.wav,en_US-libritts_r:740,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.077,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_01_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,tell_time,,"VOX, what time is it?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_02_clean.wav,en_US-libritts_r:740,clean,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.095,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_02_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt: tarde | en: what is the time,tell_time,,0.110,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_03_clean.wav,en_US-libritts_r:740,clean,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.204,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_03_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.102,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_04_clean.wav,en_US-libritts_r:740,clean,en,command,tell_date,,"VOX, what is the date today?",pt: horas | en: [unk] what is the date today,tell_date,,0.105,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_04_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt: [unk] horas | en: [unk] what is the date today,tell_date,,0.090,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_05_clean.wav,en_US-libritts_r:740,clean,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.058,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_05_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,greet,,"VOX, hello",pt: logo | en: hello,greet,,0.060,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_06_clean.wav,en_US-libritts_r:740,clean,en,command,greet,,"VOX, good morning",pt:  | en: [unk] good morning,greet,,0.061,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_06_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: [unk] morning,unknown,,0.050,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_07_clean.wav,en_US-libritts_r:740,clean,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.065,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_07_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: [unk] good evening,greet,,0.108,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_08_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,google,"VOX, open Google",pt: o google | en: open google,open_site,google,0.066,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_08_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: open google,open_site,google,0.073,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_09_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: pedia | en: open wikipedia,open_site,wikipedia,0.128,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_09_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: dia | en: open wikipedia,open_site,wikipedia,0.137,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_10_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.068,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_10_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: [unk] evening,unknown,,0.060,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_11_clean.wav,en_US-libritts_r:740,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat g p,open_site,chatgpt,0.070,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_11_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat today,unknown,,0.070,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_12_clean.wav,en_US-libritts_r:740,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.195,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_12_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: [unk] for [unk],unknown,,0.161,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_13_clean.wav,en_US-libritts_r:740,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: look for [unk],unknown,,0.182,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_13_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: for [unk],unknown,,0.102,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_14_clean.wav,en_US-libritts_r:740,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.110,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_14_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_15_clean.wav,en_US-libritts_r:740,clean,en,command,exit,,"VOX, exit",pt:  | en: exit,exit,,0.057,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_15_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: exit,exit,,0.058,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_16_clean.wav,en_US-libritts_r:740,clean,en,command,exit,,"VOX, stop",pt:  | en: [unk] stop,exit,,0.051,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_16_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,command,exit,,"VOX, stop",pt:  | en: [unk] stop,exit,,0.049,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_17_clean.wav,en_US-libritts_r:740,clean,en,command,exit,,"VOX, goodbye",pt: [unk] | en: goodbye,exit,,0.058,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_17_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.065,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_18_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.113,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_18_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt: oi | en: [unk],greet,,0.082,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r740_19_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.145,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_19_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.199,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_20_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open the [unk],unknown,,0.100,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_20_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open [unk],unknown,,0.151,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_21_clean.wav,en_US-libritts_r:740,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.124,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_21_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.096,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_22_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: what time is it,tell_time,,0.091,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r740_22_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] time is it,unknown,,0.076,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_23_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,"Box, open Google",pt: o google | en: open google,open_site,google,0.077,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r740_23_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,similar,ignore,,"Box, open Google",pt: google | en: open google,open_site,google,0.072,0,0,1
+wake+vosk-grammar,en_en_USlibritts_r740_24_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.067,0,0,0
+wake+vosk-grammar,en_en_USlibritts_r740_24_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,similar,ignore,,the fox ran away,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_25_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_25_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_26_clean.wav,en_US-libritts_r:740,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_26_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_27_clean.wav,en_US-libritts_r:740,clean,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_27_white_10dB.wav,en_US-libritts_r:740,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_28_clean.wav,en_US-libritts_r:740,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_28_babble_10dB.wav,en_US-libritts_r:740,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_29_clean.wav,en_US-libritts_r:740,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_USlibritts_r740_29_echo_15dB.wav,en_US-libritts_r:740,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_00_clean.wav,en_GB-vctk:72,clean,en,wake,wake,,VOX,pt:  | en: [unk],wake,,0.047,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_00_white_10dB.wav,en_GB-vctk:72,white_10dB,en,wake,wake,,VOX,pt:  | en: ,unknown,,0.050,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_01_clean.wav,en_GB-vctk:72,clean,en,command,tell_time,,"VOX, what time is it?",pt:  | en: what time is it,tell_time,,0.081,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_01_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.122,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_02_clean.wav,en_GB-vctk:72,clean,en,command,tell_time,,"VOX, what is the time?",pt: horas | en: what is the time,tell_time,,0.072,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_02_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt:  | en: what is the time,tell_time,,0.068,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_03_clean.wav,en_GB-vctk:72,clean,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.079,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_03_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.080,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_04_clean.wav,en_GB-vctk:72,clean,en,command,tell_date,,"VOX, what is the date today?",pt: horas | en: what is the date today,tell_date,,0.229,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_04_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_05_clean.wav,en_GB-vctk:72,clean,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.048,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_05_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.047,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_06_clean.wav,en_GB-vctk:72,clean,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.072,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_06_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: good morning,greet,,0.070,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_07_clean.wav,en_GB-vctk:72,clean,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.096,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_07_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: [unk] good evening [unk],greet,,0.085,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_08_clean.wav,en_GB-vctk:72,clean,en,command,open_site,google,"VOX, open Google",pt:  | en: open google,open_site,google,0.083,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_08_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: open google,open_site,google,0.078,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_09_clean.wav,en_GB-vctk:72,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: pedia | en: open wikipedia,open_site,wikipedia,0.100,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_09_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt:  | en: open wikipedia,open_site,wikipedia,0.143,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_10_clean.wav,en_GB-vctk:72,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.087,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_10_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_11_clean.wav,en_GB-vctk:72,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: chat [unk] | en: open chat g p t,open_site,chatgpt,0.155,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_11_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_12_clean.wav,en_GB-vctk:72,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for for [unk],search,for for,0.120,0,1,1
+wake+vosk-grammar,en_en_GBvctk72_12_white_10dB.wav,en_GB-vctk:72,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.130,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_13_clean.wav,en_GB-vctk:72,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt: [unk] | en: look for [unk],unknown,,0.213,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_13_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: [unk] look for [unk],unknown,,0.199,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_14_clean.wav,en_GB-vctk:72,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.166,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_14_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: [unk],unknown,,0.142,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_15_clean.wav,en_GB-vctk:72,clean,en,command,exit,,"VOX, exit",pt:  | en: exit,exit,,0.064,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_15_white_10dB.wav,en_GB-vctk:72,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: exit,exit,,0.060,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_16_clean.wav,en_GB-vctk:72,clean,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.057,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_16_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,command,exit,,"VOX, stop",pt:  | en: [unk] stop,exit,,0.059,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_17_clean.wav,en_GB-vctk:72,clean,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.068,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_17_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.059,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_18_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.064,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_18_white_10dB.wav,en_GB-vctk:72,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt: sair | en: [unk],exit,,0.064,0,0,1
+wake+vosk-grammar,en_en_GBvctk72_19_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.114,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_19_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_20_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open the [unk],unknown,,0.080,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_20_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: [unk],unknown,,0.082,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_21_clean.wav,en_GB-vctk:72,clean,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.070,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_21_white_10dB.wav,en_GB-vctk:72,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.069,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_22_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,"Fox, what time is it?",pt:  | en: what time is it,tell_time,,0.125,0,0,1
+wake+vosk-grammar,en_en_GBvctk72_22_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,similar,ignore,,"Fox, what time is it?",,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_23_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,"Box, open Google",pt:  | en: open google,open_site,google,0.077,0,0,1
+wake+vosk-grammar,en_en_GBvctk72_23_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,similar,ignore,,"Box, open Google",pt:  | en: good,unknown,,0.070,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_24_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.083,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_24_white_10dB.wav,en_GB-vctk:72,white_10dB,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.055,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_25_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_25_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,similar,ignore,,he voted and went home,pt:  | en: [unk],unknown,,0.318,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_26_clean.wav,en_GB-vctk:72,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_26_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,similar,ignore,,open the box now,pt:  | en: [unk] now,unknown,,0.156,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_27_clean.wav,en_GB-vctk:72,clean,en,other,ignore,,what time is it?,pt:  | en: [unk] time is it,unknown,,0.135,0,0,0
+wake+vosk-grammar,en_en_GBvctk72_27_white_10dB.wav,en_GB-vctk:72,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_28_clean.wav,en_GB-vctk:72,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_28_babble_10dB.wav,en_GB-vctk:72,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_29_clean.wav,en_GB-vctk:72,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk72_29_echo_15dB.wav,en_GB-vctk:72,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_00_clean.wav,en_GB-vctk:85,clean,en,wake,wake,,VOX,pt:  | en: [unk],wake,,0.142,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_00_white_10dB.wav,en_GB-vctk:85,white_10dB,en,wake,wake,,VOX,pt:  | en: ,wake,,0.135,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_01_clean.wav,en_GB-vctk:85,clean,en,command,tell_time,,"VOX, what time is it?",pt: boa tarde | en: [unk] what time is it,tell_time,,0.310,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_01_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,tell_time,,"VOX, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.190,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_02_clean.wav,en_GB-vctk:85,clean,en,command,tell_time,,"VOX, what is the time?",pt: hoje | en: [unk] what is the time,tell_time,,0.329,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_02_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,tell_time,,"VOX, what is the time?",pt:  | en: the time,unknown,,0.145,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_03_clean.wav,en_GB-vctk:85,clean,en,command,tell_date,,"VOX, what day is today?",pt:  | en: [unk] what day is today,tell_date,,0.404,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_03_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,tell_date,,"VOX, what day is today?",pt:  | en: what day is today,tell_date,,0.451,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_04_clean.wav,en_GB-vctk:85,clean,en,command,tell_date,,"VOX, what is the date today?",pt: horas | en: [unk] what is the date today,tell_date,,0.395,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_04_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,tell_date,,"VOX, what is the date today?",pt:  | en: what is the date today,tell_date,,0.423,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_05_clean.wav,en_GB-vctk:85,clean,en,command,greet,,"VOX, hello",pt:  | en: [unk] hello,greet,,0.190,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_05_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,greet,,"VOX, hello",pt:  | en: hello,greet,,0.173,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_06_clean.wav,en_GB-vctk:85,clean,en,command,greet,,"VOX, good morning",pt: [unk] | en: [unk] good morning,greet,,0.182,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_06_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,greet,,"VOX, good morning",pt:  | en: [unk] good morning,greet,,0.152,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_07_clean.wav,en_GB-vctk:85,clean,en,command,greet,,"VOX, good evening",pt:  | en: good evening,greet,,0.154,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_07_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,greet,,"VOX, good evening",pt:  | en: [unk] good evening,greet,,0.240,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_08_clean.wav,en_GB-vctk:85,clean,en,command,open_site,google,"VOX, open Google",pt:  | en: [unk] open google,open_site,google,0.157,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_08_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,open_site,google,"VOX, open Google",pt:  | en: [unk] open google,open_site,google,0.163,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_09_clean.wav,en_GB-vctk:85,clean,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt: pedia | en: [unk] open wikipedia,open_site,wikipedia,0.298,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_09_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,open_site,wikipedia,"VOX, open Wikipedia",pt:  | en: open wikipedia,open_site,wikipedia,0.212,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_10_clean.wav,en_GB-vctk:85,clean,en,command,open_site,youtube,"VOX, open YouTube",pt:  | en: open youtube,open_site,youtube,0.208,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_10_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,open_site,youtube,"VOX, open YouTube",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_11_clean.wav,en_GB-vctk:85,clean,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt: chat [unk] | en: open chat g p t,open_site,chatgpt,0.384,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_11_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,open_site,chatgpt,"VOX, open ChatGPT",pt:  | en: open chat g p t,open_site,chatgpt,0.422,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_12_clean.wav,en_GB-vctk:85,clean,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.351,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_12_white_10dB.wav,en_GB-vctk:85,white_10dB,en,argument,search,football results,"VOX, search for football results",pt:  | en: search for [unk],unknown,,0.297,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_13_clean.wav,en_GB-vctk:85,clean,en,argument,search,bread recipes,"VOX, look for bread recipes",pt:  | en: [unk] look for [unk],unknown,,0.275,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_13_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,argument,search,bread recipes,"VOX, look for bread recipes",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_14_clean.wav,en_GB-vctk:85,clean,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: search [unk],unknown,,0.320,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_14_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,argument,search,nearby pharmacy,"VOX, search nearby pharmacy",pt:  | en: [unk],unknown,,0.298,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_15_clean.wav,en_GB-vctk:85,clean,en,command,exit,,"VOX, exit",pt:  | en: exit,exit,,0.144,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_15_white_10dB.wav,en_GB-vctk:85,white_10dB,en,command,exit,,"VOX, exit",pt:  | en: exit,exit,,0.135,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_16_clean.wav,en_GB-vctk:85,clean,en,command,exit,,"VOX, stop",pt:  | en: stop,exit,,0.131,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_16_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,command,exit,,"VOX, stop",,ignore,,0.000,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_17_clean.wav,en_GB-vctk:85,clean,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.145,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_17_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,command,exit,,"VOX, goodbye",pt:  | en: goodbye,exit,,0.166,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_18_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: [unk],unknown,,0.223,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_18_white_10dB.wav,en_GB-vctk:85,white_10dB,en,invalid,unknown,,"VOX, tell me a story",pt:  | en: time is time,unknown,,0.215,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_19_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.433,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_19_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,invalid,unknown,,"VOX, turn up the brightness",pt:  | en: [unk],unknown,,0.637,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_20_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open the [unk],unknown,,0.246,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_20_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,invalid,unknown,,"VOX, open the garage",pt:  | en: open google,open_site,google,0.188,0,0,1
+wake+vosk-grammar,en_en_GBvctk85_21_clean.wav,en_GB-vctk:85,clean,en,invalid,unknown,,"VOX, send a message",pt: são | en: [unk] [unk],unknown,,0.246,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_21_white_10dB.wav,en_GB-vctk:85,white_10dB,en,invalid,unknown,,"VOX, send a message",pt:  | en: [unk],unknown,,0.249,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_22_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,"Fox, what time is it?",pt: boa tarde | en: [unk] what time is it,tell_time,,0.233,0,0,1
+wake+vosk-grammar,en_en_GBvctk85_22_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,similar,ignore,,"Fox, what time is it?",pt:  | en: [unk] what time is it,tell_time,,0.171,0,0,1
+wake+vosk-grammar,en_en_GBvctk85_23_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,"Box, open Google",pt:  | en: [unk] open google,open_site,google,0.115,0,0,1
+wake+vosk-grammar,en_en_GBvctk85_23_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,similar,ignore,,"Box, open Google",pt:  | en: open google,open_site,google,0.104,0,0,1
+wake+vosk-grammar,en_en_GBvctk85_24_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,the fox ran away,pt:  | en: [unk],unknown,,0.113,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_24_white_10dB.wav,en_GB-vctk:85,white_10dB,en,similar,ignore,,the fox ran away,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_25_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_25_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,similar,ignore,,he voted and went home,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_26_clean.wav,en_GB-vctk:85,clean,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_26_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,similar,ignore,,open the box now,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_27_clean.wav,en_GB-vctk:85,clean,en,other,ignore,,what time is it?,pt:  | en: time is it,unknown,,0.088,0,0,0
+wake+vosk-grammar,en_en_GBvctk85_27_white_10dB.wav,en_GB-vctk:85,white_10dB,en,other,ignore,,what time is it?,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_28_clean.wav,en_GB-vctk:85,clean,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_28_babble_10dB.wav,en_GB-vctk:85,babble_10dB,en,other,ignore,,open YouTube,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_29_clean.wav,en_GB-vctk:85,clean,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0
+wake+vosk-grammar,en_en_GBvctk85_29_echo_15dB.wav,en_GB-vctk:85,echo_15dB,en,other,ignore,,the weather is very nice today,,ignore,,0.000,1,1,0

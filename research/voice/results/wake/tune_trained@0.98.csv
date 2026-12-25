@@ -1,0 +1,13 @@
+detector,set,group,part,activated,total,rate,low95,high95,hours,per_hour,per_hour_limit95
+trained@0.98,tune,vox,all,311,528,0.5890,0.5466,0.6302,,,
+trained@0.98,tune,vox,pt,78,176,0.4432,0.3718,0.5170,,,
+trained@0.98,tune,vox,en,233,352,0.6619,0.6110,0.7094,,,
+trained@0.98,tune,vox,babble_10dB,14,84,0.1667,0.1020,0.2605,,,
+trained@0.98,tune,vox,clean,232,264,0.8788,0.8339,0.9128,,,
+trained@0.98,tune,vox,echo_15dB,24,84,0.2857,0.2001,0.3900,,,
+trained@0.98,tune,vox,white_10dB,41,96,0.4271,0.3328,0.5270,,,
+trained@0.98,tune,similar,all,37,120,0.3083,0.2327,0.3958,,,
+trained@0.98,tune,other,all,0,72,0.0000,0.0000,0.0507,,,
+trained@0.98,tune,real_speech,fleurs_pt_br_dev,3,0,3.0000,0.0000,1.0000,1.29,2.32,6.01
+trained@0.98,tune,real_speech,fleurs_en_us_dev,1,0,1.0000,0.0000,1.0000,1.05,0.96,4.54
+trained@0.98,tune,real_speech,all,4,0,4.0000,0.0000,1.0000,2.34,1.71,3.92
