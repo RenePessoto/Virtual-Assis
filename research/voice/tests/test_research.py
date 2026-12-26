@@ -142,3 +142,34 @@ def test_ctc_grammar_agrees_with_listing_every_path():
                 total += np.exp(sum(chances[i, c] for i, c in enumerate(path)))
         expected.append(np.log(total))
     assert CtcPhrases(phrases).score(chances) == pytest.approx(expected)
+
+
+def test_interrupted_extraction_starts_again(tmp_path, monkeypatch):
+    import hashlib
+
+    import fetch
+
+    (tmp_path / 'data').mkdir()
+    (tmp_path / 'data' / 'sources.csv').write_text(
+        'file,url,sha256,extract_to\n'
+        f'dl/a.zip,https://example,{hashlib.sha256(b"a").hexdigest()},audio\n'
+    )
+    monkeypatch.setattr(fetch, 'HERE', tmp_path)
+    monkeypatch.setattr(fetch, 'LOCAL', tmp_path)
+    monkeypatch.setattr(
+        fetch.urllib.request, 'urlretrieve', lambda _, path: path.write_bytes(b'a')
+    )
+
+    def interrupted(*_):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(fetch, 'extract', interrupted)
+    with pytest.raises(KeyboardInterrupt):
+        fetch.main(only_check=False)
+    assert not (tmp_path / 'dl' / 'a.zip').exists()
+
+    extracted = []
+    monkeypatch.setattr(fetch, 'extract', lambda *args: extracted.append(args))
+    fetch.main(only_check=False)
+    assert extracted
+    assert (tmp_path / 'dl' / 'a.zip').exists()

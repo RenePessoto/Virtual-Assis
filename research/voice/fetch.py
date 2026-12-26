@@ -39,20 +39,21 @@ def main(only_check: bool) -> None:
         rows = list(csv.DictReader(file))
     for row in rows:
         path = LOCAL / row['file']
+        part = path.with_name('part_' + path.name)
         new = not path.exists()
         if new:
             if only_check:
                 print('missing', row['file'])
                 continue
             path.parent.mkdir(parents=True, exist_ok=True)
-            part = path.with_name(path.name + '.part')
             urllib.request.urlretrieve(row['url'], part)  # noqa: S310 - https list
-            part.replace(path)
-        good = digest(path) == row['sha256']
+        good = digest(part if new else path) == row['sha256']
         failed += not good
+        if good and new:
+            if row['extract_to']:
+                extract(part, LOCAL / row['extract_to'])
+            part.replace(path)  # last: if interrupted, the next run starts it again
         print('ok' if good else 'WRONG HASH', row['file'], flush=True)
-        if good and new and row['extract_to']:
-            extract(path, LOCAL / row['extract_to'])
     if failed:
         sys.exit(f'{failed} files differ from the ones used in the experiment')
 

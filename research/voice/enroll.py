@@ -3,8 +3,8 @@
 Usage: python enroll.py
 
 For each voice, a detector is trained again with 30 sayings of VOX by that voice
-added to the examples. The phrases used to measure are other recordings, with noise. The
-voices are synthetic, which say VOX almost always alike: this is an optimistic limit, and
+added to the examples. The phrases used to measure are other recordings, with noise.
+The voices are synthetic, which say VOX almost always alike: an optimistic limit, that
 says whether recording real voices is worth it, not how good the result will be.
 """
 
