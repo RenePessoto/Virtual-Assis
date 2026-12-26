@@ -4,6 +4,8 @@
 
 **Não substituir o reconhecedor da alpha.2 agora.** Nenhuma combinação testada atingiu as metas. Uma mudança pequena vale a pena (carregar sob demanda), e uma peça que falta decide todo o resto: gravações de pessoas reais dizendo VOX.
 
+> First round. A second one, with other voices, is in the [comparison](OPEN_SOURCE_COMPARISON.md); there the closed grammar was also better in English. The current advice is in [CODEX_RECOMMENDATION.md](CODEX_RECOMMENDATION.md). · Primeira rodada. Uma segunda, com outras vozes, está na [comparação](OPEN_SOURCE_COMPARISON.md); nela a gramática fechada também foi melhor em inglês. A recomendação atual está em [CODEX_RECOMMENDATION.md](CODEX_RECOMMENDATION.md).
+
 - - -
 
 ## Goals · Metas

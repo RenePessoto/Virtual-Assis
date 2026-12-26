@@ -65,3 +65,11 @@ the shortest wait that cut no phrase.
 approves nothing.
 
 Targets and rules are those of the first round.
+
+---
+
+**Note added after the second round.** The text above was not changed. The run of `hybrid`
+over real speech stopped at an empty audio file, left by an interrupted extraction. No
+result had been written or seen. The file was restored from its archive, the size of all
+the FLEURS test and tuning files was checked against theirs, and the run was repeated
+with the same settings. No other measurement had used that file since it was emptied.

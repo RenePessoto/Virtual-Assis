@@ -1,0 +1,5 @@
+pipeline,source,hours,actions,spoken_answers,actions_per_hour_limit95
+hybrid,fleurs_pt_br_test,3.24,0,410,0.92
+hybrid,fleurs_en_us_test,1.77,0,304,1.69
+hybrid,mls_pt_test,0.87,0,114,3.46
+hybrid,ls_test,0.79,0,121,3.77
