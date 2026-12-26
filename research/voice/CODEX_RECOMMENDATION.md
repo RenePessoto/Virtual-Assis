@@ -12,7 +12,7 @@ Evidence · Evidências: [comparison · comparação](OPEN_SOURCE_COMPARISON.md)
 
 | | What · O quê | Why · Por quê | State · Estado |
 | --- | --- | --- | --- |
-| 1 | Load Parakeet when speech starts and unload it after 15 s · Carregar o Parakeet quando a fala começar e descarregar após 15 s | Idle memory from 768 to about 72 MB, same precision · Memória em repouso de 768 para cerca de 72 MB, mesma precisão | Ready to be built and measured · Pronto para construir e medir |
+| 1 | Load Parakeet when speech starts and unload it after 15 s · Carregar o Parakeet quando a fala começar e descarregar após 15 s | Idle memory from 768 to about 72 MB, same precision · Memória em repouso de 768 para cerca de 72 MB, mesma precisão | **Delay accepted by the owner**; ready to be built and measured · **Atraso aceito pelo proprietário**; pronto para construir e medir |
 | 2 | Measure each layer apart: VOX heard, command understood, action right · Medir cada camada à parte: VOX ouvido, comando entendido, ação certa | Shows where a command is lost · Mostra onde o comando se perde | Ready · Pronto |
 | 3 | Record consenting people saying VOX · Gravar pessoas que consintam dizendo VOX | All calls so far are synthetic · Todos os chamados até agora são sintéticos | Needs the owner's authorization · Exige autorização do proprietário |
 | 4 | Closed grammar before Parakeet · Gramática fechada antes do Parakeet | Portuguese: from 42–46% to 74–76% in two rounds · Português: de 42–46% para 74–76% em duas rodadas | Only after item 3, and after it stops answering people who did not call it · Só depois do item 3, e depois que parar de responder a quem não o chamou |
@@ -127,7 +127,7 @@ The goals did not change. A candidate must show, with voices never used before: 
 
 - 95% or more of calls heard and of right commands, in each language; · 95% ou mais dos chamados ouvidos e dos comandos certos, em cada idioma;
 - no wrong or undue action, including similar words and invalid commands; · nenhuma ação errada ou indevida, incluindo palavras parecidas e comandos inválidos;
-- 95% of answers within 2 seconds; · 95% das respostas em até 2 segundos;
+- 95% of answers within 2 seconds; the owner accepted, on 26 December 2026, about 1.8 s more only on the first command after a silence; · 95% das respostas em até 2 segundos; o proprietário aceitou, em 26/12/2026, cerca de 1,8 s a mais só no primeiro comando após um silêncio;
 - no answer to people who did not call VOX (**proposed**; alpha.2 gave none in 6.7 h); · nenhuma resposta a quem não chamou o VOX (**proposto**; a alpha.2 não deu nenhuma em 6,7 h);
 - lower idle use and no network. · menor consumo em repouso e nenhuma rede.
 
@@ -138,7 +138,6 @@ Still untested: stuttering and self-correction, television and sung music, a bad
 ## Open questions · Questões pendentes
 
 - How does VOX behave with real people? No recording exists. **Needs the owner:** authorization to record. · Como o VOX se comporta com pessoas reais? Não há gravações. **Depende do proprietário:** autorização para gravar.
-- Is it worth waiting up to 1.8 s more on the first command to save about 700 MB? **Needs the owner.** · Vale esperar até 1,8 s a mais no primeiro comando para economizar cerca de 700 MB? **Depende do proprietário.**
 - With or without the VOX detector? It needs more phrases and real voices. · Com ou sem o detector de VOX? Exige mais frases e vozes reais.
 - Who trained Silero VAD on what? Its data is not published. · Com quais dados o Silero VAD foi treinado? Não são publicados.
 
