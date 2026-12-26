@@ -1,0 +1,11 @@
+detector,set,group,part,activated,total,rate,low95,high95,hours,per_hour,per_hour_limit95
+trained@0.5,fresh,vox,all,513,594,0.8636,0.8337,0.8889,,,
+trained@0.5,fresh,vox,pt,150,162,0.9259,0.8750,0.9571,,,
+trained@0.5,fresh,vox,en,363,432,0.8403,0.8028,0.8718,,,
+trained@0.5,fresh,vox,babble_10dB,36,99,0.3636,0.2756,0.4618,,,
+trained@0.5,fresh,vox,clean,297,297,1.0000,0.9872,1.0000,,,
+trained@0.5,fresh,vox,echo_15dB,90,99,0.9091,0.8362,0.9514,,,
+trained@0.5,fresh,vox,white_10dB,90,99,0.9091,0.8362,0.9514,,,
+trained@0.5,fresh,similar,all,63,132,0.4773,0.3939,0.5619,,,
+trained@0.5,fresh,other,all,8,66,0.1212,0.0627,0.2214,,,
+trained@0.5,fresh,real_speech,all,0,0,,,,0.00,0.00,2995732273.55

@@ -1,0 +1,9 @@
+method,sound,minutes,stretches,seconds_sent
+volume,silence,10,0,0
+silero-500,silence,10,0,0
+volume,white_noise,10,90,164
+silero-500,white_noise,10,0,0
+volume,hum,10,90,165
+silero-500,hum,10,0,0
+volume,clicks,10,68,582
+silero-500,clicks,10,0,0

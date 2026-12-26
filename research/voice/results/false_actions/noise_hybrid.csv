@@ -1,0 +1,5 @@
+pipeline,source,hours,actions,spoken_answers,actions_per_hour_limit95
+hybrid,silence,0.17,0,0,17.97
+hybrid,white_noise,0.17,0,120,17.97
+hybrid,hum,0.17,0,120,17.97
+hybrid,clicks,0.17,5,21,63.08
